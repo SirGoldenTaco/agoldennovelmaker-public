@@ -1,4 +1,5 @@
 ## What changed
 
-- **Check for updates works.** In 1.0 and 1.1 it always said it couldn't reach GitHub, whatever your connection. Those two can't update themselves: close the app, download this version by hand once, and from then on it updates itself. Found by **licorecoil**, thank you!
-- **A new version opens as the new version,** also when an older one is still open. Before, it started the old one again; now the app asks to close the older one first.
+- **The tree shows every choice.** A `menu:` written at the left edge, not indented under its label, was missing from the tree together with everything after it. Ren'Py goes straight on into it, and now the tree does too. Found by **licorecoil**, thank you!
+- **Choices that lead to the same label meet again** in the tree: that label is drawn below them, instead of as a separate tree off to the side.
+- **Fixed:** the scene pictures after a menu with a name could lose their background and characters.
