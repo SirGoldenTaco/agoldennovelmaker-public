@@ -31,6 +31,8 @@ own names, lines and files are never translated.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="The story as a tree"></a><br><b>The story as a tree</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="The same story as blocks"></a><br><b>The same story as blocks</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Screens"></a><br><b>Screens</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Characters (light theme)"></a><br><b>Characters (light theme)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transforms"></a><br><b>Transforms</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Languages of the novel"></a><br><b>Languages of the novel</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Audio"></a><br><b>Audio</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Video"></a><br><b>Video</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Build"></a><br><b>Build</b></td></tr>
 </table>
 
 <sub>The screenshots are the app itself with a made-up novel, "Harbour Lights".</sub>
@@ -39,23 +41,26 @@ own names, lines and files are never translated.
 
 The first time you open it (and once after an update), a short **Start setup** goes through every setting, one screen at a time. Nothing changes unless you change it; **Skip the start setup** leaves everything as it is.
 
-Then open a project you already have (the folder that has a folder `game` in it), or make a new one. To run your novel, and to have the app know exactly what your version can do, add your Ren'Py folder (the one with `renpy.exe` in it): **Settings → Ren'Py**.
+Then open a project you already have (the folder that has a folder `game` in it), make a new one, or press **Try the sample novel** to look around in a short made-up story first. To run your novel, and to have the app know exactly what your version can do, add your Ren'Py folder: **Settings → Ren'Py**. It lists the ones it finds on your PC, whatever the folder is called (`renpy-8.3.3-sdk`, …), or you pick `renpy.exe` yourself.
 
 ## What it does
 
 - **Story, three ways:** **Tree** (a picture card for each line, branches for each choice), **Blocks** (one coloured block a line, with lists to pick from) and **Code** (colours, folding, search and replace, suggestions with Ctrl + Space). They are the same file: a change in one shows in the others. Files open in tabs, and **All files as a map** shows how the scripts lead to each other.
-- **The scene beside it:** what the reader sees at that line. Change who speaks and what they say, add or remove characters, and set for each how they come in, where they stand and how they leave.
+- **The scene beside it:** what the reader sees at that line, in your game's own text box, fonts and choice buttons, with its tints (`matrixcolor`), blur and shaders. Change who speaks and what they say, add or remove characters, and set for each how they come in, where they stand and how they leave. **Pop out** opens it in its own window at the game's real size, and it follows along while you write.
 - **Characters:** everyone made with `Character()`: name, colour, their pictures and where they speak.
 - **Images:** every picture and animation (`image`), played as it moves.
 - **Values:** every `define`, `default` and `persistent`, and where it is used.
-- **Screens:** `screen` menus drawn close to how Ren'Py draws them. Drag a part, change its settings, or add one.
-- **Transforms:** movements, step by step, tried on a picture of yours.
+- **Screens:** `screen` menus drawn with your game's own look: the fonts, sizes and colours of `gui.rpy`, and the button and frame pictures of its `gui` folder. Drag a part, change its settings, or add one. **Show it as** tries each `if` of the screen, and **Pop out** works here too.
+- **Transforms:** movements, step by step, tried on a picture of yours, also the ones that run only once or only when pointed at.
+- **Audio:** hear every sound and see it as a wave. Keep, cut out, silence or fade a part; make it louder or quieter, faster or slower, let it go round without a jump, put another sound in or lay one over it. Saves as `.ogg` or `.wav`.
+- **Video:** play every video picture by picture. Keep a part, cut off the edges, turn it, change its size, speed and sound, fade it, or save one moment as a picture. Saves as `.webm`.
 - **Languages:** your novel's `tl` folder as a list: your line on the left, the translation on the right, and what is still missing.
+- **Build:** what goes into the finished game: `build.classify`, `build.archive` and `build.documentation` as lists you change and put in order. For every file it shows where it goes and which rule decided that. Ren'Py's own launcher then makes the game.
 - **Your version of Ren'Py:** it reads the version from the project or from your Ren'Py folder and marks what that version can't do yet, with the line. For example, `while` works in the story but never inside a `screen`, and Ren'Py 7 runs Python 2.7.
 - **▶ Run** starts the novel with your Ren'Py, **Run from here** starts it at the line you are on, and Ren'Py's own check (lint) can be asked from the list of problems.
 - **New projects** from the app's own template, from your own template folder, from GitHub (type `name/project`, or search), or from a `.zip` you have. Programs inside a template (`.exe`, `.bat` and the like) are left out.
 - **Ren'Py's documentation** beside your story, searchable: from your Ren'Py folder, or read once from renpy.org when you press the button.
-- **Careful with your files:** only the lines you change are written; comments, empty lines and line endings stay. Changes are saved about a second later, **Undo** goes back step by step over all files, and one earlier copy of each changed script is kept for each day. If another program changed a file you also changed, the app asks.
+- **Careful with your files:** only the lines you change are written; comments, empty lines and line endings stay. Changes are saved about a second later, **Undo** goes back step by step over all files, and one earlier copy of each changed script, sound and video is kept for each day. If another program changed a file you also changed, the app asks.
 - **Version of your novel:** marks a beta, an alpha or a demo (`1.0.1d`), and can count up by itself (off).
 - **✨ Assistant (optional, off):** answers questions about your script and suggests changes. Each change is shown first and checked by the app's own script reader; nothing goes in before you press **Put it in**. Who answers is your pick: **Claude** (your own key, `api.anthropic.com`), **OpenRouter** (your own key, `openrouter.ai`; free models are run by providers that may keep what you send, and the card says so), **Other service** (any OpenAI-compatible address and key you type) or **On this PC** (Ollama at `127.0.0.1:11434`: nothing leaves your computer).
 - **AI stays out of sight until you want it.** Settings → **Show AI features** starts off: until you turn it on, nothing is ever sent to an AI.
@@ -79,7 +84,7 @@ The .exe runs from any folder you put it in, and you can move it any time.
 - **Your novels** stay where they are. New ones go in `Documents\Ren'Py projects`, or a folder you pick.
 - **The app's own things** are in one folder of your Windows account, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: its settings, the projects you opened lately, your AI keys if you add any, its error list, Ren'Py's documentation if you had it read from renpy.org, and what wasn't saved yet when it closed.
-  - `Files`: the earlier copies of your scripts (one a day), your own template folder, and Ren'Py's last check.
+  - `Files`: the earlier copies of your scripts, sounds and videos (one a day), your own template folder, and Ren'Py's last check.
   - `bin`: a small helper program if the app needs it (checked against its SHA-256 before every start).
 - **Keys (your AI keys) are kept encrypted** with Windows' own protection for your account (DPAPI).
 
@@ -87,8 +92,8 @@ The .exe runs from any folder you put it in, and you can move it any time.
 
 | | |
 |---|---|
-| **Reads** | The project you open, the Ren'Py folder you add (its version, its documentation and its list of commands), and files you bring in. |
-| **Writes** | Scripts you change and files you bring in, inside the open project; new projects; its own folder above. |
+| **Reads** | The project you open, the Ren'Py folder you add (its version, its documentation and its list of commands), and files you bring in. When you press the button to add a Ren'Py folder, it looks for folders with "renpy" in their name beside your project, in Documents, Downloads, Desktop and your own folder, and at the top of your drives and a few usual folders there (such as Games and Program Files). |
+| **Writes** | Scripts you change, sounds, videos and pictures you save, and files you bring in, inside the open project; new projects; its own folder above. |
 | **Deletes** | Files you remove from a project go to the Recycle Bin, after a question. |
 | **Starts** | Your own Ren'Py, when you press **▶ Run**, ask for Ren'Py's check, make a new project (Ren'Py makes its menus) or open its launcher. A novel is a program: only run projects and templates from people you trust. |
 | **Notes from aGoldenHub** | While the app runs, it looks about twice a second for two small note files in its own `Settings` folder: `quit.txt`, left by [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) before it updates, uninstalls or closes the app, or by a second copy of this app when you choose its **Force close**, and `raise.txt`, left by aGoldenHub when you click the app there while it is already open. The app deletes the note and reads nothing from it. Nothing goes online. |
@@ -112,7 +117,7 @@ That's the complete list of addresses in the code, with the ones you type yourse
 
 ## Pop-ups and command windows
 
-Questions and messages are the app's own pop-ups; only picking a file or folder uses Windows' own window. A command window shows only while an update installs (Windows' own command prompt waits for the app to close, puts the new version in place, opens it again and closes itself), and for **Reset the app** / **Uninstall** in the Danger zone.
+Questions and messages are the app's own pop-ups; only picking a file or folder uses Windows' own window. **Pop out** opens one extra window for the preview; it closes with the app. A command window shows only while an update installs (Windows' own command prompt waits for the app to close, puts the new version in place, opens it again and closes itself), and for **Reset the app** / **Uninstall** in the Danger zone.
 
 **Force close** (offered when you open a second copy while one is already open): if the open copy runs as administrator and Windows refuses to close it, a pop-up says so and asks first. Only after **Yes** does the app start Windows PowerShell once to ask Windows for administrator rights (Windows shows its own question) and close that copy; nothing else is run.
 
@@ -142,15 +147,16 @@ asks once more and shows exactly what goes and what stays; nothing happens unles
 
 - **Reset the app** empties its `Settings` folder and opens it again.
 - **Uninstall** removes its `Settings` and `bin`, its shortcuts and starting with Windows, then tells you where the .exe is.
-  The earlier copies of your scripts and your template folder stay, unless you tick **Also delete my saved files** (unticked at first).
+  The earlier copies of your scripts, sounds and videos and your template folder stay, unless you tick **Also delete my saved files** (unticked at first).
 
 **By hand:** close it (also from the tray), delete `aGoldenNovelMaker.exe` wherever you put it, then `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 If you turned on *Start with Windows*, turn it off first.
 
 ## Notes
 
-- The first public version. Keep a copy of your project (or use Git) before you try it on a novel you care about.
-- Screens and pictures are drawn close to how Ren'Py draws them, not exactly: **▶ Run** shows the real thing. Screens that Python code builds while the novel runs can't be drawn; they stay as code.
+- Still a young app. Keep a copy of your project (or use Git) before you try it on a novel you care about.
+- Scenes and screens are drawn by this app, close to Ren'Py but not by Ren'Py itself: **▶ Run** shows the real thing. Screens that Python code builds while the novel runs can't be drawn; they stay as code.
+- Videos that only Ren'Py can play (such as `.avi` and `.mpg`) are listed, but can't be shown or changed here.
 - There is no Linux, Mac or phone version yet.
 - The code editor inside is [CodeMirror 5](https://codemirror.net/5/) (MIT licence, see `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) by Kirill Live showed how good a story tree is; none of its code is in here.
 - A hobby project, provided as is, without warranty.
@@ -166,4 +172,4 @@ See [CHANGELOG.md](CHANGELOG.md). Each release also lists the files changed sinc
 
 ## About
 
-A visual novel maker for Ren'Py on Windows: story tree, blocks and code, scenes, characters, screens, transforms and translations. It edits your own .rpy scripts. No account, no tracking.
+A visual novel maker for Ren'Py on Windows: story tree, blocks and code, scenes, characters, screens, transforms, sounds, videos, build rules and translations. It edits your own .rpy scripts. No account, no tracking.

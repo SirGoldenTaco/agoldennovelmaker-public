@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@ imiona, wiersze i pliki twojej noweli nigdy nie są tłumaczone.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="Historia jako drzewo"></a><br><b>Historia jako drzewo</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="Ta sama historia jako bloki"></a><br><b>Ta sama historia jako bloki</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Ekrany"></a><br><b>Ekrany</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Postacie (jasny motyw)"></a><br><b>Postacie (jasny motyw)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transformacje"></a><br><b>Transformacje</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Języki noweli"></a><br><b>Języki noweli</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Dźwięk"></a><br><b>Dźwięk</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Wideo"></a><br><b>Wideo</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Budowanie"></a><br><b>Budowanie</b></td></tr>
 </table>
 
 <sub>Zrzuty ekranu pokazują samą aplikację z wymyśloną nowelą „Harbour Lights”.</sub>
@@ -42,23 +44,26 @@ imiona, wiersze i pliki twojej noweli nigdy nie są tłumaczone.
 
 Przy pierwszym otwarciu (i raz po aktualizacji) krótkie **Uruchom początkową konfigurację** przechodzi przez każde ustawienie, ekran po ekranie. Nic się nie zmieni, dopóki tego nie zrobisz; **Pomiń początkową konfigurację** zostawia wszystko bez zmian.
 
-Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), albo utwórz nowy. Aby uruchamiać nowelę i aby aplikacja wiedziała dokładnie, co potrafi twoja wersja, dodaj swój folder Ren'Py (ten z `renpy.exe` w środku): **Ustawienia → Ren'Py**.
+Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), utwórz nowy albo naciśnij **Wypróbuj przykładową nowelę**, aby najpierw rozejrzeć się po krótkiej zmyślonej historii. Aby uruchamiać nowelę i aby aplikacja wiedziała dokładnie, co potrafi twoja wersja, dodaj swój folder Ren'Py: **Ustawienia → Ren'Py**. Aplikacja pokazuje tam foldery, które znajdzie na twoim komputerze, jakkolwiek się nazywają (`renpy-8.3.3-sdk`, …), albo sam wybierasz `renpy.exe`.
 
 ## Co potrafi
 
 - **Historia na trzy sposoby:** **Drzewo** (karta z obrazem dla każdego wiersza, gałęzie dla każdego wyboru), **Bloki** (jeden kolorowy blok na wiersz, z listami do wyboru) i **Kod** (kolory, zwijanie, szukanie i zamiana, podpowiedzi przez Ctrl + Space). To ten sam plik: zmiana w jednym widoku pojawia się w pozostałych. Pliki otwierają się w kartach, a **Wszystkie pliki jako mapa** pokazuje, jak skrypty prowadzą do siebie nawzajem.
-- **Scena obok:** to, co czytelnik widzi przy tym wierszu. Zmień, kto mówi i co mówi, dodawaj lub usuwaj postacie i ustaw dla każdej, jak wchodzi, gdzie stoi i jak wychodzi.
+- **Scena obok:** to, co czytelnik widzi przy tym wierszu, z polem tekstowym, czcionkami i przyciskami wyboru twojej gry, z jej zabarwieniem (`matrixcolor`), rozmyciem i shaderami. Zmień, kto mówi i co mówi, dodawaj lub usuwaj postacie i ustaw dla każdej, jak wchodzi, gdzie stoi i jak wychodzi. **Osobne okno** otwiera scenę we własnym oknie w prawdziwym rozmiarze gry, a ono nadąża za tym, co piszesz.
 - **Postacie:** wszyscy utworzeni przez `Character()`: imię, kolor, ich obrazy i miejsca, w których mówią.
 - **Obrazy:** każdy obraz i animacja (`image`), odtwarzane tak, jak się ruszają.
 - **Wartości:** każde `define`, `default` i `persistent` oraz miejsce, gdzie jest używane.
-- **Ekrany:** menu `screen` rysowane podobnie do tego, jak rysuje je Ren'Py. Przeciągnij część, zmień jej ustawienia albo dodaj nową.
-- **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie.
+- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj.
+- **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie, także te, które odtwarzają się tylko raz lub tylko po wskazaniu.
+- **Dźwięk:** posłuchaj każdego dźwięku i zobacz go jako falę. Zostaw, wytnij, wycisz lub ściemnij fragment; zrób go głośniejszym albo cichszym, szybszym albo wolniejszym, zapętl go bez przeskoku, wstaw w niego inny dźwięk lub nałóż inny na wierzch. Zapisuje jako `.ogg` lub `.wav`.
+- **Wideo:** odtwarzaj każde wideo klatka po klatce. Zostaw fragment, obetnij brzegi, obróć je, zmień rozmiar, prędkość i dźwięk, dodaj zanikanie albo zapisz jedną chwilę jako obraz. Zapisuje jako `.webm`.
 - **Języki:** folder `tl` twojej noweli jako lista: twój wiersz po lewej, tłumaczenie po prawej i to, czego jeszcze brakuje.
+- **Budowanie:** co trafia do gotowej gry: `build.classify`, `build.archive` i `build.documentation` jako listy, które zmieniasz i układasz w kolejności. Dla każdego pliku widać, dokąd trafia i która reguła o tym zdecydowała. Grę tworzy potem własny launcher Ren'Py.
 - **Twoja wersja Ren'Py:** aplikacja odczytuje wersję z projektu lub z twojego folderu Ren'Py i zaznacza, wraz z wierszem, czego ta wersja jeszcze nie potrafi. Na przykład `while` działa w historii, ale nigdy wewnątrz `screen`, a Ren'Py 7 działa na Python 2.7.
 - **▶ Uruchom** uruchamia nowelę w twoim Ren'Py, **Uruchom od tego miejsca** uruchamia ją od wiersza, w którym jesteś, a własne sprawdzanie Ren'Py (lint) można wywołać z listy problemów.
 - **Nowe projekty** z szablonu aplikacji, z twojego folderu szablonów, z GitHub (wpisz `name/project` albo wyszukaj) lub z pliku `.zip`, który masz. Programy w szablonie (`.exe`, `.bat` i podobne) są pomijane.
 - **Dokumentacja Ren'Py** obok twojej historii, z wyszukiwaniem: z twojego folderu Ren'Py albo jednorazowo wczytana z renpy.org po naciśnięciu przycisku.
-- **Ostrożnie z twoimi plikami:** zapisywane są tylko wiersze, które zmieniasz; komentarze, puste wiersze i końce wierszy zostają. Zmiany są zapisywane mniej więcej po sekundzie, **Cofnij** wraca krok po kroku przez wszystkie pliki, a z każdego zmienionego skryptu przechowywana jest jedna wcześniejsza kopia na każdy dzień. Jeśli inny program zmienił plik, który ty też zmieniłeś, aplikacja pyta.
+- **Ostrożnie z twoimi plikami:** zapisywane są tylko wiersze, które zmieniasz; komentarze, puste wiersze i końce wierszy zostają. Zmiany są zapisywane mniej więcej po sekundzie, **Cofnij** wraca krok po kroku przez wszystkie pliki, a z każdego zmienionego skryptu, dźwięku i wideo przechowywana jest jedna wcześniejsza kopia na każdy dzień. Jeśli inny program zmienił plik, który ty też zmieniłeś, aplikacja pyta.
 - **Wersja twojej noweli:** oznacza betę, alfę lub demo (`1.0.1d`) i może sama liczyć w górę (wyłączone).
 - **✨ Asystent (opcjonalny, wyłączony):** odpowiada na pytania o twój skrypt i proponuje zmiany. Każda zmiana jest najpierw pokazywana i sprawdzana przez własny czytnik skryptów aplikacji; nic nie trafia do skryptu, dopóki nie naciśniesz **Wstaw**. Kto odpowiada, wybierasz ty: **Claude** (własny klucz, `api.anthropic.com`), **OpenRouter** (własny klucz, `openrouter.ai`; darmowe modele prowadzą dostawcy, którzy mogą przechowywać to, co wysyłasz, i karta o tym mówi), **Inna usługa** (dowolny adres i klucz zgodny z OpenAI, który wpiszesz) lub **Na tym komputerze** (Ollama pod `127.0.0.1:11434`: nic nie opuszcza twojego komputera).
 - **AI nie pokazuje się, dopóki tego nie chcesz.** Ustawienia → **Pokazuj funkcje AI** jest na początku wyłączone: dopóki tego nie włączysz, nic nigdy nie jest wysyłane do AI.
@@ -82,7 +87,7 @@ Plik .exe działa z każdego folderu, w którym go umieścisz, i możesz go w ka
 - **Twoje nowele** zostają tam, gdzie są. Nowe trafiają do `Documents\Ren'Py projects` lub do folderu, który wybierzesz.
 - **Własne rzeczy aplikacji** są w jednym folderze twojego konta Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: jej ustawienia, ostatnio otwierane projekty, twoje klucze AI, jeśli je dodasz, lista błędów, dokumentacja Ren'Py, jeśli kazałeś ją wczytać z renpy.org, oraz to, co nie było jeszcze zapisane przy zamknięciu.
-  - `Files`: wcześniejsze kopie twoich skryptów (jedna dziennie), twój folder szablonów i ostatnie sprawdzenie Ren'Py.
+  - `Files`: wcześniejsze kopie twoich skryptów, dźwięków i wideo (jedna dziennie), twój folder szablonów i ostatnie sprawdzenie Ren'Py.
   - `bin`: mały program pomocniczy, jeśli aplikacja go potrzebuje (sprawdzany względem jego SHA-256 przed każdym uruchomieniem).
 - **Klucze (twoje klucze AI) są przechowywane w postaci zaszyfrowanej** przez własną ochronę Windows dla twojego konta (DPAPI).
 
@@ -90,8 +95,8 @@ Plik .exe działa z każdego folderu, w którym go umieścisz, i możesz go w ka
 
 | | |
 |---|---|
-| **Czyta** | Projekt, który otwierasz, folder Ren'Py, który dodajesz (jego wersję, dokumentację i listę poleceń), oraz pliki, które wczytujesz. |
-| **Zapisuje** | Skrypty, które zmieniasz, i pliki, które wczytujesz, w otwartym projekcie; nowe projekty; swój własny folder wymieniony wyżej. |
+| **Czyta** | Projekt, który otwierasz, folder Ren'Py, który dodajesz (jego wersję, dokumentację i listę poleceń), oraz pliki, które wczytujesz. Gdy naciśniesz przycisk dodawania folderu Ren'Py, aplikacja szuka folderów z "renpy" w nazwie obok twojego projektu, w Documents, Downloads, Desktop i twoim własnym folderze oraz na najwyższym poziomie twoich dysków i w kilku typowych folderach na nich (takich jak Games i Program Files). |
+| **Zapisuje** | Skrypty, które zmieniasz, dźwięki, wideo i obrazy, które zapisujesz, oraz pliki, które wczytujesz, w otwartym projekcie; nowe projekty; swój własny folder wymieniony wyżej. |
 | **Usuwa** | Pliki, które usuwasz z projektu, trafiają po pytaniu do Kosza. |
 | **Uruchamia** | Twój własny Ren'Py, gdy naciśniesz **▶ Uruchom**, poprosisz o sprawdzenie Ren'Py, tworzysz nowy projekt (Ren'Py tworzy jego menu) lub otwierasz jego launcher. Nowela to program: uruchamiaj tylko projekty i szablony od osób, którym ufasz. |
 | **Notatki od aGoldenHub** | Gdy aplikacja działa, mniej więcej dwa razy na sekundę szuka dwóch małych plików z notatkami w swoim folderze `Settings`: `quit.txt`, zostawianego przez [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) przed aktualizacją, odinstalowaniem lub zamknięciem aplikacji albo przez drugą kopię tej aplikacji, gdy wybierzesz w niej **Wymuś zamknięcie**, oraz `raise.txt`, zostawianego przez aGoldenHub, gdy klikniesz tam aplikację, która jest już otwarta. Aplikacja usuwa notatkę i nic z niej nie czyta. Nic nie trafia do internetu. |
@@ -115,7 +120,7 @@ To pełna lista adresów w kodzie, razem z tymi, które sam wpisujesz. Twoja now
 
 ## Okienka i okna poleceń
 
-Pytania i komunikaty to własne okienka aplikacji; tylko wybieranie pliku lub folderu korzysta z okna samego Windows. Okno poleceń pojawia się tylko podczas instalowania aktualizacji (wiersz polecenia Windows czeka, aż aplikacja się zamknie, podstawia nową wersję, otwiera ją ponownie i sam się zamyka) oraz przy **Zresetuj aplikację** / **Odinstaluj** w Strefie zagrożenia.
+Pytania i komunikaty to własne okienka aplikacji; tylko wybieranie pliku lub folderu korzysta z okna samego Windows. **Osobne okno** otwiera jedno dodatkowe okno z podglądem; zamyka się ono razem z aplikacją. Okno poleceń pojawia się tylko podczas instalowania aktualizacji (wiersz polecenia Windows czeka, aż aplikacja się zamknie, podstawia nową wersję, otwiera ją ponownie i sam się zamyka) oraz przy **Zresetuj aplikację** / **Odinstaluj** w Strefie zagrożenia.
 
 **Wymuś zamknięcie** (proponowane, gdy otwierasz drugą kopię, a jedna jest już otwarta): jeśli otwarta kopia działa jako administrator i Windows odmawia jej zamknięcia, informuje o tym okienko i najpierw pyta. Dopiero po **Tak** aplikacja uruchamia raz Windows PowerShell, aby poprosić Windows o uprawnienia administratora (Windows pokazuje własne pytanie) i zamknąć tę kopię; nic innego nie jest uruchamiane.
 
@@ -147,15 +152,16 @@ zapyta jeszcze raz i pokaże dokładnie, co znika, a co zostaje; nic się nie dz
 
 - **Zresetuj aplikację** opróżnia jej folder `Settings` i otwiera ją ponownie.
 - **Odinstaluj** usuwa jej `Settings` i `bin`, skróty i uruchamianie z Windows, a potem mówi ci, gdzie jest plik .exe.
-  Wcześniejsze kopie twoich skryptów i twój folder szablonów zostają, chyba że zaznaczysz **Usuń też moje zapisane pliki** (na początku niezaznaczone).
+  Wcześniejsze kopie twoich skryptów, dźwięków i wideo oraz twój folder szablonów zostają, chyba że zaznaczysz **Usuń też moje zapisane pliki** (na początku niezaznaczone).
 
 **Ręcznie:** zamknij aplikację (także w zasobniku), usuń `aGoldenNovelMaker.exe` stamtąd, gdzie go umieściłeś, a potem `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Jeśli włączyłeś *Uruchom z Windowsem*, najpierw to wyłącz.
 
 ## Uwagi
 
-- Pierwsza publiczna wersja. Zachowaj kopię projektu (lub użyj Git), zanim wypróbujesz ją na noweli, na której ci zależy.
-- Ekrany i obrazy są rysowane podobnie do tego, jak rysuje je Ren'Py, nie dokładnie tak samo: **▶ Uruchom** pokazuje prawdziwy wygląd. Ekranów, które kod Python buduje dopiero w trakcie działania noweli, nie da się narysować; zostają kodem.
+- To wciąż młoda aplikacja. Zachowaj kopię projektu (lub użyj Git), zanim wypróbujesz ją na noweli, na której ci zależy.
+- Sceny i ekrany rysuje ta aplikacja, podobnie do Ren'Py, ale nie sam Ren'Py: **▶ Uruchom** pokazuje prawdziwy wygląd. Ekranów, które kod Python buduje dopiero w trakcie działania noweli, nie da się narysować; zostają kodem.
+- Wideo, które potrafi odtworzyć tylko Ren'Py (takie jak `.avi` i `.mpg`), jest na liście, ale nie można go tu pokazać ani zmienić.
 - Nie ma jeszcze wersji dla Linux, Mac ani na telefon.
 - Edytor kodu w środku to [CodeMirror 5](https://codemirror.net/5/) (licencja MIT, zobacz `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) autorstwa Kirill Live pokazał, jak dobre jest drzewo historii; nie ma tu nic z jego kodu.
 - Projekt hobbystyczny, udostępniany w obecnej postaci, bez gwarancji.
@@ -171,4 +177,4 @@ Zobacz [CHANGELOG.md](CHANGELOG.md). Każde wydanie wymienia też pliki zmienion
 
 ## O programie
 
-Program do tworzenia visual novel dla Ren'Py na Windows: drzewo historii, bloki i kod, sceny, postacie, ekrany, transformacje i tłumaczenia. Edytuje twoje własne skrypty .rpy. Bez konta, bez śledzenia.
+Program do tworzenia visual novel dla Ren'Py na Windows: drzewo historii, bloki i kod, sceny, postacie, ekrany, transformacje, dźwięki, wideo, reguły budowania i tłumaczenia. Edytuje twoje własne skrypty .rpy. Bez konta, bez śledzenia.

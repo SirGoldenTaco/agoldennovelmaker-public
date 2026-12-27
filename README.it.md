@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@ le battute e i file del tuo romanzo non vengono mai tradotti.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="La storia come albero"></a><br><b>La storia come albero</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="La stessa storia a blocchi"></a><br><b>La stessa storia a blocchi</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Schermate"></a><br><b>Schermate</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Personaggi (tema chiaro)"></a><br><b>Personaggi (tema chiaro)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Trasformazioni"></a><br><b>Trasformazioni</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Lingue del romanzo"></a><br><b>Lingue del romanzo</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Audio"></a><br><b>Audio</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Video"></a><br><b>Video</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Crea gioco"></a><br><b>Crea gioco</b></td></tr>
 </table>
 
 <sub>Le schermate sono dell'app stessa con un romanzo inventato, “Harbour Lights”.</sub>
@@ -42,23 +44,26 @@ le battute e i file del tuo romanzo non vengono mai tradotti.
 
 La prima volta che la apri (e una volta dopo un aggiornamento), una breve **Avvia la configurazione** ripercorre ogni impostazione, una schermata alla volta. Nulla cambia a meno che tu non lo cambi; **Salta la configurazione iniziale** lascia tutto com'è.
 
-Poi apri un progetto che hai già (la cartella che contiene una cartella `game`), oppure creane uno nuovo. Per avviare il tuo romanzo, e perché l'app sappia esattamente cosa può fare la tua versione, aggiungi la tua cartella di Ren'Py (quella che contiene `renpy.exe`): **Impostazioni → Ren'Py**.
+Poi apri un progetto che hai già (la cartella che contiene una cartella `game`), creane uno nuovo, oppure premi **Prova il romanzo di esempio** per dare prima un'occhiata in una breve storia inventata. Per avviare il tuo romanzo, e perché l'app sappia esattamente cosa può fare la tua versione, aggiungi la tua cartella di Ren'Py: **Impostazioni → Ren'Py**. Lì sono elencate quelle che l'app trova sul tuo PC, comunque si chiami la cartella (`renpy-8.3.3-sdk`, …), oppure scegli tu stesso `renpy.exe`.
 
 ## Cosa fa
 
 - **La storia, in tre modi:** **Albero** (una scheda illustrata per ogni riga, rami per ogni scelta), **Blocchi** (un blocco colorato per riga, con elenchi da cui scegliere) e **Codice** (colori, compressione, cerca e sostituisci, suggerimenti con Ctrl + Spazio). Sono lo stesso file: una modifica in uno compare negli altri. I file si aprono in schede, e **Tutti i file come mappa** mostra come gli script portano l'uno all'altro.
-- **La scena accanto:** ciò che il lettore vede a quella riga. Cambia chi parla e cosa dice, aggiungi o togli personaggi, e imposta per ciascuno come entra, dove sta e come esce.
+- **La scena accanto:** ciò che il lettore vede a quella riga, nel riquadro di testo, con i font e i pulsanti di scelta del tuo gioco, con le sue tinte (`matrixcolor`), la sfocatura e gli shader. Cambia chi parla e cosa dice, aggiungi o togli personaggi, e imposta per ciascuno come entra, dove sta e come esce. **Stacca** la apre in una finestra a sé alla dimensione reale del gioco, e segue mentre scrivi.
 - **Personaggi:** tutti quelli creati con `Character()`: nome, colore, le loro immagini e dove parlano.
 - **Immagini:** ogni immagine e animazione (`image`), riprodotta come si muove.
 - **Valori:** ogni `define`, `default` e `persistent`, e dove è usato.
-- **Schermate:** i menu `screen` disegnati in modo simile a come li disegna Ren'Py. Trascina un elemento, cambia le sue impostazioni o aggiungine uno.
-- **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine.
+- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**.
+- **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine, anche quelli che vengono eseguiti una volta sola o solo quando ci si passa sopra col puntatore.
+- **Audio:** ascolta ogni suono e guardalo come un'onda. Tieni, taglia via, silenzia o sfuma una parte; rendilo più forte o più piano, più veloce o più lento, fallo girare senza salti, mettici dentro un altro suono o sovrapponine uno. Salva come `.ogg` o `.wav`.
+- **Video:** riproduci ogni video fotogramma per fotogramma. Tieni una parte, taglia i bordi, giralo, cambia dimensioni, velocità e audio, sfumalo o salva un momento come immagine. Salva come `.webm`.
 - **Lingue:** la cartella `tl` del tuo romanzo come elenco: la tua riga a sinistra, la traduzione a destra, e ciò che manca ancora.
+- **Crea gioco:** cosa finisce nel gioco completo: `build.classify`, `build.archive` e `build.documentation` come elenchi che modifichi e metti in ordine. Per ogni file mostra dove va e quale regola l'ha deciso. Poi è il launcher di Ren'Py a creare il gioco.
 - **La tua versione di Ren'Py:** legge la versione dal progetto o dalla tua cartella di Ren'Py e segnala, con la riga, ciò che quella versione non sa ancora fare. Per esempio, `while` funziona nella storia ma mai dentro uno `screen`, e Ren'Py 7 esegue Python 2.7.
 - **▶ Avvia** avvia il romanzo con il tuo Ren'Py, **Avvia da qui** lo avvia dalla riga in cui sei, e il controllo proprio di Ren'Py (lint) si può chiedere dall'elenco dei problemi.
 - **Nuovi progetti** dal modello dell'app, dalla tua cartella modello, da GitHub (scrivi `name/project`, o cerca) oppure da uno `.zip` che hai. I programmi dentro un modello (`.exe`, `.bat` e simili) vengono lasciati fuori.
 - **La documentazione di Ren'Py** accanto alla tua storia, con ricerca: dalla tua cartella di Ren'Py, o letta una volta da renpy.org quando premi il pulsante.
-- **Attenta ai tuoi file:** vengono scritte solo le righe che cambi; commenti, righe vuote e fine riga restano. Le modifiche si salvano circa un secondo dopo, **Annulla** torna indietro passo per passo su tutti i file, e si conserva una copia precedente di ogni script modificato per ogni giorno. Se un altro programma ha modificato un file che hai modificato anche tu, l'app lo chiede.
+- **Attenta ai tuoi file:** vengono scritte solo le righe che cambi; commenti, righe vuote e fine riga restano. Le modifiche si salvano circa un secondo dopo, **Annulla** torna indietro passo per passo su tutti i file, e si conserva una copia precedente di ogni script, suono e video modificato per ogni giorno. Se un altro programma ha modificato un file che hai modificato anche tu, l'app lo chiede.
 - **Versione del tuo romanzo:** indica una beta, un'alfa o una demo (`1.0.1d`), e può aumentare da sé (disattivato).
 - **✨ Assistente (facoltativo, disattivato):** risponde alle domande sul tuo script e suggerisce modifiche. Ogni modifica viene prima mostrata e controllata dal lettore di script dell'app; non entra nulla prima che tu prema **Inseriscila**. Chi risponde lo scegli tu: **Claude** (la tua chiave, `api.anthropic.com`), **OpenRouter** (la tua chiave, `openrouter.ai`; i modelli gratuiti sono eseguiti da fornitori che possono conservare ciò che invii, e la scheda lo dice), **Altro servizio** (qualsiasi indirizzo e chiave compatibili con OpenAI che scrivi) o **Su questo PC** (Ollama su `127.0.0.1:11434`: niente lascia il tuo computer).
 - **L'AI resta fuori dalla vista finché non la vuoi.** Impostazioni → **Mostra le funzioni AI** all'inizio è disattivato: finché non lo attivi, non viene mai inviato nulla a un'AI.
@@ -82,7 +87,7 @@ Il file .exe funziona da qualsiasi cartella in cui lo metti, e puoi spostarlo qu
 - **I tuoi romanzi** restano dove sono. Quelli nuovi vanno in `Documents\Ren'Py projects`, o in una cartella che scegli.
 - **Le cose dell'app** sono in un'unica cartella del tuo account Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: le sue impostazioni, i progetti aperti di recente, le tue chiavi AI se ne aggiungi, il suo elenco di errori, la documentazione di Ren'Py se l'hai fatta leggere da renpy.org, e ciò che non era ancora salvato alla chiusura.
-  - `Files`: le copie precedenti dei tuoi script (una al giorno), la tua cartella modello e l'ultimo controllo di Ren'Py.
+  - `Files`: le copie precedenti dei tuoi script, suoni e video (una al giorno), la tua cartella modello e l'ultimo controllo di Ren'Py.
   - `bin`: un piccolo programma di supporto se l'app ne ha bisogno (controllato con il suo SHA-256 prima di ogni avvio).
 - **Le chiavi (le tue chiavi AI) sono conservate cifrate** con la protezione di Windows per il tuo account (DPAPI).
 
@@ -90,8 +95,8 @@ Il file .exe funziona da qualsiasi cartella in cui lo metti, e puoi spostarlo qu
 
 | | |
 |---|---|
-| **Legge** | Il progetto che apri, la cartella di Ren'Py che aggiungi (la sua versione, la documentazione e l'elenco dei comandi) e i file che importi. |
-| **Scrive** | Gli script che modifichi e i file che importi, dentro il progetto aperto; i nuovi progetti; la sua cartella qui sopra. |
+| **Legge** | Il progetto che apri, la cartella di Ren'Py che aggiungi (la sua versione, la documentazione e l'elenco dei comandi) e i file che importi. Quando premi il pulsante per aggiungere una cartella di Ren'Py, cerca le cartelle con "renpy" nel nome accanto al tuo progetto, in Documenti, Download, Desktop e nella tua cartella personale, e nella radice delle tue unità e in alcune cartelle abituali al loro interno (come Games e Program Files). |
+| **Scrive** | Gli script che modifichi, i suoni, i video e le immagini che salvi e i file che importi, dentro il progetto aperto; i nuovi progetti; la sua cartella qui sopra. |
 | **Elimina** | I file che togli da un progetto vanno nel Cestino, dopo una domanda. |
 | **Avvia** | Il tuo Ren'Py, quando premi **▶ Avvia**, chiedi il controllo di Ren'Py, crei un nuovo progetto (Ren'Py ne crea i menu) o apri il suo launcher. Un romanzo è un programma: avvia solo progetti e modelli di persone di cui ti fidi. |
 | **Note da aGoldenHub** | Mentre l'app è in esecuzione, circa due volte al secondo cerca due piccoli file di nota nella propria cartella `Settings`: `quit.txt`, lasciato da [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) prima di aggiornare, disinstallare o chiudere l'app, oppure da una seconda copia di questa app quando scegli **Forza la chiusura**, e `raise.txt`, lasciato da aGoldenHub quando lì fai clic sull'app mentre è già aperta. L'app elimina la nota e non ne legge nulla. Niente va online. |
@@ -115,7 +120,7 @@ Questo è l'elenco completo degli indirizzi nel codice, insieme a quelli che scr
 
 ## Finestre a comparsa e finestre dei comandi
 
-Domande e messaggi sono le finestre dell'app; solo la scelta di un file o di una cartella usa la finestra di Windows. Una finestra dei comandi compare solo mentre si installa un aggiornamento (il prompt dei comandi di Windows attende che l'app si chiuda, mette al suo posto la nuova versione, la riapre e si chiude), e per **Ripristina l'app** / **Disinstalla** nella Zona pericolosa.
+Domande e messaggi sono le finestre dell'app; solo la scelta di un file o di una cartella usa la finestra di Windows. **Stacca** apre una finestra in più per l'anteprima; si chiude con l'app. Una finestra dei comandi compare solo mentre si installa un aggiornamento (il prompt dei comandi di Windows attende che l'app si chiuda, mette al suo posto la nuova versione, la riapre e si chiude), e per **Ripristina l'app** / **Disinstalla** nella Zona pericolosa.
 
 **Forza la chiusura** (proposta quando apri una seconda copia mentre una è già aperta): se la copia aperta è in esecuzione come amministratore e Windows rifiuta di chiuderla, una finestra lo dice e chiede prima. Solo dopo **Sì** l'app avvia una volta Windows PowerShell per chiedere a Windows i diritti di amministratore (Windows mostra la propria domanda) e chiudere quella copia; non viene eseguito altro.
 
@@ -147,15 +152,16 @@ chiede ancora una volta e mostra esattamente cosa va via e cosa resta; non succe
 
 - **Ripristina l'app** svuota la sua cartella `Settings` e la riapre.
 - **Disinstalla** rimuove le cartelle `Settings` e `bin`, i collegamenti e l'avvio con Windows, poi ti dice dove si trova il file .exe.
-  Le copie precedenti dei tuoi script e la tua cartella modello restano, a meno che tu non spunti **Elimina anche i miei file salvati** (all'inizio non spuntata).
+  Le copie precedenti dei tuoi script, suoni e video e la tua cartella modello restano, a meno che tu non spunti **Elimina anche i miei file salvati** (all'inizio non spuntata).
 
 **A mano:** chiudila (anche dall'area di notifica), elimina `aGoldenNovelMaker.exe` da dove l'hai messo, poi `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Se hai attivato *Avvia con Windows*, disattivalo prima.
 
 ## Note
 
-- La prima versione pubblica. Conserva una copia del tuo progetto (o usa Git) prima di provarla su un romanzo a cui tieni.
-- Schermate e immagini sono disegnate in modo simile a come le disegna Ren'Py, non identico: **▶ Avvia** mostra il risultato reale. Le schermate che il codice Python costruisce mentre il romanzo è in esecuzione non si possono disegnare; restano come codice.
+- È ancora un'app giovane. Conserva una copia del tuo progetto (o usa Git) prima di provarla su un romanzo a cui tieni.
+- Scene e schermate sono disegnate da quest'app, in modo simile a Ren'Py ma non da Ren'Py stesso: **▶ Avvia** mostra il risultato reale. Le schermate che il codice Python costruisce mentre il romanzo è in esecuzione non si possono disegnare; restano come codice.
+- I video che solo Ren'Py sa riprodurre (come `.avi` e `.mpg`) sono elencati, ma qui non si possono mostrare né modificare.
 - Non c'è ancora una versione per Linux, Mac o telefono.
 - L'editor di codice al suo interno è [CodeMirror 5](https://codemirror.net/5/) (licenza MIT, vedi `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) di Kirill Live ha mostrato quanto sia utile un albero della storia; qui non c'è nulla del suo codice.
 - Un progetto amatoriale, fornito così com'è, senza garanzia.
@@ -171,4 +177,4 @@ Vedi [CHANGELOG.md](CHANGELOG.md). Ogni versione elenca anche i file modificati 
 
 ## Informazioni
 
-Un creatore di visual novel per Ren'Py su Windows: albero della storia, blocchi e codice, scene, personaggi, schermate, trasformazioni e traduzioni. Modifica i tuoi script .rpy. Nessun account, nessun tracciamento.
+Un creatore di visual novel per Ren'Py su Windows: albero della storia, blocchi e codice, scene, personaggi, schermate, trasformazioni, suoni, video, regole di compilazione e traduzioni. Modifica i tuoi script .rpy. Nessun account, nessun tracciamento.

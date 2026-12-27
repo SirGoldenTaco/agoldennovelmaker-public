@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > 本頁面為機器翻譯，可能有錯誤。以英文頁面為準：[README.md](README.md)
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="以樹狀顯示的故事"></a><br><b>以樹狀顯示的故事</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="同一個故事的積木檢視"></a><br><b>同一個故事的積木檢視</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="畫面"></a><br><b>畫面</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="角色（淺色主題）"></a><br><b>角色（淺色主題）</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="動態效果"></a><br><b>動態效果</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="小說的語言"></a><br><b>小說的語言</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="音訊"></a><br><b>音訊</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="影片"></a><br><b>影片</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="建置"></a><br><b>建置</b></td></tr>
 </table>
 
 <sub>螢幕截圖是應用程式本身搭配一部虛構小說 "Harbour Lights"。</sub>
@@ -42,23 +44,26 @@
 
 第一次開啟應用程式時（以及更新後一次），簡短的 **開始設定** 會逐一畫面帶您看過所有設定。除非您自己變更，否則什麼都不會改；**跳過開始設定** 會讓一切維持原樣。
 
-接著開啟您現有的專案（也就是含有 `game` 資料夾的那個資料夾），或建立一個新專案。要執行小說，並讓應用程式確切知道您的版本能做什麼，請新增您的 Ren'Py 資料夾（含有 `renpy.exe` 的那個）：**設定 → Ren'Py**。
+接著開啟您現有的專案（也就是含有 `game` 資料夾的那個資料夾）、建立一個新專案，或按下 **試試範例小說**，先在一個虛構的小故事裡四處看看。要執行小說，並讓應用程式確切知道您的版本能做什麼，請新增您的 Ren'Py 資料夾：**設定 → Ren'Py**。它會列出在您電腦上找到的那些，無論資料夾叫什麼名稱（`renpy-8.3.3-sdk`、…），您也可以自己挑選 `renpy.exe`。
 
 ## 功能
 
 - **故事的三種檢視：** **樹狀**（每行台詞一張圖片卡片，每個選項一條分支）、**積木**（每行一個彩色積木，內容從清單中挑選）和 **程式碼**（語法上色、摺疊、尋找和取代、按 Ctrl + Space 取得建議）。它們是同一個檔案：在一處修改，其他檢視會跟著顯示。檔案以分頁開啟，**以地圖檢視所有檔案** 會顯示腳本之間如何彼此通往。
-- **旁邊的場景：** 讀者在那一行看到的畫面。可以變更說話者和台詞、新增或移除角色，並為每個角色設定如何出現、站在哪裡、如何退場。
+- **旁邊的場景：** 讀者在那一行看到的畫面，使用您遊戲自己的文字框、字型和選項按鈕，並帶有它的色調（`matrixcolor`）、模糊和著色器。可以變更說話者和台詞、新增或移除角色，並為每個角色設定如何出現、站在哪裡、如何退場。**獨立視窗** 會依遊戲的實際大小在單獨的視窗中開啟它，並在您編寫時隨之更新。
 - **角色：** 所有用 `Character()` 建立的角色：名字、顏色、他們的圖片以及在哪裡說話。
 - **圖片：** 每張圖片和每個動畫（`image`），依實際動作播放。
 - **變數：** 每個 `define`、`default` 和 `persistent`，以及使用它的位置。
-- **畫面：** `screen` 選單，繪製效果接近 Ren'Py 的實際畫面。可以拖曳元件、修改其設定或新增元件。
-- **動態效果：** 一步一步編排動作，並在您自己的圖片上試用。
+- **畫面：** `screen` 選單，依您遊戲自己的外觀繪製：`gui.rpy` 的字型、大小和顏色，以及遊戲 `gui` 資料夾中的按鈕和外框圖片。可以拖曳元件、修改其設定或新增元件。**顯示為** 可試看畫面的每個 `if`，**獨立視窗** 在這裡也能用。
+- **動態效果：** 一步一步編排動作，並在您自己的圖片上試用，也包括只執行一次或只在滑鼠指向時執行的動作。
+- **音訊：** 聆聽每一個聲音，並以波形檢視。保留、剪掉、靜音或淡化某一段；調得更大聲或更小聲、更快或更慢，讓它無跳接地循環，插入另一個聲音或在上面疊加一個。儲存為 `.ogg` 或 `.wav`。
+- **影片：** 逐格播放每一部影片。保留某一段、裁掉邊緣、旋轉、變更尺寸、速度和聲音、加上淡化，或把某一瞬間儲存為圖片。儲存為 `.webm`。
 - **語言：** 以清單顯示小說的 `tl` 資料夾：左邊是原文行，右邊是譯文，以及還缺哪些內容。
+- **建置：** 決定哪些內容放入完成的遊戲：`build.classify`、`build.archive` 和 `build.documentation` 以清單呈現，供您修改和排序。每個檔案都會顯示它的去處，以及是哪條規則決定的。接著由 Ren'Py 自己的啟動器製作遊戲。
 - **您的 Ren'Py 版本：** 從專案或您的 Ren'Py 資料夾讀取版本，並連同所在行標示出該版本尚未支援的內容。例如，`while` 可以用在故事中，但絕不能用在 `screen` 裡，而 Ren'Py 7 執行的是 Python 2.7。
 - **▶ 執行** 用您的 Ren'Py 啟動小說，**從這裡執行** 從目前所在的行啟動，也可以在問題清單中要求執行 Ren'Py 自己的檢查（lint）。
 - **新增專案**：可使用應用程式內建的範本、您自己的範本資料夾、GitHub（輸入 `name/project` 或搜尋），或您手上的 `.zip` 檔。範本中的程式（`.exe`、`.bat` 等）會被略過。
 - **Ren'Py 說明文件** 就在故事旁邊，可供搜尋：來自您的 Ren'Py 資料夾，或在您按下按鈕時從 renpy.org 讀取一次。
-- **謹慎對待您的檔案：** 只寫入您改過的行；註解、空行和換行字元維持不變。變更約一秒後儲存，**復原** 可跨所有檔案逐步退回，每個改過的腳本每天保留一份較早的複本。若另一個程式改了您也改過的檔案，應用程式會詢問您。
+- **謹慎對待您的檔案：** 只寫入您改過的行；註解、空行和換行字元維持不變。變更約一秒後儲存，**復原** 可跨所有檔案逐步退回，每個改過的腳本、聲音和影片每天保留一份較早的複本。若另一個程式改了您也改過的檔案，應用程式會詢問您。
 - **小說版本號：** 標示 beta 版、alpha 版或試玩版（`1.0.1d`），並可自動累加（預設關閉）。
 - **✨ 助理（選用，預設關閉）：** 回答關於腳本的問題並提出修改建議。每項修改都會先顯示出來，並由應用程式自己的腳本讀取器檢查；在您按下 **寫入** 之前，不會寫入任何內容。由誰回答由您決定：**Claude**（您自己的金鑰，`api.anthropic.com`）、**OpenRouter**（您自己的金鑰，`openrouter.ai`；免費模型由可能保留您所傳內容的供應商執行，卡片上會註明）、**其他服務**（您輸入的任何相容 OpenAI 的位址和金鑰）或 **這台電腦**（位於 `127.0.0.1:11434` 的 Ollama：任何內容都不會離開您的電腦）。
 - **不想用時，AI 不會出現。** 設定 → **顯示 AI 功能** 一開始是關閉的：在您開啟之前，絕不會傳送任何內容給 AI。
@@ -82,7 +87,7 @@
 - **您的小說** 留在原處。新小說會放在 `Documents\Ren'Py projects`，或您挑選的資料夾。
 - **應用程式自己的東西** 放在您 Windows 帳戶的一個資料夾 `C:\Users\<you>\aGolden\aGoldenNovelMaker`：
   - `Settings`：它的設定、您最近開啟過的專案、您新增的 AI 金鑰（如有）、它的錯誤清單、您讓它從 renpy.org 讀取過的 Ren'Py 說明文件（如有），以及關閉時尚未儲存的內容。
-  - `Files`：腳本的較早複本（每天一份）、您自己的範本資料夾，以及 Ren'Py 最近一次檢查的結果。
+  - `Files`：腳本、聲音和影片的較早複本（每天一份）、您自己的範本資料夾，以及 Ren'Py 最近一次檢查的結果。
   - `bin`：應用程式需要時使用的小型輔助程式（每次啟動前都會以 SHA-256 核對）。
 - **金鑰（您的 AI 金鑰）以加密方式保存**，使用 Windows 為您帳戶提供的保護機制（DPAPI）。
 
@@ -90,8 +95,8 @@
 
 | | |
 |---|---|
-| **讀取** | 您開啟的專案、您新增的 Ren'Py 資料夾（版本、說明文件和指令清單），以及您匯入的檔案。 |
-| **寫入** | 您修改的腳本和匯入的檔案（在開啟中的專案內）；新專案；上述它自己的資料夾。 |
+| **讀取** | 您開啟的專案、您新增的 Ren'Py 資料夾（版本、說明文件和指令清單），以及您匯入的檔案。當您按下新增 Ren'Py 資料夾的按鈕時，它會在您的專案旁邊、「文件」、「下載」、「桌面」和您自己的使用者資料夾中，以及各磁碟機的根目錄和那裡的幾個常見資料夾（例如 Games 和 Program Files）中，尋找名稱裡帶有 "renpy" 的資料夾。 |
+| **寫入** | 您修改的腳本、您儲存的聲音、影片和圖片以及匯入的檔案（在開啟中的專案內）；新專案；上述它自己的資料夾。 |
 | **刪除** | 您從專案移除的檔案，會在詢問後移至資源回收筒。 |
 | **啟動** | 您自己的 Ren'Py：當您按下 **▶ 執行**、要求 Ren'Py 檢查、建立新專案（選單由 Ren'Py 產生）或開啟其啟動器時。小說本身就是程式：只執行您信任的人提供的專案和範本。 |
 | **來自 aGoldenHub 的便條** | 應用程式執行期間，大約每秒兩次查看它自己的 `Settings` 資料夾中是否有兩個小便條檔：`quit.txt`，由 [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) 在更新、解除安裝或關閉本應用程式之前留下，或由本應用程式的第二個複本在您選擇其 **強制關閉** 時留下；以及 `raise.txt`，當您在 aGoldenHub 中點選已經開啟的本應用程式時由它留下。應用程式會刪除便條，不讀取其中任何內容。沒有任何東西傳到網路上。 |
@@ -115,7 +120,7 @@
 
 ## 彈出視窗和命令視窗
 
-提問和訊息使用應用程式自己的彈出視窗；只有挑選檔案或資料夾時使用 Windows 自己的視窗。命令視窗只在安裝更新時出現（Windows 自己的命令提示字元等待應用程式關閉，放入新版本，重新開啟應用程式，然後自行關閉），以及在危險區域中執行 **重置應用程式** / **解除安裝** 時出現。
+提問和訊息使用應用程式自己的彈出視窗；只有挑選檔案或資料夾時使用 Windows 自己的視窗。**獨立視窗** 會為預覽另外開啟一個視窗；它會隨應用程式一起關閉。命令視窗只在安裝更新時出現（Windows 自己的命令提示字元等待應用程式關閉，放入新版本，重新開啟應用程式，然後自行關閉），以及在危險區域中執行 **重置應用程式** / **解除安裝** 時出現。
 
 **強制關閉**（在已開啟一個複本時又開啟第二個複本時提供）：如果開啟中的那個複本以系統管理員身分執行，而 Windows 拒絕關閉它，彈出視窗會說明情況並先徵詢您。只有在選擇 **是** 之後，應用程式才會啟動一次 Windows PowerShell，向 Windows 要求系統管理員權限（Windows 會顯示它自己的詢問）並關閉那個複本；不會執行其他任何東西。
 
@@ -147,15 +152,16 @@
 
 - **重置應用程式** 會清空它的 `Settings` 資料夾並重新開啟應用程式。
 - **解除安裝** 會移除它的 `Settings` 和 `bin`、捷徑以及隨 Windows 啟動的項目，然後告訴您 .exe 在哪裡。
-  腳本的較早複本和您的範本資料夾會保留，除非您勾選 **同時刪除我儲存的檔案**（一開始未勾選）。
+  腳本、聲音和影片的較早複本以及您的範本資料夾會保留，除非您勾選 **同時刪除我儲存的檔案**（一開始未勾選）。
 
 **手動：** 關閉應用程式（也要從系統匣關閉），刪除您所放位置的 `aGoldenNovelMaker.exe`，再刪除 `C:\Users\<you>\aGolden\aGoldenNovelMaker`。
 如果您開啟過 *隨 Windows 啟動*，請先關閉它。
 
 ## 注意事項
 
-- 這是第一個公開版本。在您重視的小說上試用之前，請先保留專案的複本（或使用 Git）。
-- 畫面和圖片的繪製接近 Ren'Py 的效果，但並非完全一樣：**▶ 執行** 顯示實際樣子。由 Python 程式碼在小說執行時建立的畫面無法繪製，會維持程式碼形式。
+- 這還是一個年輕的應用程式。在您重視的小說上試用之前，請先保留專案的複本（或使用 Git）。
+- 場景和畫面由本應用程式繪製，接近 Ren'Py 的效果，但並非由 Ren'Py 本身繪製：**▶ 執行** 顯示實際樣子。由 Python 程式碼在小說執行時建立的畫面無法繪製，會維持程式碼形式。
+- 只有 Ren'Py 能播放的影片（例如 `.avi` 和 `.mpg`）會列出來，但無法在這裡顯示或修改。
 - 目前還沒有 Linux、Mac 或手機版本。
 - 內建的程式碼編輯器是 [CodeMirror 5](https://codemirror.net/5/)（MIT 授權，見 `web/vendor/codemirror-LICENSE.txt`）。Kirill Live 的 [Tuesday JS](https://kirill-live.itch.io/tuesday-js) 展示了故事樹可以多麼好用；這裡沒有使用它的任何程式碼。
 - 這是業餘專案，依現狀提供，不附任何擔保。
@@ -171,4 +177,4 @@
 
 ## 關於
 
-Windows 上的 Ren'Py 視覺小說製作工具：故事樹、積木和程式碼、場景、角色、畫面、動態效果和翻譯。它直接編輯您自己的 .rpy 腳本。不需帳戶，不做任何追蹤。
+Windows 上的 Ren'Py 視覺小說製作工具：故事樹、積木和程式碼、場景、角色、畫面、動態效果、聲音、影片、建置規則和翻譯。它直接編輯您自己的 .rpy 腳本。不需帳戶，不做任何追蹤。

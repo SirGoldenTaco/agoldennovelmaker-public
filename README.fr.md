@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@ les répliques et les fichiers de votre roman ne sont jamais traduits.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="L'histoire sous forme d'arbre"></a><br><b>L'histoire sous forme d'arbre</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="La même histoire en blocs"></a><br><b>La même histoire en blocs</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Écrans"></a><br><b>Écrans</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Personnages (thème clair)"></a><br><b>Personnages (thème clair)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transformations"></a><br><b>Transformations</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Langues du roman"></a><br><b>Langues du roman</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Audio"></a><br><b>Audio</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Vidéo"></a><br><b>Vidéo</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Générer"></a><br><b>Générer</b></td></tr>
 </table>
 
 <sub>Les captures d'écran montrent l'application elle-même avec un roman inventé, « Harbour Lights ».</sub>
@@ -42,23 +44,26 @@ les répliques et les fichiers de votre roman ne sont jamais traduits.
 
 À la première ouverture (et une fois après une mise à jour), une courte **Configuration de départ** passe en revue tous les réglages, un écran à la fois. Rien ne change si vous ne le changez pas ; **Passer la configuration** laisse tout comme c'est.
 
-Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossier `game`), ou créez-en un nouveau. Pour lancer votre roman, et pour que l'application sache exactement ce que votre version peut faire, ajoutez votre dossier Ren'Py (celui qui contient `renpy.exe`) : **Paramètres → Ren'Py**.
+Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossier `game`), créez-en un nouveau, ou appuyez sur **Essayer le roman d'exemple** pour faire d'abord un tour dans une courte histoire inventée. Pour lancer votre roman, et pour que l'application sache exactement ce que votre version peut faire, ajoutez votre dossier Ren'Py : **Paramètres → Ren'Py**. L'application y liste ceux qu'elle trouve sur votre PC, quel que soit le nom du dossier (`renpy-8.3.3-sdk`, …), ou vous choisissez vous-même `renpy.exe`.
 
 ## Ce qu'elle fait
 
 - **L'histoire, de trois façons :** **Arbre** (une carte illustrée pour chaque ligne, des branches pour chaque choix), **Blocs** (un bloc coloré par ligne, avec des listes où choisir) et **Code** (couleurs, repliage, recherche et remplacement, suggestions avec Ctrl + Espace). C'est le même fichier : un changement dans une vue apparaît dans les autres. Les fichiers s'ouvrent dans des onglets, et **Tous les fichiers en carte** montre comment les scripts mènent les uns aux autres.
-- **La scène à côté :** ce que le lecteur voit à cette ligne. Changez qui parle et ce qu'il dit, ajoutez ou retirez des personnages, et réglez pour chacun comment il arrive, où il se tient et comment il s'en va.
+- **La scène à côté :** ce que le lecteur voit à cette ligne, dans la boîte de texte, les polices et les boutons de choix de votre propre jeu, avec ses teintes (`matrixcolor`), son flou et ses shaders. Changez qui parle et ce qu'il dit, ajoutez ou retirez des personnages, et réglez pour chacun comment il arrive, où il se tient et comment il s'en va. **Détacher** l'ouvre dans sa propre fenêtre à la taille réelle du jeu, et elle suit pendant que vous écrivez.
 - **Personnages :** tous ceux créés avec `Character()` : nom, couleur, leurs images et les endroits où ils parlent.
 - **Images :** chaque image et chaque animation (`image`), jouée comme elle bouge.
 - **Valeurs :** chaque `define`, `default` et `persistent`, et où il est utilisé.
-- **Écrans :** les menus `screen`, dessinés de façon proche de ce que fait Ren'Py. Faites glisser un élément, changez ses réglages ou ajoutez-en un.
-- **Transformations :** des mouvements, étape par étape, essayés sur une de vos images.
+- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi.
+- **Transformations :** des mouvements, étape par étape, essayés sur une de vos images, y compris ceux qui ne s'exécutent qu'une fois ou seulement au survol.
+- **Audio :** écoutez chaque son et voyez-le sous forme d'onde. Gardez, découpez, rendez muet ou mettez en fondu un passage ; rendez-le plus fort ou plus faible, plus rapide ou plus lent, faites-le tourner en boucle sans à-coup, insérez-y un autre son ou superposez-en un. Enregistre en `.ogg` ou `.wav`.
+- **Vidéo :** lisez chaque vidéo image par image. Gardez un passage, rognez les bords, faites-la pivoter, changez sa taille, sa vitesse et son son, mettez-la en fondu ou enregistrez un instant comme image. Enregistre en `.webm`.
 - **Langues :** le dossier `tl` de votre roman sous forme de liste : votre ligne à gauche, la traduction à droite, et ce qui manque encore.
+- **Générer :** ce qui entre dans le jeu terminé : `build.classify`, `build.archive` et `build.documentation` sous forme de listes que vous modifiez et ordonnez. Pour chaque fichier, elle montre où il va et quelle règle en a décidé. Le lanceur de Ren'Py crée ensuite le jeu.
 - **Votre version de Ren'Py :** elle lit la version dans le projet ou dans votre dossier Ren'Py et signale, avec la ligne, ce que cette version ne peut pas encore faire. Par exemple, `while` fonctionne dans l'histoire mais jamais dans un `screen`, et Ren'Py 7 exécute Python 2.7.
 - **▶ Lancer** démarre le roman avec votre Ren'Py, **Lancer à partir d'ici** le démarre à la ligne où vous êtes, et la propre vérification de Ren'Py (lint) peut être demandée depuis la liste des problèmes.
 - **Nouveaux projets** à partir du modèle de l'application, de votre propre dossier modèle, de GitHub (tapez `name/project`, ou cherchez) ou d'un `.zip` que vous avez. Les programmes contenus dans un modèle (`.exe`, `.bat` et autres) sont laissés de côté.
 - **La documentation de Ren'Py** à côté de votre histoire, avec recherche : depuis votre dossier Ren'Py, ou lue une fois sur renpy.org quand vous appuyez sur le bouton.
-- **Prudente avec vos fichiers :** seules les lignes que vous changez sont écrites ; les commentaires, les lignes vides et les fins de ligne restent. Les changements sont enregistrés environ une seconde plus tard, **Annuler** revient en arrière étape par étape sur tous les fichiers, et une copie précédente de chaque script modifié est gardée pour chaque jour. Si un autre programme a modifié un fichier que vous avez aussi modifié, l'application vous le demande.
+- **Prudente avec vos fichiers :** seules les lignes que vous changez sont écrites ; les commentaires, les lignes vides et les fins de ligne restent. Les changements sont enregistrés environ une seconde plus tard, **Annuler** revient en arrière étape par étape sur tous les fichiers, et une copie précédente de chaque script, son et vidéo modifié est gardée pour chaque jour. Si un autre programme a modifié un fichier que vous avez aussi modifié, l'application vous le demande.
 - **Version de votre roman :** indique une bêta, une alpha ou une démo (`1.0.1d`), et peut augmenter toute seule (désactivé).
 - **✨ Assistant (facultatif, désactivé) :** répond aux questions sur votre script et suggère des changements. Chaque changement est d'abord montré et vérifié par le lecteur de scripts de l'application ; rien n'est inséré avant que vous appuyiez sur **L'insérer**. C'est vous qui choisissez qui répond : **Claude** (votre propre clé, `api.anthropic.com`), **OpenRouter** (votre propre clé, `openrouter.ai` ; les modèles gratuits sont exécutés par des fournisseurs qui peuvent conserver ce que vous envoyez, et la carte le dit), **Autre service** (toute adresse et clé compatibles avec OpenAI que vous saisissez) ou **Sur ce PC** (Ollama à `127.0.0.1:11434` : rien ne quitte votre ordinateur).
 - **L'IA reste hors de vue tant que vous n'en voulez pas.** Paramètres → **Afficher les fonctions d'IA** est désactivé au départ : tant que vous ne l'activez pas, rien n'est jamais envoyé à une IA.
@@ -82,7 +87,7 @@ Le .exe fonctionne depuis n'importe quel dossier où vous le mettez, et vous pou
 - **Vos romans** restent où ils sont. Les nouveaux vont dans `Documents\Ren'Py projects`, ou dans un dossier de votre choix.
 - **Les affaires de l'application** sont dans un seul dossier de votre compte Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker` :
   - `Settings` : ses réglages, les projets ouverts récemment, vos clés d'IA si vous en ajoutez, sa liste d'erreurs, la documentation de Ren'Py si vous l'avez fait lire sur renpy.org, et ce qui n'était pas encore enregistré à la fermeture.
-  - `Files` : les copies précédentes de vos scripts (une par jour), votre propre dossier modèle et la dernière vérification de Ren'Py.
+  - `Files` : les copies précédentes de vos scripts, sons et vidéos (une par jour), votre propre dossier modèle et la dernière vérification de Ren'Py.
   - `bin` : un petit programme auxiliaire si l'application en a besoin (vérifié avec son SHA-256 avant chaque démarrage).
 - **Les clés (vos clés d'IA) sont gardées chiffrées** avec la protection de Windows propre à votre compte (DPAPI).
 
@@ -90,8 +95,8 @@ Le .exe fonctionne depuis n'importe quel dossier où vous le mettez, et vous pou
 
 | | |
 |---|---|
-| **Lit** | Le projet que vous ouvrez, le dossier Ren'Py que vous ajoutez (sa version, sa documentation et sa liste de commandes) et les fichiers que vous importez. |
-| **Écrit** | Les scripts que vous modifiez et les fichiers que vous importez, dans le projet ouvert ; les nouveaux projets ; son propre dossier ci-dessus. |
+| **Lit** | Le projet que vous ouvrez, le dossier Ren'Py que vous ajoutez (sa version, sa documentation et sa liste de commandes) et les fichiers que vous importez. Quand vous appuyez sur le bouton pour ajouter un dossier Ren'Py, elle cherche les dossiers dont le nom contient « renpy » à côté de votre projet, dans Documents, Téléchargements, le Bureau et votre dossier personnel, ainsi qu'à la racine de vos disques et dans quelques dossiers habituels qui s'y trouvent (comme Games et Program Files). |
+| **Écrit** | Les scripts que vous modifiez, les sons, les vidéos et les images que vous enregistrez, et les fichiers que vous importez, dans le projet ouvert ; les nouveaux projets ; son propre dossier ci-dessus. |
 | **Supprime** | Les fichiers que vous retirez d'un projet vont à la corbeille, après une question. |
 | **Démarre** | Votre propre Ren'Py, quand vous appuyez sur **▶ Lancer**, demandez la vérification de Ren'Py, créez un nouveau projet (Ren'Py en crée les menus) ou ouvrez son lanceur. Un roman est un programme : ne lancez que les projets et modèles de personnes de confiance. |
 | **Mots d'aGoldenHub** | Tant que l'application tourne, elle cherche environ deux fois par seconde deux petits fichiers dans son propre dossier `Settings` : `quit.txt`, laissé par [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) avant de mettre à jour, désinstaller ou fermer l'application, ou par une deuxième copie de cette application quand vous choisissez **Forcer sa fermeture**, et `raise.txt`, laissé par aGoldenHub quand vous y cliquez sur l'application alors qu'elle est déjà ouverte. L'application supprime le fichier et n'en lit rien. Rien ne va en ligne. |
@@ -115,7 +120,7 @@ C'est la liste complète des adresses présentes dans le code, avec celles que v
 
 ## Fenêtres surgissantes et fenêtres de commandes
 
-Les questions et les messages sont les fenêtres de l'application ; seul le choix d'un fichier ou d'un dossier utilise la fenêtre de Windows. Une fenêtre de commandes n'apparaît que pendant l'installation d'une mise à jour (l'invite de commandes de Windows attend la fermeture de l'application, met la nouvelle version en place, la rouvre et se ferme), et pour **Réinitialiser l'app** / **Désinstaller** dans la Zone de danger.
+Les questions et les messages sont les fenêtres de l'application ; seul le choix d'un fichier ou d'un dossier utilise la fenêtre de Windows. **Détacher** ouvre une fenêtre supplémentaire pour l'aperçu ; elle se ferme avec l'application. Une fenêtre de commandes n'apparaît que pendant l'installation d'une mise à jour (l'invite de commandes de Windows attend la fermeture de l'application, met la nouvelle version en place, la rouvre et se ferme), et pour **Réinitialiser l'app** / **Désinstaller** dans la Zone de danger.
 
 **Forcer sa fermeture** (proposé quand vous ouvrez une deuxième copie alors qu'une autre est déjà ouverte) : si la copie ouverte tourne en administrateur et que Windows refuse de la fermer, une fenêtre le dit et demande d'abord. Ce n'est qu'après **Oui** que l'application démarre Windows PowerShell une fois pour demander à Windows les droits d'administrateur (Windows affiche sa propre question) et fermer cette copie ; rien d'autre n'est exécuté.
 
@@ -147,15 +152,16 @@ demande encore une fois et montre exactement ce qui part et ce qui reste ; rien 
 
 - **Réinitialiser l'app** vide son dossier `Settings` et la rouvre.
 - **Désinstaller** retire ses dossiers `Settings` et `bin`, ses raccourcis et le démarrage avec Windows, puis vous indique où se trouve le .exe.
-  Les copies précédentes de vos scripts et votre dossier modèle restent, sauf si vous cochez **Supprimer aussi mes fichiers enregistrés** (décoché au départ).
+  Les copies précédentes de vos scripts, sons et vidéos et votre dossier modèle restent, sauf si vous cochez **Supprimer aussi mes fichiers enregistrés** (décoché au départ).
 
 **À la main :** fermez-la (aussi depuis la zone de notification), supprimez `aGoldenNovelMaker.exe` là où vous l'avez mis, puis `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Si vous avez activé *Démarrer avec Windows*, désactivez-le d'abord.
 
 ## Remarques
 
-- Première version publique. Gardez une copie de votre projet (ou utilisez Git) avant de l'essayer sur un roman auquel vous tenez.
-- Les écrans et les images sont dessinés de façon proche de ce que fait Ren'Py, pas exactement : **▶ Lancer** montre le vrai rendu. Les écrans que du code Python construit pendant l'exécution du roman ne peuvent pas être dessinés ; ils restent sous forme de code.
+- Une application encore jeune. Gardez une copie de votre projet (ou utilisez Git) avant de l'essayer sur un roman auquel vous tenez.
+- Les scènes et les écrans sont dessinés par cette application, de façon proche de Ren'Py mais pas par Ren'Py lui-même : **▶ Lancer** montre le vrai rendu. Les écrans que du code Python construit pendant l'exécution du roman ne peuvent pas être dessinés ; ils restent sous forme de code.
+- Les vidéos que seul Ren'Py peut lire (comme `.avi` et `.mpg`) sont listées, mais ne peuvent être ni affichées ni modifiées ici.
 - Il n'y a pas encore de version Linux, Mac ou téléphone.
 - L'éditeur de code intégré est [CodeMirror 5](https://codemirror.net/5/) (licence MIT, voir `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) de Kirill Live a montré à quel point un arbre d'histoire est utile ; aucun de son code n'est ici.
 - Un projet de loisir, fourni tel quel, sans garantie.
@@ -171,4 +177,4 @@ Voir [CHANGELOG.md](CHANGELOG.md). Chaque version liste aussi les fichiers modif
 
 ## À propos
 
-Un créateur de romans visuels pour Ren'Py sous Windows : arbre de l'histoire, blocs et code, scènes, personnages, écrans, transformations et traductions. Il modifie vos propres scripts .rpy. Aucun compte, aucun pistage.
+Un créateur de romans visuels pour Ren'Py sous Windows : arbre de l'histoire, blocs et code, scènes, personnages, écrans, transformations, sons, vidéos, règles de génération et traductions. Il modifie vos propres scripts .rpy. Aucun compte, aucun pistage.

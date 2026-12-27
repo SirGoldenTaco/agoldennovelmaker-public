@@ -119,7 +119,7 @@ R.setArg = function (src, name, val) { /* a value of a named argument; null take
   if (val == null) return src; const l = p.list[p.list.length - 1], w = l ? l.e : p.open + 1; return src.slice(0, w) + (l ? ", " : "") + name + "=" + val + src.slice(w);
 };
 function image(x, n) { /* the part after show, scene, hide */
-  const s = x.p; if (x.kw("expression")) { n.expr = x.expr(true, true); n.name = n.expr ? [n.expr] : []; } else { n.name = []; let w; while ((w = x.imgw()) !== null) n.name.push(w); }
+  const s = x.p; if (x.kw("expression")) { n.expr = x.expr(true, true); n.name = n.expr ? [n.expr] : []; } else { n.name = []; let w; while ((w = x.imgw()) !== null) n.name.push(w); if (n.name.length) { const t = x.str(); if (t !== null) { n.text = t; if (n.name[0] === "text") n.name = ["text"]; } } }
   n.sp.name = sp(x, s); n.at = []; n.behind = [];
   for (; ;) {
     if (x.kw("onlayer")) n.layer = x.imgw(); else if (x.kw("at")) { const q = x.p; do { const e = x.expr(true, true); if (e === null) break; n.at.push(e); } while (x.m(",") !== null); n.sp.at = sp(x, q); }
@@ -129,6 +129,7 @@ function image(x, n) { /* the part after show, scene, hide */
   if (x.m(":") !== null) n.atl = 1;
   n.tag = n.as || (n.expr ? n.expr : n.name[0]);
 }
+const ats = (x) => { const o = []; do { const e = x.expr(true, true); if (e === null) break; o.push(e); } while (x.m(",") !== null); return o; };
 function sayEnd(x, n) { for (; ;) { if (x.kw("nointeract")) n.nointeract = 1; else if (x.kw("with")) n.with = x.expr(); else if (x.kw("id")) n.id = x.dotted(); else { x.ws(); if (x.s[x.p] !== "(") break; const a = x.paren(); if (a === null) break; n.args = a; } } }
 const attrs = (x) => { const a = []; for (; ;) { const q = x.p, w = x.imgw(); if (w === null) { x.p = q; break; } a.push(w); } return a; };
 function say(L, inMenu) {
@@ -161,9 +162,9 @@ function one(L, ctx, doc) {
     case "pass": if (!x.eol()) break; n.type = "pass"; return n;
     case "scene": case "show": case "hide":
       if (w !== "scene" && x.kw("screen")) { n.type = w + "screen"; n.name = x.dotted(); n.args = x.paren(); n.tail = x.rest(); return n; }
-      n.type = w; if (w === "show" && x.kw("layer")) { n.type = "showlayer"; n.name = [x.imgw()]; n.sp.name = [0, 0]; n.tail = x.rest(); if (/:\s*$/.test(L.text)) n.atl = 1; } else image(x, n);
+      n.type = w; if (w === "show" && x.kw("layer")) { n.type = "showlayer"; n.name = [x.imgw()]; n.sp.name = [0, 0]; if (x.kw("at")) n.at = ats(x); n.tail = x.rest(); if (/:\s*$/.test(L.text)) n.atl = 1; } else image(x, n);
       if (n.atl) n.block = many(L.block, "atl", doc); if (!x.eol()) n.bad = "Ren'Py can't read the end of this line"; return n;
-    case "camera": n.type = "camera"; n.tail = x.rest(); if (L.block.length) n.block = many(L.block, "atl", doc); return n;
+    case "camera": n.type = "camera"; if (!/^\s*(at(?!\w)|:|$)/.test(x.s.slice(x.p))) n.layer = x.imgw(); if (x.kw("at")) n.at = ats(x); n.tail = x.rest(); if (L.block.length) n.block = many(L.block, "atl", doc); return n;
     case "with": n.type = "with"; q = x.p; n.expr = x.rest(); n.sp.expr = sp(x, q); return n;
     case "window": n.type = "window"; n.tail = x.rest(); return n;
     case "pause": n.type = "pause"; n.expr = x.rest(); return n;
@@ -178,7 +179,7 @@ function one(L, ctx, doc) {
     case "transform": n.type = "transform"; if (/^-?\d/.test(x.ws().s.slice(x.p))) x.m("-?\\d+"); q = x.p; n.name = x.dotted(); if (!n.name) break; n.sp.name = sp(x, q); n.params = x.paren(); n.block = many(L.block, "atl", doc); doc.transforms.push(n); return n;
     case "screen": n.type = "screen"; q = x.p; n.name = x.dotted(); if (!n.name) break; n.sp.name = sp(x, q); n.params = x.paren(); n.block = many(L.block, "screen", doc); doc.screens.push(n); return n;
     case "style": n.type = "style"; n.name = x.dotted(); n.tail = x.rest(); n.block = many(L.block, "keep", doc); doc.styles.push(n); return n;
-    case "init": if (/^init\s+offset\s*=/.test(L.text)) { n.type = "initoffset"; return n; } if (/^init\s+label(?!\w)/.test(L.text)) { n.type = "keep"; n.block = many(L.block, "story", doc); return n; }
+    case "init": if (/^init\s+offset\s*=/.test(L.text)) { n.type = "initoffset"; n.off = +(/=\s*(-?\d+)/.exec(L.text) || [0, 0])[1]; return n; } if (/^init\s+label(?!\w)/.test(L.text)) { n.type = "keep"; n.block = many(L.block, "story", doc); return n; }
       n.type = "init"; n.prio = x.m("-?\\d+"); if (x.kw("python")) { n.type = "python"; n.tail = x.rest(); n.init = 1; n.block = []; return n; }
       if (x.m(":") !== null) { n.block = many(L.block, "story", doc); return n; }
       if (!x.eol()) { const M = Object.assign({}, L, { text: L.text.slice(x.p), map: L.map ? L.map.slice(x.p) : null, a: at(L, x.p), ls: L.ls }); const y = one(M, ctx, doc); y.L = L; y.inInit = n.prio || "0"; return y; } return n;
@@ -210,7 +211,7 @@ function many(list, ctx, doc) {
 R.SL = { box: "vbox hbox fixed grid side frame window button viewport vpgrid drag draggroup mousearea nearrect dismiss areapicker imagemap transform", one: "text textbutton imagebutton label add bar vbar input key timer hotspot hotbar null on" };
 const SLB = new Set((R.SL.box + " " + R.SL.one).split(" ")), POS = { text: 1, textbutton: 1, label: 1, add: 1, grid: 2, side: 1, key: 1, timer: 1, hotspot: 1, hotbar: 1, on: 1, bar: 0, use: 1 };
 function props(x, n) { /* name value name value … */
-  while (!x.eol()) { if (x.m(":") !== null) { n.colon = 1; break; } const s = x.p, k = x.name(); if (k === null) { if (n.props.length || n.pos.length) n.left = x.s.slice(x.p); break; } if (k === "at" || k === "as") { } const v = x.p; let e = x.expr(); if (k === "at") while (e !== null && x.m(",") !== null) { const f = x.expr(); if (f === null) break; e = x.s.slice(v, x.p).trim(); } if (e === null) { n.left = x.s.slice(s); break; } n.props.push({ name: k, val: e, sp: sp(x, v), all: [at(x.L, s), sp(x, v)[1]], L: x.L }); }
+  while (!x.eol()) { if (x.m(":") !== null) { n.colon = 1; break; } const s = x.p, k = x.kw("as") ? "as" : x.name(); if (k === null) { if (n.props.length || n.pos.length) n.left = x.s.slice(x.p); break; } if (k === "at" || k === "as") { } const v = x.p; let e = x.expr(); while (e !== null && x.m(",") !== null) { const f = x.expr(); let z = x.p; while (z > v && /\s/.test(x.s[z - 1])) z--; e = x.s.slice(v, z).trim(); if (f === null) break; } if (e === null) { n.left = x.s.slice(s); break; } n.props.push({ name: k, val: e, sp: sp(x, v), all: [at(x.L, s), sp(x, v)[1]], L: x.L }); }
 }
 function scr(L, doc) {
   const x = new Lex(L), n = { type: "ui", sp: {}, pos: [], props: [], block: [] }; const w = x.m(NAME) || x.m("\\$|\\S") || ""; n.kind = w;
@@ -220,7 +221,7 @@ function scr(L, doc) {
   if (/^(default|define)$/.test(w)) { n.type = w; n.name = x.dotted(); x.m("="); const q = x.p; n.value = x.rest(); n.sp.value = sp(x, q); return n; }
   if (/^(pass|transclude|break|continue)$/.test(w)) { n.type = w; return n; }
   if (w === "use") { n.type = "use"; const e = x.kw("expression"); n.name = e ? x.expr() : x.dotted(); n.args = x.paren(); n.block = many(L.block, "screen", doc); return n; }
-  if (w === "has") { const y = x.name(); n.type = "ui"; n.kind = y; n.has = 1; props(x, n); n.block = []; return n; }
+  if (w === "has") { const y = x.name(); n.type = "ui"; n.kind = y; n.has = 1; props(x, n); n.block = []; for (const C of L.block) { const c = scr(C, doc); c.L = C; c.up = n; if (c.type === "prop") { n.props.push(...c.props); n.pl = n.pl || []; n.pl.push(c); } else n.block.push(c); } return n; }
   if (SLB.has(w)) {
     let k = POS[w] || 0; if ((w === "bar" || w === "vbar") && 0) k = 1; while (k-- > 0) { x.ws(); const s = x.p, e = x.expr(); if (e === null) break; n.pos.push({ val: e, sp: sp(x, s) }); }
     props(x, n); if (w === "transform" || w === "add") { /* may hold movement */ }
@@ -240,8 +241,8 @@ R.atlLine = function (L, doc) {
   if ((m = /^(block|parallel|contains|choice|on)(?!\w)/.exec(s)) && /:\s*$/.test(s)) { x.m(NAME); n.k = m[1]; n.arg = x.rest().replace(/:\s*$/, "").trim(); n.block = many(L.block, "atl", doc); return n; }
   if ((m = /^(pass|animation|repeat|time|function|event|pause|contains|inherit)(?!\w)/.exec(s))) { x.m(NAME); n.k = m[1]; const q = x.p; n.arg = x.rest(); n.sp.arg = sp(x, q); return n; }
   let q = x.p, w = x.m(NAME); n.k = "set";
-  if (w && (R.WARP.test(w) || w === "warp")) { n.k = "warp"; if (w === "warp") w = "warp " + x.expr(); n.warp = w; n.sp.warp = sp(x, q); q = x.p; n.dur = x.expr(false) || "0"; n.sp.dur = sp(x, q); if (x.m(":") !== null) { for (const C of L.block) { const c = R.atlLine(C, doc); c.L = C; n.props.push(...c.props); } return n; } } else x.p = q;
-  while (!x.eol()) { q = x.p; const k = x.m("clockwise(?!\\w)|counterclockwise(?!\\w)") || x.name(); if (k === null || (n.k === "set" && !n.props.length && !R.ATLP.has(k))) { x.p = q; break; } if (/clockwise/.test(k)) { n.props.push({ name: k, val: "1", sp: sp(x, q) }); continue; } const v = x.p, e = x.expr(false) === null ? null : (x.p = v, x.expr()); if (e === null) { x.p = q; break; } const p = { name: k, val: e, sp: sp(x, v), knots: [] }; while (x.kw("knot")) p.knots.push(x.expr()); n.props.push(p); }
+  if (w && (R.WARP.test(w) || w === "warp")) { n.k = "warp"; if (w === "warp") w = "warp " + x.expr(); n.warp = w; n.sp.warp = sp(x, q); q = x.p; n.dur = x.expr(false) || "0"; n.sp.dur = sp(x, q); { const y = new Lex(L); y.p = x.p; const t = y.expr(false); if (t !== null && !/^(clockwise|counterclockwise|circles)$/.test(t) && y.eol()) { n.to = t; x.p = y.p; return n; } } if (x.m(":") !== null) { for (const C of L.block) { const c = R.atlLine(C, doc); c.L = C; n.props.push(...c.props); } return n; } } else x.p = q;
+  while (!x.eol()) { q = x.p; const k = x.m("clockwise(?!\\w)|counterclockwise(?!\\w)") || x.name(); if (k === null || (n.k === "set" && !n.props.length && !R.ATLP.has(k) && !/^(u|gl)_\w/.test(k))) { x.p = q; break; } if (/clockwise/.test(k)) { n.props.push({ name: k, val: "1", sp: sp(x, q) }); n.turn = k[0] === "c" && k[1] === "l" ? 1 : -1; continue; } const v = x.p, e = x.expr(false) === null ? null : (x.p = v, x.expr()); if (e === null) { x.p = q; break; } const p = { name: k, val: e, sp: sp(x, v), knots: [] }; while (x.kw("knot")) p.knots.push(x.expr()); n.props.push(p); }
   if (!x.eol()) { if (n.k === "set" && !n.props.length) { n.k = "child"; const q2 = x.p; n.arg = x.expr() || x.rest(); n.sp.arg = sp(x, q2); if (x.kw("with")) n.with = x.expr(); if (!x.eol()) { n.k = "own"; x.rest(); } } else { n.left = x.rest(); } }
   return n;
 };

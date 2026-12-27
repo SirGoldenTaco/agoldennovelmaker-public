@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@ Namen, Zeilen und Dateien deiner Novel werden nie übersetzt.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="Die Geschichte als Baum"></a><br><b>Die Geschichte als Baum</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="Dieselbe Geschichte als Blöcke"></a><br><b>Dieselbe Geschichte als Blöcke</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Bildschirme"></a><br><b>Bildschirme</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Figuren (helles Design)"></a><br><b>Figuren (helles Design)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transformationen"></a><br><b>Transformationen</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Sprachen der Novel"></a><br><b>Sprachen der Novel</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Audio"></a><br><b>Audio</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Video"></a><br><b>Video</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Erstellen"></a><br><b>Erstellen</b></td></tr>
 </table>
 
 <sub>Die Screenshots zeigen die App selbst mit einer erfundenen Novel, „Harbour Lights“.</sub>
@@ -42,23 +44,26 @@ Namen, Zeilen und Dateien deiner Novel werden nie übersetzt.
 
 Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung starten** jede Einstellung durch, einen Bildschirm nach dem anderen. Nichts ändert sich, es sei denn, du änderst es; **Ersteinrichtung überspringen** lässt alles wie es ist.
 
-Öffne dann ein Projekt, das du schon hast (den Ordner, in dem ein Ordner `game` liegt), oder erstelle ein neues. Um deine Novel zu starten und damit die App genau weiß, was deine Version kann, füge deinen Ren'Py-Ordner hinzu (den mit `renpy.exe` darin): **Einstellungen → Ren'Py**.
+Öffne dann ein Projekt, das du schon hast (den Ordner, in dem ein Ordner `game` liegt), erstelle ein neues, oder drücke **Beispiel-Novel ausprobieren**, um dich zuerst in einer kurzen erfundenen Geschichte umzusehen. Um deine Novel zu starten und damit die App genau weiß, was deine Version kann, füge deinen Ren'Py-Ordner hinzu: **Einstellungen → Ren'Py**. Dort stehen die Ordner, die die App auf deinem PC findet, egal wie der Ordner heißt (`renpy-8.3.3-sdk`, …), oder du wählst `renpy.exe` selbst aus.
 
 ## Was die App kann
 
 - **Die Geschichte, auf drei Arten:** **Baum** (eine Bildkarte für jede Zeile, Zweige für jede Auswahl), **Blöcke** (ein farbiger Block pro Zeile, mit Listen zum Auswählen) und **Code** (Farben, Einklappen, Suchen und Ersetzen, Vorschläge mit Ctrl + Space). Es ist dieselbe Datei: Eine Änderung in einer Ansicht erscheint in den anderen. Dateien öffnen sich in Tabs, und **Alle Dateien als Karte** zeigt, wie die Skripte zueinander führen.
-- **Die Szene daneben:** was der Leser bei dieser Zeile sieht. Ändere, wer spricht und was er sagt, füge Figuren hinzu oder entferne sie, und lege für jede fest, wie sie hereinkommt, wo sie steht und wie sie geht.
+- **Die Szene daneben:** was der Leser bei dieser Zeile sieht, in der Textbox, den Schriften und den Auswahlknöpfen deines eigenen Spiels, mit seinen Färbungen (`matrixcolor`), Unschärfe und Shadern. Ändere, wer spricht und was er sagt, füge Figuren hinzu oder entferne sie, und lege für jede fest, wie sie hereinkommt, wo sie steht und wie sie geht. **Herauslösen** öffnet sie in einem eigenen Fenster in der echten Größe des Spiels, und sie geht mit, während du schreibst.
 - **Figuren:** alle, die mit `Character()` erstellt wurden: Name, Farbe, ihre Bilder und wo sie sprechen.
 - **Bilder:** jedes Bild und jede Animation (`image`), abgespielt, wie es sich bewegt.
 - **Werte:** jedes `define`, `default` und `persistent` und wo es verwendet wird.
-- **Bildschirme:** `screen`-Menüs, nah daran gezeichnet, wie Ren'Py sie zeichnet. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu.
-- **Transformationen:** Bewegungen, Schritt für Schritt, an einem deiner Bilder ausprobiert.
+- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier.
+- **Transformationen:** Bewegungen, Schritt für Schritt, an einem deiner Bilder ausprobiert, auch die, die nur einmal oder nur beim Daraufzeigen laufen.
+- **Audio:** Hör dir jeden Klang an und sieh ihn als Welle. Behalte, schneide heraus, schalte stumm oder blende einen Teil; mach ihn lauter oder leiser, schneller oder langsamer, lass ihn ohne Sprung im Kreis laufen, setze einen anderen Klang ein oder lege einen darüber. Speichert als `.ogg` oder `.wav`.
+- **Video:** Spiele jedes Video Bild für Bild ab. Behalte einen Teil, schneide die Ränder ab, drehe es, ändere Größe, Tempo und Ton, blende es, oder speichere einen Moment als Bild. Speichert als `.webm`.
 - **Sprachen:** der Ordner `tl` deiner Novel als Liste: links deine Zeile, rechts die Übersetzung und was noch fehlt.
+- **Erstellen:** was ins fertige Spiel kommt: `build.classify`, `build.archive` und `build.documentation` als Listen, die du änderst und ordnest. Bei jeder Datei zeigt es, wohin sie geht und welche Regel das entschieden hat. Das Spiel macht dann der eigene Launcher von Ren'Py.
 - **Deine Ren'Py-Version:** Die App liest die Version aus dem Projekt oder aus deinem Ren'Py-Ordner und markiert samt Zeile, was diese Version noch nicht kann. Zum Beispiel funktioniert `while` in der Geschichte, aber nie in einem `screen`, und Ren'Py 7 läuft mit Python 2.7.
 - **▶ Starten** startet die Novel mit deinem Ren'Py, **Ab hier starten** startet sie bei der Zeile, in der du bist, und die eigene Prüfung von Ren'Py (lint) lässt sich aus der Liste der Probleme aufrufen.
 - **Neue Projekte** aus der Vorlage der App, aus deinem eigenen Vorlagenordner, von GitHub (tippe `name/project` oder suche) oder aus einer `.zip`, die du hast. Programme in einer Vorlage (`.exe`, `.bat` und Ähnliches) werden weggelassen.
 - **Die Dokumentation von Ren'Py** neben deiner Geschichte, durchsuchbar: aus deinem Ren'Py-Ordner oder einmal von renpy.org gelesen, wenn du die Schaltfläche drückst.
-- **Sorgsam mit deinen Dateien:** Nur die Zeilen, die du änderst, werden geschrieben; Kommentare, leere Zeilen und Zeilenenden bleiben. Änderungen werden etwa eine Sekunde später gespeichert, **Rückgängig** geht Schritt für Schritt über alle Dateien zurück, und von jedem geänderten Skript wird pro Tag eine frühere Kopie aufbewahrt. Hat ein anderes Programm eine Datei geändert, die auch du geändert hast, fragt die App nach.
+- **Sorgsam mit deinen Dateien:** Nur die Zeilen, die du änderst, werden geschrieben; Kommentare, leere Zeilen und Zeilenenden bleiben. Änderungen werden etwa eine Sekunde später gespeichert, **Rückgängig** geht Schritt für Schritt über alle Dateien zurück, und von jedem geänderten Skript, Klang und Video wird pro Tag eine frühere Kopie aufbewahrt. Hat ein anderes Programm eine Datei geändert, die auch du geändert hast, fragt die App nach.
 - **Version deiner Novel:** kennzeichnet eine Beta, eine Alpha oder eine Demo (`1.0.1d`) und kann selbst hochzählen (aus).
 - **✨ Assistent (optional, aus):** beantwortet Fragen zu deinem Skript und schlägt Änderungen vor. Jede Änderung wird zuerst gezeigt und vom eigenen Skriptleser der App geprüft; nichts kommt hinein, bevor du **Einfügen** drückst. Wer antwortet, wählst du: **Claude** (eigener Schlüssel, `api.anthropic.com`), **OpenRouter** (eigener Schlüssel, `openrouter.ai`; kostenlose Modelle werden von Anbietern betrieben, die behalten können, was du sendest, und die Karte sagt das), **Anderer Dienst** (jede OpenAI-kompatible Adresse samt Schlüssel, die du eintippst) oder **Auf diesem PC** (Ollama unter `127.0.0.1:11434`: nichts verlässt deinen Computer).
 - **KI bleibt außer Sicht, bis du sie willst.** Einstellungen → **KI-Funktionen anzeigen** ist anfangs aus: Bis du es einschaltest, wird nie etwas an eine KI gesendet.
@@ -82,7 +87,7 @@ Die .exe läuft aus jedem Ordner, in den du sie legst, und du kannst sie jederze
 - **Deine Novels** bleiben, wo sie sind. Neue kommen nach `Documents\Ren'Py projects` oder in einen Ordner, den du wählst.
 - **Die eigenen Sachen der App** liegen in einem Ordner deines Windows-Kontos, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: ihre Einstellungen, die zuletzt geöffneten Projekte, deine KI-Schlüssel, falls du welche hinzufügst, ihre Fehlerliste, die Dokumentation von Ren'Py, falls du sie von renpy.org lesen ließt, und was beim Schließen noch nicht gespeichert war.
-  - `Files`: die früheren Kopien deiner Skripte (eine pro Tag), dein eigener Vorlagenordner und die letzte Prüfung von Ren'Py.
+  - `Files`: die früheren Kopien deiner Skripte, Klänge und Videos (eine pro Tag), dein eigener Vorlagenordner und die letzte Prüfung von Ren'Py.
   - `bin`: ein kleines Hilfsprogramm, falls die App es braucht (vor jedem Start gegen seine SHA-256 geprüft).
 - **Schlüssel (deine KI-Schlüssel) werden verschlüsselt aufbewahrt**, mit dem Schutz von Windows für dein Konto (DPAPI).
 
@@ -90,8 +95,8 @@ Die .exe läuft aus jedem Ordner, in den du sie legst, und du kannst sie jederze
 
 | | |
 |---|---|
-| **Liest** | Das Projekt, das du öffnest, den Ren'Py-Ordner, den du hinzufügst (seine Version, seine Dokumentation und seine Befehlsliste), und Dateien, die du hereinholst. |
-| **Schreibt** | Skripte, die du änderst, und Dateien, die du hereinholst, im offenen Projekt; neue Projekte; ihren eigenen Ordner oben. |
+| **Liest** | Das Projekt, das du öffnest, den Ren'Py-Ordner, den du hinzufügst (seine Version, seine Dokumentation und seine Befehlsliste), und Dateien, die du hereinholst. Wenn du die Schaltfläche drückst, um einen Ren'Py-Ordner hinzuzufügen, sucht sie nach Ordnern mit „renpy“ im Namen neben deinem Projekt, in Dokumente, Downloads, Desktop und deinem eigenen Ordner sowie ganz oben auf deinen Laufwerken und in einigen üblichen Ordnern dort (etwa Games und Program Files). |
+| **Schreibt** | Skripte, die du änderst, Klänge, Videos und Bilder, die du speicherst, und Dateien, die du hereinholst, im offenen Projekt; neue Projekte; ihren eigenen Ordner oben. |
 | **Löscht** | Dateien, die du aus einem Projekt entfernst, kommen nach einer Frage in den Papierkorb. |
 | **Startet** | Dein eigenes Ren'Py, wenn du **▶ Starten** drückst, um Ren'Pys Prüfung bittest, ein neues Projekt erstellst (Ren'Py macht seine Menüs) oder seinen Launcher öffnest. Eine Novel ist ein Programm: Starte nur Projekte und Vorlagen von Leuten, denen du vertraust. |
 | **Notizen von aGoldenHub** | Während die App läuft, sucht sie etwa zweimal pro Sekunde nach zwei kleinen Notizdateien in ihrem eigenen Ordner `Settings`: `quit.txt`, hinterlassen von [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public), bevor er die App aktualisiert, deinstalliert oder schließt, oder von einer zweiten Kopie dieser App, wenn du deren **Zwangsschließen** wählst, und `raise.txt`, hinterlassen von aGoldenHub, wenn du dort auf die App klickst, während sie schon offen ist. Die App löscht die Notiz und liest nichts daraus. Nichts geht online. |
@@ -115,7 +120,7 @@ Das ist die vollständige Liste der Adressen im Code, zusammen mit denen, die du
 
 ## Pop-ups und Befehlsfenster
 
-Fragen und Meldungen sind eigene Pop-ups der App; nur die Auswahl einer Datei oder eines Ordners nutzt das Fenster von Windows. Ein Befehlsfenster erscheint nur, während ein Update installiert wird (die Eingabeaufforderung von Windows wartet, bis die App geschlossen ist, setzt die neue Version ein, öffnet sie wieder und schließt sich selbst), und bei **App zurücksetzen** / **Deinstallieren** im Gefahrenbereich.
+Fragen und Meldungen sind eigene Pop-ups der App; nur die Auswahl einer Datei oder eines Ordners nutzt das Fenster von Windows. **Herauslösen** öffnet ein zusätzliches Fenster für die Vorschau; es schließt sich mit der App. Ein Befehlsfenster erscheint nur, während ein Update installiert wird (die Eingabeaufforderung von Windows wartet, bis die App geschlossen ist, setzt die neue Version ein, öffnet sie wieder und schließt sich selbst), und bei **App zurücksetzen** / **Deinstallieren** im Gefahrenbereich.
 
 **Zwangsschließen** (angeboten, wenn du eine zweite Kopie öffnest, während schon eine offen ist): Läuft die offene Kopie als Administrator und Windows weigert sich, sie zu schließen, sagt ein Pop-up das und fragt zuerst. Erst nach **Ja** startet die App einmal Windows PowerShell, um Windows um Administratorrechte zu bitten (Windows zeigt seine eigene Frage) und diese Kopie zu schließen; sonst wird nichts ausgeführt.
 
@@ -147,15 +152,16 @@ noch einmal und zeigt genau, was verschwindet und was bleibt; nichts passiert, w
 
 - **App zurücksetzen** leert ihren Ordner `Settings` und öffnet sie wieder.
 - **Deinstallieren** entfernt ihre Ordner `Settings` und `bin`, ihre Verknüpfungen und den Start mit Windows und sagt dir dann, wo die .exe liegt.
-  Die früheren Kopien deiner Skripte und dein Vorlagenordner bleiben, außer du hakst **Auch meine gespeicherten Dateien löschen** an (anfangs nicht angehakt).
+  Die früheren Kopien deiner Skripte, Klänge und Videos und dein Vorlagenordner bleiben, außer du hakst **Auch meine gespeicherten Dateien löschen** an (anfangs nicht angehakt).
 
 **Von Hand:** Schließe die App (auch im Infobereich), lösche `aGoldenNovelMaker.exe`, wo immer du sie hingelegt hast, und dann `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Falls du *Mit Windows starten* eingeschaltet hast, schalte es zuerst aus.
 
 ## Hinweise
 
-- Die erste öffentliche Version. Behalte eine Kopie deines Projekts (oder nutze Git), bevor du sie an einer Novel ausprobierst, die dir wichtig ist.
-- Bildschirme und Bilder werden nah daran gezeichnet, wie Ren'Py sie zeichnet, nicht exakt: **▶ Starten** zeigt das Echte. Bildschirme, die Python-Code erst beim Laufen der Novel aufbaut, können nicht gezeichnet werden; sie bleiben Code.
+- Noch eine junge App. Behalte eine Kopie deines Projekts (oder nutze Git), bevor du sie an einer Novel ausprobierst, die dir wichtig ist.
+- Szenen und Bildschirme werden von dieser App gezeichnet, nah an Ren'Py, aber nicht von Ren'Py selbst: **▶ Starten** zeigt das Echte. Bildschirme, die Python-Code erst beim Laufen der Novel aufbaut, können nicht gezeichnet werden; sie bleiben Code.
+- Videos, die nur Ren'Py abspielen kann (etwa `.avi` und `.mpg`), werden aufgelistet, können hier aber weder gezeigt noch geändert werden.
 - Es gibt noch keine Version für Linux, Mac oder das Handy.
 - Der eingebaute Code-Editor ist [CodeMirror 5](https://codemirror.net/5/) (MIT-Lizenz, siehe `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) von Kirill Live hat gezeigt, wie gut ein Geschichtenbaum ist; nichts von seinem Code ist hier drin.
 - Ein Hobbyprojekt, bereitgestellt wie es ist, ohne Gewährleistung.
@@ -171,4 +177,4 @@ Siehe [CHANGELOG.md](CHANGELOG.md). Jedes Release führt außerdem die Dateien a
 
 ## Über
 
-Ein Visual-Novel-Editor für Ren'Py unter Windows: Geschichtenbaum, Blöcke und Code, Szenen, Figuren, Bildschirme, Transformationen und Übersetzungen. Er bearbeitet deine eigenen .rpy-Skripte. Kein Konto, kein Tracking.
+Ein Visual-Novel-Editor für Ren'Py unter Windows: Geschichtenbaum, Blöcke und Code, Szenen, Figuren, Bildschirme, Transformationen, Klänge, Videos, Build-Regeln und Übersetzungen. Er bearbeitet deine eigenen .rpy-Skripte. Kein Konto, kein Tracking.

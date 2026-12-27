@@ -48,21 +48,30 @@ const cfgFile = () => path.join(app.getPath("userData"), "novelmaker.json"); let
 const load = () => { try { C = Object.assign(C, JSON.parse(fs.readFileSync(cfgFile(), "utf8"))); } catch {} }, save = () => { try { const t = cfgFile() + ".tmp"; fs.writeFileSync(t, JSON.stringify(C, null, 1)); fs.renameSync(t, cfgFile()); } catch {} };
 const pick = async (o) => { o.title = require("./i18n-main").t(o.title); const r = await dialog.showOpenDialog(mainWin, Object.assign({ defaultPath: C.last || app.getPath("documents") }, o)); return r.canceled ? [] : r.filePaths; };
 const pc = () => C.proj[proj.root] || (C.proj[proj.root] = {});
-const sdkNow = () => (proj.root && pc().sdk) || C.sdk[0] || "";
-const opened = async (p) => { const r = await proj.open(p, ""), k = r.root; C.last = path.dirname(k); const want = r.ver.made || r.ver.game; const mine = C.proj[k] || (C.proj[k] = {}); if (!mine.sdk && want) mine.sdk = C.sdk.find((d) => proj.version(d).sdk === want) || ""; const s = sdkNow(); r.ver = proj.version(s); r.sdk = s; r.sdkFiles = s ? proj.sdkFiles(s) : null; r.set = mine; C.recent = [{ root: k, name: r.name, ver: r.ver.made || r.ver.game || r.ver.sdk, at: Date.now() }, ...C.recent.filter((x) => x.root !== k)].slice(0, 30); save(); return r; };
+const sdks = () => C.sdk.filter((d) => Proj.sdkOk(d)).map((d) => ({ dir: d, ver: proj.version(d).sdk })), wants = () => { const v = proj.root ? proj.version("") : {}; return v.made || v.game || ""; };
+const sdkNow = () => { const k = proj.root && pc().sdk; return k && Proj.sdkOk(k) ? k : Proj.sdkBest(sdks(), wants()); };
+const addSdk = (l) => { C.sdk = [...l, ...C.sdk.filter((d) => !l.includes(d))]; const p = l.length === 1 ? l[0] : Proj.sdkBest(l.map((d) => ({ dir: d, ver: proj.version(d).sdk })), wants()); C.sdk = [p, ...C.sdk.filter((d) => d !== p)]; if (proj.root) pc().sdk = p; save(); return { dir: p, ver: proj.version(p), files: proj.sdkFiles(p) }; };
+const opened = async (p) => { const r = await proj.open(p, ""), k = r.root; C.last = path.dirname(k); const want = r.ver.made || r.ver.game; const mine = C.proj[k] || (C.proj[k] = {}); if (mine.sdk && !Proj.sdkOk(mine.sdk)) mine.sdk = ""; if (!mine.sdk && want) mine.sdk = (sdks().find((d) => d.ver === want) || {}).dir || ""; const s = sdkNow(); r.ver = proj.version(s); r.sdk = s; r.sdkFiles = s ? proj.sdkFiles(s) : null; r.set = mine; C.recent = [{ root: k, name: r.name, ver: r.ver.made || r.ver.game || r.ver.sdk, at: Date.now() }, ...C.recent.filter((x) => x.root !== k)].slice(0, 30); save(); return r; };
 const calls = {
   state: async () => ({ recent: C.recent.filter((r) => fs.existsSync(path.join(r.root, "game"))), sdk: C.sdk.filter((d) => Proj.sdkOk(d)).map((d) => ({ dir: d, ver: proj.version(d).sdk })), dir: C.dir || path.join(app.getPath("documents"), "Ren'Py projects"), files: home.files() }),
   pickOpen: async () => { const [p] = await pick({ title: "Pick the project's folder (it has a folder “game” in it)", properties: ["openDirectory"] }); return p ? opened(p) : null; },
   open: async (a) => opened(String(a.root)), forget: async (a) => { C.recent = C.recent.filter((r) => r.root !== a.root); save(); }, close: async () => { proj.close(); },
-  pickSdk: async () => { const [p] = await pick({ title: "Pick your Ren'Py folder (it has renpy.exe in it)", properties: ["openDirectory"] }); if (!p) return null; if (!Proj.sdkOk(p)) throw new Error("This isn't a Ren'Py folder: renpy.exe and the folder “renpy” aren't in it."); C.sdk = [p, ...C.sdk.filter((d) => d !== p)]; if (proj.root) pc().sdk = p; save(); return { dir: p, ver: proj.version(p), files: proj.sdkFiles(p) }; },
+  /* renpy.exe itself is picked, so it can't be the wrong folder; any folder of it, or one around it, is fine too */
+  pickSdk: async () => { const [p] = await pick(process.platform === "win32" ? { title: "Pick renpy.exe in your Ren'Py folder", properties: ["openFile"], filters: [{ name: "renpy.exe", extensions: ["exe"] }] } : { title: "Pick your Ren'Py folder", properties: ["openDirectory"] }); if (!p) return null; const l = Proj.sdkNear(p); if (!l.length) throw new Error("There is no Ren'Py here: pick renpy.exe in the folder you got from renpy.org, such as renpy-8.3.3-sdk."); return addSdk(l); },
+  findSdk: async () => { const g = (k) => { try { return app.getPath(k); } catch { return ""; } }, up = []; for (let d = proj.root, i = 0; d && i < 4; i++) { const u = path.dirname(d); if (u === d) break; up.push(u); d = u; } const drives = process.platform === "win32" ? "CDEFGH".split("").map((x) => x + ":\\").filter((x) => fs.existsSync(x)) : ["/opt"], l = await Proj.sdkFind([...up, C.dir, C.last, g("documents"), g("downloads"), g("desktop"), g("home"), ...drives, ...drives.flatMap((d) => ["Games", "Program Files", "Program Files (x86)", "Programs", "Tools", "Dev"].map((n) => path.join(d, n)))].filter(Boolean)); return l.map((d) => ({ dir: d, ver: proj.version(d).sdk, had: C.sdk.includes(d) })); },
+  addSdk: async (a) => { if (!Proj.sdkOk(a.dir)) throw new Error("This folder isn't there any more."); return addSdk([a.dir]); },
   useSdk: async (a) => { if (!C.sdk.includes(a.dir)) throw new Error("Add this Ren'Py folder first."); if (proj.root) pc().sdk = a.dir; save(); return { dir: a.dir, ver: proj.version(a.dir), files: proj.sdkFiles(a.dir) }; }, dropSdk: async (a) => { C.sdk = C.sdk.filter((d) => d !== a.dir); for (const k in C.proj) if (C.proj[k].sdk === a.dir) C.proj[k].sdk = ""; save(); },
   setProj: async (a) => { const s = a.set || {}; for (const k of ["paths", "bump", "label", "ver"]) if (k in s) pc()[k] = s[k]; save(); },
   pickDir: async () => { const [p] = await pick({ title: "Where new projects go", properties: ["openDirectory", "createDirectory"] }); if (p) { C.dir = p; save(); } return p || null; }, pickZip: async () => (await pick({ title: "Pick a template", properties: ["openFile"], filters: [{ name: "Zip", extensions: ["zip"] }] }))[0] || null,
+  /* the made-up novel as a project of its own; pressed again, the same one opens as it was left */
+  sample: async (a) => { const dir = C.dir || path.join(app.getPath("documents"), "Ren'Py projects"); fs.mkdirSync(dir, { recursive: true }); return opened((await proj.sample(Object.assign({}, a, { dir, sdk: C.sdk[0] || "" }))).root); },
   create: async (a) => { const dir = C.dir || path.join(app.getPath("documents"), "Ren'Py projects"); fs.mkdirSync(dir, { recursive: true }); const r = await proj.create(Object.assign({}, a, { dir, sdk: C.sdk[0] || "" })); return opened(r.root); },
   mine: async (a) => { const d = await proj.mine(a.files); if (a.show) shell.openPath(d); return d; }, find: async (a) => proj.find(a.q),
   list: async () => proj.list(), text: async (a) => proj.text(a.rel), write: async (a) => proj.write(a.rel, String(a.text), a.mt), rename: async (a) => proj.rename(a.rel, a.name),
   bring: async (a) => { let l = a.paths; if (!l) l = await pick({ title: "Bring files into the project", properties: ["openFile", "multiSelections"] }); return l.length ? proj.bring(l.slice(0, 500), a.dir) : []; },
   drop: async (a) => { await shell.trashItem(proj.full(a.rel)); }, show: async (a) => { shell.showItemInFolder(a.rel ? proj.full(a.rel) : path.join(proj.root, "game")); },
+  popSize: async (a) => pop ? pop.size(a) : 0,
+  saveMedia: async (a) => proj.saveMedia(String(a.rel), a.data, a.over === true), keptBack: async (a) => proj.keptBack(String(a.day), String(a.rel)), tree: async () => proj.tree(),
   kept: async () => proj.kept_(), keptText: async (a) => proj.keptText(a.day, a.rel),
   run: async (a) => proj.run(sdkNow(), a.warp), lint: async () => proj.lint(sdkNow()), launcher: async () => { const e = proj.exe(sdkNow()); if (!e || !e.gui) throw new Error("no-sdk"); shell.openPath(e.gui); },
   docs: async () => docs.load(sdkNow()), docsGet: async () => docs.online((i, n) => tell("docs", [i, n])), docsFind: async (a) => { await docs.load(sdkNow()); return docs.search(a.q, a.n); }, docsPage: async (a) => { await docs.load(sdkNow()); return docs.page(a.page); },
@@ -74,10 +83,11 @@ ipcMain.handle("nm", async (e, name, a) => { if (!mainWin || e.sender !== mainWi
 /* before the window goes: the page hands over what isn't saved yet, and it is offered again at the next start */
 let done = false; function kept() { return new Promise((res) => { if (done || !mainWin || mainWin.isDestroyed()) return res(); const t = setTimeout(() => { done = true; res(); }, 3000); ipcMain.once("nm-kept", () => { clearTimeout(t); done = true; res(); }); try { mainWin.webContents.send("nm-event", "quit"); } catch { clearTimeout(t); res(); } }); }
 
+let pop = null;
 function createWindow() {
   const win = new BrowserWindow({ width: 1500, height: 940, minWidth: 360, minHeight: 480, backgroundColor: "#14161a", title: "aGoldenNovelMaker", autoHideMenuBar: true, icon: path.join(__dirname, "icon.png"), webPreferences: { preload: path.join(__dirname, "preload.js"), contextIsolation: true, nodeIntegration: false, sandbox: true } });
   // Links open in the default browser, never inside the app.
-  win.webContents.setWindowOpenHandler(({ url }) => { if (url.startsWith("https://")) shell.openExternal(url); return { action: "deny" }; });
+  pop = require("./popout").attach(win, (url) => { if (url.startsWith("https://")) shell.openExternal(url); }, path.join(__dirname, "icon.png"));      // "Pop out" is the one window the page may open
   win.webContents.on("will-navigate", (e, url) => { if (String(url).split("#")[0] === String(win.webContents.getURL()).split("#")[0]) return;      // the page reloading itself (a new language): allowed
     e.preventDefault(); if (url.startsWith("https://")) shell.openExternal(url); });
   win.loadFile(path.join(__dirname, "web", "index.html"));
@@ -188,6 +198,6 @@ ipcMain.handle("update-install", async (e) => {
 });
 
 if (!require("./single").claim(app, "aGoldenNovelMaker")) return;      // one copy at a time: a second one offers to show or force-close the open one
-app.on("second-instance", () => { const w = BrowserWindow.getAllWindows()[0]; if (w) { if (w.isMinimized()) w.restore(); w.show(); w.focus(); } });
+app.on("second-instance", () => { const w = mainWin && !mainWin.isDestroyed() ? mainWin : BrowserWindow.getAllWindows()[0]; if (w) { if (w.isMinimized()) w.restore(); w.show(); w.focus(); } });
 app.whenReady().then(() => { load(); protocol.handle("nmfile", give); createWindow(); });
 app.on("window-all-closed", () => app.quit());

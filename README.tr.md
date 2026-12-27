@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@ kendi adları, replikleri ve dosyaları asla çevrilmez.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="Ağaç olarak hikâye"></a><br><b>Ağaç olarak hikâye</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="Aynı hikâye bloklar olarak"></a><br><b>Aynı hikâye bloklar olarak</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Ekranlar"></a><br><b>Ekranlar</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Karakterler (açık tema)"></a><br><b>Karakterler (açık tema)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Dönüşümler"></a><br><b>Dönüşümler</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Romanın dilleri"></a><br><b>Romanın dilleri</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Ses"></a><br><b>Ses</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Video"></a><br><b>Video</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Derleme"></a><br><b>Derleme</b></td></tr>
 </table>
 
 <sub>Ekran görüntüleri, uydurma bir roman olan "Harbour Lights" ile uygulamanın kendisidir.</sub>
@@ -42,23 +44,26 @@ kendi adları, replikleri ve dosyaları asla çevrilmez.
 
 İlk açışınızda (ve bir güncellemeden sonra bir kez), kısa bir **Kurulumu başlat** akışı her ayarı tek tek ekranlarda gözden geçirir. Siz değiştirmediğiniz sürece hiçbir şey değişmez; **Kurulumu atla** her şeyi olduğu gibi bırakır.
 
-Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü olan klasör) ya da yenisini oluşturun. Romanınızı çalıştırmak ve uygulamanın sürümünüzün tam olarak neler yapabildiğini bilmesi için Ren'Py klasörünüzü (içinde `renpy.exe` olan) ekleyin: **Ayarlar → Ren'Py**.
+Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü olan klasör) yenisini oluşturun ya da önce kısa bir uydurma hikâyede etrafa bakmak için **Örnek romanı dene**'ye basın. Romanınızı çalıştırmak ve uygulamanın sürümünüzün tam olarak neler yapabildiğini bilmesi için Ren'Py klasörünüzü ekleyin: **Ayarlar → Ren'Py**. Burada, klasörün adı ne olursa olsun (`renpy-8.3.3-sdk`, …) PC'nizde bulduklarını listeler ya da `renpy.exe` dosyasını kendiniz seçersiniz.
 
 ## Neler yapar
 
 - **Hikâye, üç biçimde:** **Ağaç** (her replik için resimli bir kart, her seçim için dallar), **Bloklar** (her satır için renkli bir blok, seçilecek listelerle) ve **Kod** (renklendirme, katlama, bul ve değiştir, Ctrl + Space ile öneriler). Bunlar aynı dosyadır: birinde yapılan değişiklik diğerlerinde de görünür. Dosyalar sekmelerde açılır ve **Tüm dosyalar harita olarak** betiklerin birbirine nasıl bağlandığını gösterir.
-- **Yanında sahne:** okuyucunun o satırda gördüğü şey. Kimin konuştuğunu ve ne dediğini değiştirin, karakter ekleyin ya da kaldırın, her biri için sahneye nasıl geldiğini, nerede durduğunu ve nasıl gittiğini ayarlayın.
+- **Yanında sahne:** okuyucunun o satırda gördüğü şey, oyununuzun kendi metin kutusu, yazı tipleri ve seçim düğmeleriyle, renk tonlamaları (`matrixcolor`), bulanıklaştırması ve shader'larıyla. Kimin konuştuğunu ve ne dediğini değiştirin, karakter ekleyin ya da kaldırın, her biri için sahneye nasıl geldiğini, nerede durduğunu ve nasıl gittiğini ayarlayın. **Ayrı pencere** sahneyi oyunun gerçek boyutunda kendi penceresinde açar ve siz yazarken onu izler.
 - **Karakterler:** `Character()` ile oluşturulan herkes: adı, rengi, resimleri ve nerede konuştuğu.
 - **Resimler:** her resim ve animasyon (`image`), hareket ettiği gibi oynatılır.
 - **Değerler:** her `define`, `default` ve `persistent` ve nerede kullanıldığı.
-- **Ekranlar:** `screen` menüleri, Ren'Py'nin çizdiğine yakın çizilir. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin.
-- **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir.
+- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır.
+- **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir; yalnızca bir kez ya da yalnızca üzerine gelindiğinde çalışanlar da.
+- **Ses:** her sesi dinleyin ve dalga olarak görün. Bir bölümü tutun, kesip çıkarın, susturun ya da yavaşça kısın; sesi yükseltin ya da alçaltın, hızlandırın ya da yavaşlatın, sıçrama olmadan döngüye alın, içine başka bir ses koyun ya da üstüne bir tane bindirin. `.ogg` ya da `.wav` olarak kaydeder.
+- **Video:** her videoyu kare kare oynatın. Bir bölümü tutun, kenarlarını kırpın, döndürün, boyutunu, hızını ve sesini değiştirin, karartarak geçiş ekleyin ya da bir anı resim olarak kaydedin. `.webm` olarak kaydeder.
 - **Diller:** romanınızın `tl` klasörü bir liste olarak: solda sizin satırınız, sağda çevirisi ve hâlâ neyin eksik olduğu.
+- **Derleme:** bitmiş oyuna neler girer: `build.classify`, `build.archive` ve `build.documentation`, değiştirip sıraya koyduğunuz listeler olarak. Her dosya için nereye gittiğini ve buna hangi kuralın karar verdiğini gösterir. Ardından oyunu Ren'Py'nin kendi başlatıcısı oluşturur.
 - **Ren'Py sürümünüz:** sürümü projeden ya da Ren'Py klasörünüzden okur ve o sürümün henüz yapamadıklarını satırıyla işaretler. Örneğin `while` hikâyede çalışır ama `screen` içinde asla çalışmaz ve Ren'Py 7, Python 2.7 çalıştırır.
 - **▶ Çalıştır** romanı Ren'Py'nizle başlatır, **Buradan çalıştır** bulunduğunuz satırdan başlatır ve Ren'Py'nin kendi denetimi (lint) sorunlar listesinden istenebilir.
 - **Yeni projeler** uygulamanın kendi şablonundan, kendi şablon klasörünüzden, GitHub'dan (`name/project` yazın ya da arayın) veya elinizdeki bir `.zip` dosyasından. Şablonun içindeki programlar (`.exe`, `.bat` ve benzeri) dışarıda bırakılır.
 - **Ren'Py belgeleri** hikâyenizin yanında, aranabilir: Ren'Py klasörünüzden ya da düğmeye bastığınızda renpy.org'dan bir kez okunur.
-- **Dosyalarınıza özenli:** yalnızca değiştirdiğiniz satırlar yazılır; yorumlar, boş satırlar ve satır sonları kalır. Değişiklikler yaklaşık bir saniye sonra kaydedilir, **Geri Al** tüm dosyalarda adım adım geri gider ve değiştirilen her betiğin her gün için bir önceki kopyası saklanır. Sizin de değiştirdiğiniz bir dosyayı başka bir program değiştirdiyse uygulama sorar.
+- **Dosyalarınıza özenli:** yalnızca değiştirdiğiniz satırlar yazılır; yorumlar, boş satırlar ve satır sonları kalır. Değişiklikler yaklaşık bir saniye sonra kaydedilir, **Geri Al** tüm dosyalarda adım adım geri gider ve değiştirilen her betiğin, sesin ve videonun her gün için bir önceki kopyası saklanır. Sizin de değiştirdiğiniz bir dosyayı başka bir program değiştirdiyse uygulama sorar.
 - **Romanınızın sürümü:** beta, alfa ya da demo işareti (`1.0.1d`) koyar ve kendiliğinden sayabilir (kapalı).
 - **✨ Asistan (isteğe bağlı, kapalı):** betiğinizle ilgili soruları yanıtlar ve değişiklik önerir. Her değişiklik önce gösterilir ve uygulamanın kendi betik okuyucusuyla denetlenir; siz **Ekle**'ye basmadan hiçbir şey eklenmez. Kimin yanıt vereceğini siz seçersiniz: **Claude** (kendi anahtarınız, `api.anthropic.com`), **OpenRouter** (kendi anahtarınız, `openrouter.ai`; ücretsiz modelleri, gönderdiklerinizi saklayabilen sağlayıcılar çalıştırır ve kart bunu söyler), **Diğer hizmet** (yazdığınız herhangi bir OpenAI uyumlu adres ve anahtar) ya da **Bu PC'de** (`127.0.0.1:11434` üzerinde Ollama: bilgisayarınızdan hiçbir şey çıkmaz).
 - **Yapay zekâ, siz isteyene kadar ortada görünmez.** Ayarlar → **Yapay zekâ özelliklerini göster** kapalı başlar: siz açana kadar bir yapay zekâya hiçbir şey gönderilmez.
@@ -82,7 +87,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Romanlarınız** bulundukları yerde kalır. Yenileri `Documents\Ren'Py projects` içine ya da seçtiğiniz bir klasöre gider.
 - **Uygulamanın kendi öğeleri** Windows hesabınızın tek bir klasöründedir, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: ayarları, son açtığınız projeler, eklediyseniz yapay zekâ anahtarlarınız, hata listesi, renpy.org'dan okuttuysanız Ren'Py belgeleri ve kapanırken henüz kaydedilmemiş olanlar.
-  - `Files`: betiklerinizin önceki kopyaları (günde bir), kendi şablon klasörünüz ve Ren'Py'nin son denetimi.
+  - `Files`: betiklerinizin, seslerinizin ve videolarınızın önceki kopyaları (günde bir), kendi şablon klasörünüz ve Ren'Py'nin son denetimi.
   - `bin`: uygulama gerek duyarsa küçük bir yardımcı program (her başlatmadan önce SHA-256 değeriyle doğrulanır).
 - **Anahtarlar (yapay zekâ anahtarlarınız) şifreli saklanır**, Windows'un hesabınız için sunduğu kendi korumasıyla (DPAPI).
 
@@ -90,8 +95,8 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 
 | | |
 |---|---|
-| **Okur** | Açtığınız projeyi, eklediğiniz Ren'Py klasörünü (sürümünü, belgelerini ve komut listesini) ve içeri aldığınız dosyaları. |
-| **Yazar** | Açık projenin içinde değiştirdiğiniz betikleri ve içeri aldığınız dosyaları; yeni projeleri; yukarıdaki kendi klasörünü. |
+| **Okur** | Açtığınız projeyi, eklediğiniz Ren'Py klasörünü (sürümünü, belgelerini ve komut listesini) ve içeri aldığınız dosyaları. Ren'Py klasörü ekleme düğmesine bastığınızda, adında "renpy" geçen klasörleri projenizin yanında, Documents, Downloads, Desktop ve kendi klasörünüzde, sürücülerinizin en üst düzeyinde ve oradaki birkaç alışılmış klasörde (Games ve Program Files gibi) arar. |
+| **Yazar** | Açık projenin içinde değiştirdiğiniz betikleri, kaydettiğiniz sesleri, videoları ve resimleri ve içeri aldığınız dosyaları; yeni projeleri; yukarıdaki kendi klasörünü. |
 | **Siler** | Bir projeden kaldırdığınız dosyalar, bir sorudan sonra Geri Dönüşüm Kutusu'na gider. |
 | **Başlatır** | **▶ Çalıştır**'a bastığınızda, Ren'Py'nin denetimini istediğinizde, yeni proje oluşturduğunuzda (menülerini Ren'Py yapar) ya da başlatıcısını açtığınızda kendi Ren'Py'nizi. Bir roman bir programdır: yalnızca güvendiğiniz kişilerin projelerini ve şablonlarını çalıştırın. |
 | **aGoldenHub notları** | Uygulama çalışırken kendi `Settings` klasöründe iki küçük not dosyasına saniyede yaklaşık iki kez bakar: [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public)'ın uygulamayı güncellemeden, kaldırmadan ya da kapatmadan önce, veya bu uygulamanın ikinci bir kopyasının **Zorla kapat** seçtiğinizde bıraktığı `quit.txt` ve uygulama zaten açıkken aGoldenHub'da ona tıkladığınızda aGoldenHub'ın bıraktığı `raise.txt`. Uygulama notu siler ve içinden hiçbir şey okumaz. İnternete hiçbir şey çıkmaz. |
@@ -115,7 +120,7 @@ Koddaki adreslerin, sizin yazdıklarınızla birlikte tam listesi budur. Romanı
 
 ## Açılır pencereler ve komut pencereleri
 
-Sorular ve mesajlar uygulamanın kendi açılır pencereleridir; yalnızca dosya ya da klasör seçerken Windows'un kendi penceresi kullanılır. Komut penceresi yalnızca bir güncelleme yüklenirken (Windows'un kendi komut istemi uygulamanın kapanmasını bekler, yeni sürümü yerine koyar, yeniden açar ve kendini kapatır) ve Tehlike alanındaki **Uygulamayı sıfırla** / **Kaldır** için görünür.
+Sorular ve mesajlar uygulamanın kendi açılır pencereleridir; yalnızca dosya ya da klasör seçerken Windows'un kendi penceresi kullanılır. **Ayrı pencere** önizleme için fazladan bir pencere açar; o da uygulamayla birlikte kapanır. Komut penceresi yalnızca bir güncelleme yüklenirken (Windows'un kendi komut istemi uygulamanın kapanmasını bekler, yeni sürümü yerine koyar, yeniden açar ve kendini kapatır) ve Tehlike alanındaki **Uygulamayı sıfırla** / **Kaldır** için görünür.
 
 **Zorla kapat** (biri zaten açıkken ikinci bir kopya açtığınızda sunulur): açık kopya yönetici olarak çalışıyorsa ve Windows onu kapatmayı reddederse, bir açılır pencere bunu söyler ve önce sorar. Uygulama ancak **Evet**'ten sonra, Windows'tan yönetici hakları istemek için Windows PowerShell'i bir kez başlatır (Windows kendi sorusunu gösterir) ve o kopyayı kapatır; başka hiçbir şey çalıştırılmaz.
 
@@ -147,15 +152,16 @@ bir kez daha sorar ve neyin gideceğini, neyin kalacağını tam olarak gösteri
 
 - **Uygulamayı sıfırla**, `Settings` klasörünü boşaltır ve uygulamayı yeniden açar.
 - **Kaldır**, `Settings` ve `bin` klasörlerini, kısayollarını ve Windows ile başlamayı kaldırır, sonra .exe'nin nerede olduğunu söyler.
-  **Kaydettiğim dosyaları da sil** kutusunu işaretlemezseniz (başta işaretsizdir) betiklerinizin önceki kopyaları ve şablon klasörünüz kalır.
+  **Kaydettiğim dosyaları da sil** kutusunu işaretlemezseniz (başta işaretsizdir) betiklerinizin, seslerinizin ve videolarınızın önceki kopyaları ve şablon klasörünüz kalır.
 
 **Elle:** kapatın (sistem tepsisinden de), `aGoldenNovelMaker.exe` dosyasını koyduğunuz yerden silin, ardından `C:\Users\<you>\aGolden\aGoldenNovelMaker` klasörünü silin.
 *Windows ile birlikte başlat*'ı açtıysanız önce kapatın.
 
 ## Notlar
 
-- İlk herkese açık sürüm. Önem verdiğiniz bir romanda denemeden önce projenizin bir kopyasını saklayın (ya da Git kullanın).
-- Ekranlar ve resimler Ren'Py'nin çizdiğine yakın çizilir, birebir değil: **▶ Çalıştır** gerçeğini gösterir. Roman çalışırken Python kodunun oluşturduğu ekranlar çizilemez; kod olarak kalırlar.
+- Henüz genç bir uygulama. Önem verdiğiniz bir romanda denemeden önce projenizin bir kopyasını saklayın (ya da Git kullanın).
+- Sahneleri ve ekranları bu uygulama çizer; Ren'Py'ye yakındır ama çizen Ren'Py'nin kendisi değildir: **▶ Çalıştır** gerçeğini gösterir. Roman çalışırken Python kodunun oluşturduğu ekranlar çizilemez; kod olarak kalırlar.
+- Yalnızca Ren'Py'nin oynatabildiği videolar (`.avi` ve `.mpg` gibi) listelenir, ama burada gösterilemez ya da değiştirilemez.
 - Henüz Linux, Mac ya da telefon sürümü yok.
 - İçindeki kod düzenleyici [CodeMirror 5](https://codemirror.net/5/)'tir (MIT lisansı, bkz. `web/vendor/codemirror-LICENSE.txt`). Kirill Live'ın [Tuesday JS](https://kirill-live.itch.io/tuesday-js) çalışması bir hikâye ağacının ne kadar iyi olabileceğini gösterdi; burada onun hiçbir kodu yok.
 - Bir hobi projesidir, olduğu gibi, garantisiz sunulur.
@@ -171,4 +177,4 @@ Bkz. [CHANGELOG.md](CHANGELOG.md). Her sürüm ayrıca bir öncekinden bu yana d
 
 ## Hakkında
 
-Windows'ta Ren'Py için bir görsel roman yapıcı: hikâye ağacı, bloklar ve kod, sahneler, karakterler, ekranlar, dönüşümler ve çeviriler. Kendi .rpy betiklerinizi düzenler. Hesap yok, izleme yok.
+Windows'ta Ren'Py için bir görsel roman yapıcı: hikâye ağacı, bloklar ve kod, sahneler, karakterler, ekranlar, dönüşümler, sesler, videolar, derleme kuralları ve çeviriler. Kendi .rpy betiklerinizi düzenler. Hesap yok, izleme yok.

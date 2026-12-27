@@ -1,4 +1,4 @@
-<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -34,6 +34,8 @@ regels en bestanden van je novel worden nooit vertaald.
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="Het verhaal als boom"></a><br><b>Het verhaal als boom</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="Hetzelfde verhaal als blokken"></a><br><b>Hetzelfde verhaal als blokken</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Schermen"></a><br><b>Schermen</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Personages (licht thema)"></a><br><b>Personages (licht thema)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transformaties"></a><br><b>Transformaties</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Talen van de novel"></a><br><b>Talen van de novel</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="Audio"></a><br><b>Audio</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="Video"></a><br><b>Video</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="Bouwen"></a><br><b>Bouwen</b></td></tr>
 </table>
 
 <sub>De schermafbeeldingen zijn de app zelf met een verzonnen novel, "Harbour Lights".</sub>
@@ -42,23 +44,26 @@ regels en bestanden van je novel worden nooit vertaald.
 
 De eerste keer dat je hem opent (en één keer na een update) loopt een korte **Start instellen** alle instellingen door, één scherm tegelijk. Er verandert niets tenzij je het wijzigt; **Start instellen overslaan** laat alles zoals het is.
 
-Open daarna een project dat je al hebt (de map waarin een map `game` zit), of maak een nieuw. Om je novel te starten, en om de app precies te laten weten wat jouw versie kan, voeg je je Ren'Py-map toe (die met `renpy.exe` erin): **Instellingen → Ren'Py**.
+Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak een nieuw, of druk op **Voorbeeldnovel proberen** om eerst rond te kijken in een kort verzonnen verhaal. Om je novel te starten, en om de app precies te laten weten wat jouw versie kan, voeg je je Ren'Py-map toe: **Instellingen → Ren'Py**. Daar staan de mappen die hij op je pc vindt, hoe de map ook heet (`renpy-8.3.3-sdk`, …), of je kiest zelf `renpy.exe`.
 
 ## Wat hij doet
 
 - **Het verhaal, op drie manieren:** **Boom** (een afbeeldingskaart voor elke regel, takken voor elke keuze), **Blokken** (één gekleurd blok per regel, met lijsten om uit te kiezen) en **Code** (kleuren, inklappen, zoeken en vervangen, suggesties met Ctrl + Space). Het is hetzelfde bestand: een wijziging in de ene weergave zie je in de andere. Bestanden openen in tabbladen, en **Alle bestanden als kaart** toont hoe de scripts naar elkaar leiden.
-- **De scène ernaast:** wat de lezer bij die regel ziet. Verander wie er spreekt en wat die zegt, voeg personages toe of verwijder ze, en stel voor elk in hoe ze binnenkomen, waar ze staan en hoe ze weggaan.
+- **De scène ernaast:** wat de lezer bij die regel ziet, in het tekstvak, de lettertypen en de keuzeknoppen van je eigen game, met de tinten (`matrixcolor`), vervaging en shaders ervan. Verander wie er spreekt en wat die zegt, voeg personages toe of verwijder ze, en stel voor elk in hoe ze binnenkomen, waar ze staan en hoe ze weggaan. **Los venster** opent de scène in een eigen venster op de echte grootte van de game, en die volgt mee terwijl je schrijft.
 - **Personages:** iedereen die met `Character()` is gemaakt: naam, kleur, hun afbeeldingen en waar ze spreken.
 - **Afbeeldingen:** elke afbeelding en animatie (`image`), afgespeeld zoals ze bewegen.
 - **Waarden:** elke `define`, `default` en `persistent`, en waar die wordt gebruikt.
-- **Schermen:** `screen`-menu's, getekend dicht bij hoe Ren'Py ze tekent. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe.
-- **Transformaties:** bewegingen, stap voor stap, uitgeprobeerd op een afbeelding van jou.
+- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier.
+- **Transformaties:** bewegingen, stap voor stap, uitgeprobeerd op een afbeelding van jou, ook de bewegingen die maar één keer lopen of alleen wanneer je ze aanwijst.
+- **Audio:** hoor elk geluid en zie het als golf. Behoud een deel, knip het eruit, maak het stil of laat het vervagen; maak het harder of zachter, sneller of langzamer, laat het zonder sprong rondlopen, zet er een ander geluid in of leg er een overheen. Slaat op als `.ogg` of `.wav`.
+- **Video:** speel elke video beeld voor beeld af. Behoud een deel, snijd de randen af, draai hem, verander het formaat, de snelheid en het geluid, laat hem vervagen, of bewaar één moment als afbeelding. Slaat op als `.webm`.
 - **Talen:** de map `tl` van je novel als lijst: links jouw regel, rechts de vertaling, en wat er nog ontbreekt.
+- **Bouwen:** wat er in de afgewerkte game komt: `build.classify`, `build.archive` en `build.documentation` als lijsten die je wijzigt en op volgorde zet. Bij elk bestand zie je waar het heen gaat en welke regel dat heeft bepaald. Daarna maakt de eigen launcher van Ren'Py de game.
 - **Jouw versie van Ren'Py:** hij leest de versie uit het project of uit je Ren'Py-map en markeert, met de regel, wat die versie nog niet kan. `while` werkt bijvoorbeeld in het verhaal maar nooit binnen een `screen`, en Ren'Py 7 draait Python 2.7.
 - **▶ Starten** start de novel met jouw Ren'Py, **Vanaf hier starten** start hem bij de regel waar je bent, en de eigen controle van Ren'Py (lint) kun je vanuit de lijst met problemen vragen.
 - **Nieuwe projecten** uit het eigen sjabloon van de app, uit je eigen sjabloonmap, van GitHub (typ `name/project`, of zoek) of uit een `.zip` die je hebt. Programma's in een sjabloon (`.exe`, `.bat` en dergelijke) worden weggelaten.
 - **De documentatie van Ren'Py** naast je verhaal, doorzoekbaar: uit je Ren'Py-map, of één keer van renpy.org gelezen wanneer je op de knop drukt.
-- **Voorzichtig met je bestanden:** alleen de regels die je wijzigt worden geschreven; opmerkingen, lege regels en regeleinden blijven. Wijzigingen worden ongeveer een seconde later opgeslagen, **Ongedaan maken** gaat stap voor stap terug over alle bestanden, en van elk gewijzigd script wordt per dag één eerdere kopie bewaard. Als een ander programma een bestand heeft gewijzigd dat jij ook hebt gewijzigd, vraagt de app het.
+- **Voorzichtig met je bestanden:** alleen de regels die je wijzigt worden geschreven; opmerkingen, lege regels en regeleinden blijven. Wijzigingen worden ongeveer een seconde later opgeslagen, **Ongedaan maken** gaat stap voor stap terug over alle bestanden, en van elk gewijzigd script, geluid en video wordt per dag één eerdere kopie bewaard. Als een ander programma een bestand heeft gewijzigd dat jij ook hebt gewijzigd, vraagt de app het.
 - **Versie van je novel:** markeert een bèta, een alfa of een demo (`1.0.1d`), en kan zelf optellen (uit).
 - **✨ Assistent (optioneel, uit):** beantwoordt vragen over je script en stelt wijzigingen voor. Elke wijziging wordt eerst getoond en door de eigen scriptlezer van de app gecontroleerd; er gaat niets in voordat je op **Invoegen** drukt. Wie antwoordt kies jij: **Claude** (je eigen sleutel, `api.anthropic.com`), **OpenRouter** (je eigen sleutel, `openrouter.ai`; gratis modellen worden gedraaid door aanbieders die kunnen bewaren wat je stuurt, en de kaart zegt dat), **Andere dienst** (elk OpenAI-compatibel adres en sleutel die je typt) of **Op deze pc** (Ollama op `127.0.0.1:11434`: niets verlaat je computer).
 - **AI blijft uit beeld tot je het wilt.** Instellingen → **AI-functies tonen** staat eerst uit: tot je het aanzet, wordt er nooit iets naar een AI gestuurd.
@@ -82,7 +87,7 @@ De .exe draait vanuit elke map waarin je hem zet, en je kunt hem op elk moment v
 - **Je novels** blijven waar ze zijn. Nieuwe komen in `Documents\Ren'Py projects`, of in een map die je kiest.
 - **De eigen spullen van de app** staan in één map van je Windows-account, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: zijn instellingen, de projecten die je onlangs hebt geopend, je AI-sleutels als je die toevoegt, zijn foutenlijst, de documentatie van Ren'Py als je die van renpy.org hebt laten lezen, en wat nog niet was opgeslagen toen hij sloot.
-  - `Files`: de eerdere kopieën van je scripts (één per dag), je eigen sjabloonmap en de laatste controle van Ren'Py.
+  - `Files`: de eerdere kopieën van je scripts, geluiden en video's (één per dag), je eigen sjabloonmap en de laatste controle van Ren'Py.
   - `bin`: een klein hulpprogramma als de app het nodig heeft (vóór elke start gecontroleerd tegen zijn SHA-256).
 - **Sleutels (je AI-sleutels) worden versleuteld bewaard** met de eigen beveiliging van Windows voor je account (DPAPI).
 
@@ -90,8 +95,8 @@ De .exe draait vanuit elke map waarin je hem zet, en je kunt hem op elk moment v
 
 | | |
 |---|---|
-| **Leest** | Het project dat je opent, de Ren'Py-map die je toevoegt (de versie, de documentatie en de lijst met opdrachten), en bestanden die je binnenhaalt. |
-| **Schrijft** | Scripts die je wijzigt en bestanden die je binnenhaalt, binnen het geopende project; nieuwe projecten; zijn eigen map hierboven. |
+| **Leest** | Het project dat je opent, de Ren'Py-map die je toevoegt (de versie, de documentatie en de lijst met opdrachten), en bestanden die je binnenhaalt. Wanneer je op de knop drukt om een Ren'Py-map toe te voegen, zoekt hij naar mappen met "renpy" in de naam naast je project, in Documents, Downloads, Desktop en je eigen map, en bovenaan je schijven en in een paar gebruikelijke mappen daar (zoals Games en Program Files). |
+| **Schrijft** | Scripts die je wijzigt, geluiden, video's en afbeeldingen die je opslaat, en bestanden die je binnenhaalt, binnen het geopende project; nieuwe projecten; zijn eigen map hierboven. |
 | **Verwijdert** | Bestanden die je uit een project verwijdert, gaan na een vraag naar de Prullenbak. |
 | **Start** | Je eigen Ren'Py, wanneer je op **▶ Starten** drukt, om de controle van Ren'Py vraagt, een nieuw project maakt (Ren'Py maakt de menu's ervan) of de launcher opent. Een novel is een programma: start alleen projecten en sjablonen van mensen die je vertrouwt. |
 | **Briefjes van aGoldenHub** | Terwijl de app draait, kijkt hij ongeveer twee keer per seconde naar twee kleine briefbestanden in zijn eigen map `Settings`: `quit.txt`, achtergelaten door [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) voordat die de app bijwerkt, verwijdert of sluit, of door een tweede kopie van deze app wanneer je daarin **Geforceerd sluiten** kiest, en `raise.txt`, achtergelaten door aGoldenHub wanneer je daar op de app klikt terwijl die al open is. De app verwijdert het briefje en leest er niets uit. Niets gaat online. |
@@ -115,7 +120,7 @@ Dat is de volledige lijst met adressen in de code, samen met die je zelf typt. J
 
 ## Pop-ups en opdrachtvensters
 
-Vragen en meldingen zijn eigen pop-ups van de app; alleen het kiezen van een bestand of map gebruikt het venster van Windows zelf. Een opdrachtvenster verschijnt alleen terwijl een update wordt geïnstalleerd (de opdrachtprompt van Windows wacht tot de app sluit, zet de nieuwe versie op zijn plek, opent hem weer en sluit zichzelf), en bij **App terugzetten** / **Verwijderen** in het Gevaarlijk gebied.
+Vragen en meldingen zijn eigen pop-ups van de app; alleen het kiezen van een bestand of map gebruikt het venster van Windows zelf. **Los venster** opent één extra venster voor het voorbeeld; dat sluit samen met de app. Een opdrachtvenster verschijnt alleen terwijl een update wordt geïnstalleerd (de opdrachtprompt van Windows wacht tot de app sluit, zet de nieuwe versie op zijn plek, opent hem weer en sluit zichzelf), en bij **App terugzetten** / **Verwijderen** in het Gevaarlijk gebied.
 
 **Geforceerd sluiten** (aangeboden wanneer je een tweede kopie opent terwijl er al een open is): als de geopende kopie als beheerder draait en Windows weigert hem te sluiten, zegt een pop-up dat en vraagt eerst. Alleen na **Ja** start de app één keer Windows PowerShell om Windows om beheerdersrechten te vragen (Windows toont zijn eigen vraag) en die kopie te sluiten; verder wordt er niets uitgevoerd.
 
@@ -147,15 +152,16 @@ het nog een keer en toont precies wat er weggaat en wat blijft; er gebeurt niets
 
 - **App terugzetten** maakt zijn map `Settings` leeg en opent hem weer.
 - **Verwijderen** verwijdert zijn `Settings` en `bin`, zijn snelkoppelingen en het starten met Windows, en zegt je dan waar de .exe staat.
-  De eerdere kopieën van je scripts en je sjabloonmap blijven, tenzij je **Ook mijn opgeslagen bestanden verwijderen** aanvinkt (eerst niet aangevinkt).
+  De eerdere kopieën van je scripts, geluiden en video's en je sjabloonmap blijven, tenzij je **Ook mijn opgeslagen bestanden verwijderen** aanvinkt (eerst niet aangevinkt).
 
 **Met de hand:** sluit de app (ook vanuit het systeemvak), verwijder `aGoldenNovelMaker.exe` waar je hem ook hebt gezet, en daarna `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Als je *Start met Windows* hebt aangezet, zet dat dan eerst uit.
 
 ## Opmerkingen
 
-- De eerste openbare versie. Bewaar een kopie van je project (of gebruik Git) voordat je hem probeert op een novel die je dierbaar is.
-- Schermen en afbeeldingen worden getekend dicht bij hoe Ren'Py ze tekent, niet exact: **▶ Starten** toont het echte. Schermen die Python-code pas opbouwt terwijl de novel draait, kunnen niet worden getekend; ze blijven code.
+- Nog een jonge app. Bewaar een kopie van je project (of gebruik Git) voordat je hem probeert op een novel die je dierbaar is.
+- Scènes en schermen worden door deze app getekend, dicht bij Ren'Py maar niet door Ren'Py zelf: **▶ Starten** toont het echte. Schermen die Python-code pas opbouwt terwijl de novel draait, kunnen niet worden getekend; ze blijven code.
+- Video's die alleen Ren'Py kan afspelen (zoals `.avi` en `.mpg`) staan in de lijst, maar kunnen hier niet worden getoond of gewijzigd.
 - Er is nog geen versie voor Linux, Mac of telefoon.
 - De ingebouwde code-editor is [CodeMirror 5](https://codemirror.net/5/) (MIT-licentie, zie `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) van Kirill Live liet zien hoe goed een verhaalboom is; niets van zijn code zit hierin.
 - Een hobbyproject, aangeboden zoals het is, zonder garantie.
@@ -171,4 +177,4 @@ Zie [CHANGELOG.md](CHANGELOG.md). Elke release noemt ook de bestanden die sinds 
 
 ## Over
 
-Een maker van visual novels voor Ren'Py op Windows: verhaalboom, blokken en code, scènes, personages, schermen, transformaties en vertalingen. Hij bewerkt je eigen .rpy-scripts. Geen account, geen tracking.
+Een maker van visual novels voor Ren'Py op Windows: verhaalboom, blokken en code, scènes, personages, schermen, transformaties, geluiden, video's, bouwregels en vertalingen. Hij bewerkt je eigen .rpy-scripts. Geen account, geen tracking.
