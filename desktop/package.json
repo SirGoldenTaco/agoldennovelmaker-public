@@ -1,0 +1,68 @@
+{
+  "name": "agoldennovelmaker",
+  "productName": "aGoldenNovelMaker",
+  "version": "1.0.0",
+  "description": "aGoldenNovelMaker: make visual novels for Ren'Py as a story tree, as blocks or as code",
+  "author": "SirGoldenTaco",
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "electron-builder": "26.18.1"
+  },
+  "build": {
+    "afterPack": "./ag-afterpack.js",
+    "appId": "ca.sirgoldentaco.agoldennovelmaker.public",
+    "productName": "aGoldenNovelMaker",
+    "files": [
+      "self.js",
+      "single.js",
+      "home.js",
+      "agdialog.js",
+      "main.js",
+      "proj.js",
+      "docs.js",
+      "aghelper.js",
+      "backup.js",
+      "preload.js",
+      "tray.js",
+      "danger.js",
+      "locallog.js",
+      "i18n-main.js",
+      "icon.png",
+      "web/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.ico"
+    },
+    "portable": {
+      "artifactName": "aGoldenNovelMaker.exe",
+      "unpackDirName": "aGoldenNovelMaker"
+    },
+    "publish": null,
+    "extraResources": [
+      {
+        "from": "native",
+        "to": "native",
+        "filter": [
+          "aghelper.exe"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+> Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
+
+# aGoldenNovelMaker
+
+Tworzy visual novel w [Ren'Py](https://www.renpy.org) na Windows: historia jako drzewo, jako bloki lub jako kod, z widokiem sceny obok. Twoja nowela pozostaje zwykłym projektem Ren'Py: zwykłe pliki `.rpy`, które otwiera też Ren'Py i każdy edytor.
+
+Darmowy i z otwartym kodem. Pliki do pobrania są budowane przez GitHub z kodu w tym repozytorium i możesz to sam sprawdzić (zobacz [Sprawdź to samodzielnie](#checking-it-yourself)).
+
+Nie stworzył go zespół Ren'Py, a Ren'Py nie jest w nim zawarty: aby uruchamiać i budować nowelę, potrzebujesz samego Ren'Py (darmowy, z [renpy.org](https://www.renpy.org)).
+
+## Języki
+
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
+15 języków: English, Français, Español, Deutsch, Português (Brasil), Italiano, Nederlands, Polski, Русский,
+Українська, Türkçe, 日本語, 한국어, 简体中文 i 繁體中文. Wszystkie poza angielskim przetłumaczyła sztuczna inteligencja (Claude), a potem
+sprawdził je skrypt, nie rodzimi użytkownicy języka: niektóre wiersze mogą brzmieć trochę sztywno. Poprawki mile widziane (otwórz zgłoszenie).
+
+Aplikacja otwiera się w języku twojego urządzenia, jeśli go ma, w przeciwnym razie po angielsku. **Ustawienia → Język** zmienia go w każdej
+chwili. Wszystkie teksty są w samej aplikacji (`web/lang/`): nic nie jest tłumaczone przez internet i nic nie jest pobierane. Własne
+imiona, wiersze i pliki twojej noweli nigdy nie są tłumaczone.
+
+## Specjalne podziękowania
+
+- **Leyley** ([@ThatGirlLeyley](https://github.com/ThatGirlLeyley)): ludzki mózg, testy i pomysły
+- **ryuuko-kryoto** ([@ryuuko-kryoto](https://github.com/ryuuko-kryoto)): ludzki mózg, testy i pomysły
+- **licorecoil** ([@licorecoil](https://github.com/licorecoil)): pomysł na tę aplikację, jej nazwa i lista tego, co musiała umieć
+- **paranoid.K** ([@ParanoidKryoTo](https://github.com/ParanoidKryoTo)): ludzki mózg, testy i pomysły
+
+## Podgląd
+
+<table>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="Historia jako drzewo"></a><br><b>Historia jako drzewo</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="Ta sama historia jako bloki"></a><br><b>Ta sama historia jako bloki</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Ekrany"></a><br><b>Ekrany</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Postacie (jasny motyw)"></a><br><b>Postacie (jasny motyw)</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transformacje"></a><br><b>Transformacje</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Języki noweli"></a><br><b>Języki noweli</b></td></tr>
+</table>
+
+<sub>Zrzuty ekranu pokazują samą aplikację z wymyśloną nowelą „Harbour Lights”.</sub>
+
+## Pierwsze uruchomienie
+
+Przy pierwszym otwarciu (i raz po aktualizacji) krótkie **Uruchom początkową konfigurację** przechodzi przez każde ustawienie, ekran po ekranie. Nic się nie zmieni, dopóki tego nie zrobisz; **Pomiń początkową konfigurację** zostawia wszystko bez zmian.
+
+Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), albo utwórz nowy. Aby uruchamiać nowelę i aby aplikacja wiedziała dokładnie, co potrafi twoja wersja, dodaj swój folder Ren'Py (ten z `renpy.exe` w środku): **Ustawienia → Ren'Py**.
+
+## Co potrafi
+
+- **Historia na trzy sposoby:** **Drzewo** (karta z obrazem dla każdego wiersza, gałęzie dla każdego wyboru), **Bloki** (jeden kolorowy blok na wiersz, z listami do wyboru) i **Kod** (kolory, zwijanie, szukanie i zamiana, podpowiedzi przez Ctrl + Space). To ten sam plik: zmiana w jednym widoku pojawia się w pozostałych. Pliki otwierają się w kartach, a **Wszystkie pliki jako mapa** pokazuje, jak skrypty prowadzą do siebie nawzajem.
+- **Scena obok:** to, co czytelnik widzi przy tym wierszu. Zmień, kto mówi i co mówi, dodawaj lub usuwaj postacie i ustaw dla każdej, jak wchodzi, gdzie stoi i jak wychodzi.
+- **Postacie:** wszyscy utworzeni przez `Character()`: imię, kolor, ich obrazy i miejsca, w których mówią.
+- **Obrazy:** każdy obraz i animacja (`image`), odtwarzane tak, jak się ruszają.
+- **Wartości:** każde `define`, `default` i `persistent` oraz miejsce, gdzie jest używane.
+- **Ekrany:** menu `screen` rysowane podobnie do tego, jak rysuje je Ren'Py. Przeciągnij część, zmień jej ustawienia albo dodaj nową.
+- **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie.
+- **Języki:** folder `tl` twojej noweli jako lista: twój wiersz po lewej, tłumaczenie po prawej i to, czego jeszcze brakuje.
+- **Twoja wersja Ren'Py:** aplikacja odczytuje wersję z projektu lub z twojego folderu Ren'Py i zaznacza, wraz z wierszem, czego ta wersja jeszcze nie potrafi. Na przykład `while` działa w historii, ale nigdy wewnątrz `screen`, a Ren'Py 7 działa na Python 2.7.
+- **▶ Uruchom** uruchamia nowelę w twoim Ren'Py, **Uruchom od tego miejsca** uruchamia ją od wiersza, w którym jesteś, a własne sprawdzanie Ren'Py (lint) można wywołać z listy problemów.
+- **Nowe projekty** z szablonu aplikacji, z twojego folderu szablonów, z GitHub (wpisz `name/project` albo wyszukaj) lub z pliku `.zip`, który masz. Programy w szablonie (`.exe`, `.bat` i podobne) są pomijane.
+- **Dokumentacja Ren'Py** obok twojej historii, z wyszukiwaniem: z twojego folderu Ren'Py albo jednorazowo wczytana z renpy.org po naciśnięciu przycisku.
+- **Ostrożnie z twoimi plikami:** zapisywane są tylko wiersze, które zmieniasz; komentarze, puste wiersze i końce wierszy zostają. Zmiany są zapisywane mniej więcej po sekundzie, **Cofnij** wraca krok po kroku przez wszystkie pliki, a z każdego zmienionego skryptu przechowywana jest jedna wcześniejsza kopia na każdy dzień. Jeśli inny program zmienił plik, który ty też zmieniłeś, aplikacja pyta.
+- **Wersja twojej noweli:** oznacza betę, alfę lub demo (`1.0.1d`) i może sama liczyć w górę (wyłączone).
+- **✨ Asystent (opcjonalny, wyłączony):** odpowiada na pytania o twój skrypt i proponuje zmiany. Każda zmiana jest najpierw pokazywana i sprawdzana przez własny czytnik skryptów aplikacji; nic nie trafia do skryptu, dopóki nie naciśniesz **Wstaw**. Kto odpowiada, wybierasz ty: **Claude** (własny klucz, `api.anthropic.com`), **OpenRouter** (własny klucz, `openrouter.ai`; darmowe modele prowadzą dostawcy, którzy mogą przechowywać to, co wysyłasz, i karta o tym mówi), **Inna usługa** (dowolny adres i klucz zgodny z OpenAI, który wpiszesz) lub **Na tym komputerze** (Ollama pod `127.0.0.1:11434`: nic nie opuszcza twojego komputera).
+- **AI nie pokazuje się, dopóki tego nie chcesz.** Ustawienia → **Pokazuj funkcje AI** jest na początku wyłączone: dopóki tego nie włączysz, nic nigdy nie jest wysyłane do AI.
+- **Kopia zapasowa (opcjonalna, wyłączona):** kopie ustawień tej aplikacji w miejscach, które wybierzesz: folder (foldery OneDrive, Google Drive i Dropbox też działają), pamięć USB albo WebDAV / Nextcloud (adres, który wpiszesz). Twoje klucze trafiają do kopii tylko wtedy, gdy zabezpieczysz ją hasłem (AES-256-GCM). Twoich nowel w niej nie ma: rób ich własne kopie.
+- **Ustawienia → Dzienniki:** aplikacja prowadzi krótką listę własnych błędów tylko na tym komputerze (`Settings\logs\errors.txt`, najwyżej 512 KB); nic nie jest wysyłane.
+- **Twój wygląd:** motywy jasny, ciemny i AMOLED, rozmiar tekstu, opcje zasobnika i *Uruchom z Windowsem*, wszystko wyłączone.
+
+**Wszystko jest na początku wyłączone.** Każdy przełącznik w Ustawieniach jest wyłączony przy pierwszym otwarciu, a aplikacja nie łączy się z internetem, dopóki czegoś nie naciśniesz. Motyw podąża za jasnym / ciemnym ustawieniem urządzenia, dopóki nie wybierzesz własnego.
+
+## Pobieranie i uruchamianie
+
+### Windows 10 / 11 (64-bitowy)
+1. Pobierz **`aGoldenNovelMaker.exe`** z [najnowszego wydania](https://github.com/SirGoldenTaco/agoldennovelmaker-public/releases/latest).
+2. Uruchom go. Nie trzeba nic instalować.
+3. Plik nie ma podpisu kodu (to kosztuje co roku), więc Windows może napisać *„System Windows ochronił ten komputer”*: kliknij **Więcej informacji → Uruchom mimo to**. Aby upewnić się, że plik naprawdę powstał z tego kodu, zobacz [Sprawdź to samodzielnie](#checking-it-yourself).
+
+Plik .exe działa z każdego folderu, w którym go umieścisz, i możesz go w każdej chwili przenieść.
+
+## Gdzie trzyma rzeczy
+
+- **Twoje nowele** zostają tam, gdzie są. Nowe trafiają do `Documents\Ren'Py projects` lub do folderu, który wybierzesz.
+- **Własne rzeczy aplikacji** są w jednym folderze twojego konta Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
+  - `Settings`: jej ustawienia, ostatnio otwierane projekty, twoje klucze AI, jeśli je dodasz, lista błędów, dokumentacja Ren'Py, jeśli kazałeś ją wczytać z renpy.org, oraz to, co nie było jeszcze zapisane przy zamknięciu.
+  - `Files`: wcześniejsze kopie twoich skryptów (jedna dziennie), twój folder szablonów i ostatnie sprawdzenie Ren'Py.
+  - `bin`: mały program pomocniczy, jeśli aplikacja go potrzebuje (sprawdzany względem jego SHA-256 przed każdym uruchomieniem).
+- **Klucze (twoje klucze AI) są przechowywane w postaci zaszyfrowanej** przez własną ochronę Windows dla twojego konta (DPAPI).
+
+## Czego dotyka na twoim komputerze
+
+| | |
+|---|---|
+| **Czyta** | Projekt, który otwierasz, folder Ren'Py, który dodajesz (jego wersję, dokumentację i listę poleceń), oraz pliki, które wczytujesz. |
+| **Zapisuje** | Skrypty, które zmieniasz, i pliki, które wczytujesz, w otwartym projekcie; nowe projekty; swój własny folder wymieniony wyżej. |
+| **Usuwa** | Pliki, które usuwasz z projektu, trafiają po pytaniu do Kosza. |
+| **Uruchamia** | Twój własny Ren'Py, gdy naciśniesz **▶ Uruchom**, poprosisz o sprawdzenie Ren'Py, tworzysz nowy projekt (Ren'Py tworzy jego menu) lub otwierasz jego launcher. Nowela to program: uruchamiaj tylko projekty i szablony od osób, którym ufasz. |
+| **Notatki od aGoldenHub** | Gdy aplikacja działa, mniej więcej dwa razy na sekundę szuka dwóch małych plików z notatkami w swoim folderze `Settings`: `quit.txt`, zostawianego przez [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) przed aktualizacją, odinstalowaniem lub zamknięciem aplikacji albo przez drugą kopię tej aplikacji, gdy wybierzesz w niej **Wymuś zamknięcie**, oraz `raise.txt`, zostawianego przez aGoldenHub, gdy klikniesz tam aplikację, która jest już otwarta. Aplikacja usuwa notatkę i nic z niej nie czyta. Nic nie trafia do internetu. |
+| **Zmiany w Windows** | Tylko jeśli włączysz *Uruchom z Windowsem*: jeden wpis na liście autostartu twojego użytkownika, usuwany po wyłączeniu. |
+| **Uprawnienia administratora** | Niepotrzebne. Jedynym wyjątkiem jest **Wymuś zamknięcie**, opisane niżej. |
+
+## Co wysyła przez internet
+
+**Sama z siebie:** nic. Wbudowane sprawdzanie pisowni jest wyłączone, więc żaden słownik też nie jest pobierany.
+
+Cała reszta dzieje się tylko wtedy, gdy używasz danej funkcji:
+
+- **Sprawdzanie aktualizacji:** `github.com`, gdy naciśniesz *Sprawdź dostępność aktualizacji*, lub przy każdym otwarciu, jeśli włączysz *Sprawdzaj dostępność aktualizacji przy uruchomieniu aplikacji* (wyłączone). Nigdy nie instaluje sama, chyba że włączysz *Zainstaluj od razu po naciśnięciu Sprawdź dostępność aktualizacji* (wyłączone).
+- **Szablony z GitHub:** słowa, których szukasz, lub projekt, który podajesz, trafiają do `api.github.com`; projekt jest potem pobierany z GitHub.
+- **Dokumentacja Ren'Py, jeśli naciśniesz przycisk, by czytać ją z sieci:** jej strony są wczytywane z `www.renpy.org` i przechowywane. Wyszukiwanie w nich odbywa się na twoim komputerze.
+- **✨ Asystent, gdy go używasz:** twoje pytanie, otwarty skrypt, lista tego, co jest w twojej noweli, i pasujące części dokumentacji Ren'Py trafiają do wybranej przez ciebie AI: `api.anthropic.com` (Claude), `openrouter.ai` (OpenRouter), pod wpisany przez ciebie adres (Inna usługa) albo nigdzie poza ten komputer (Na tym komputerze, `127.0.0.1:11434`). **Testuj** i **Odśwież** pytają tę usługę o listę jej modeli.
+- **Kopia zapasowa na WebDAV / Nextcloud (tylko jeśli dodasz to miejsce):** kopia ustawień trafia pod wpisany przez ciebie adres, z podaną nazwą użytkownika i hasłem aplikacji.
+- **Karta i pasek aGoldenHub** (Ustawienia → aGoldenHub; pasek jest na początku wyłączony) pokazują inne publiczne aplikacje aGolden. To zwykłe linki: nic nie jest wczytywane ani wysyłane, dopóki któregoś nie klikniesz.
+
+To pełna lista adresów w kodzie, razem z tymi, które sam wpisujesz. Twoja nowela nigdy nie jest wysyłana, poza otwartym skryptem do wybranej przez ciebie AI, gdy pytasz asystenta. Nie ma konta, reklam, analityki ani serwera dzienników.
+
+## Okienka i okna poleceń
+
+Pytania i komunikaty to własne okienka aplikacji; tylko wybieranie pliku lub folderu korzysta z okna samego Windows. Okno poleceń pojawia się tylko podczas instalowania aktualizacji (wiersz polecenia Windows czeka, aż aplikacja się zamknie, podstawia nową wersję, otwiera ją ponownie i sam się zamyka) oraz przy **Zresetuj aplikację** / **Odinstaluj** w Strefie zagrożenia.
+
+**Wymuś zamknięcie** (proponowane, gdy otwierasz drugą kopię, a jedna jest już otwarta): jeśli otwarta kopia działa jako administrator i Windows odmawia jej zamknięcia, informuje o tym okienko i najpierw pyta. Dopiero po **Tak** aplikacja uruchamia raz Windows PowerShell, aby poprosić Windows o uprawnienia administratora (Windows pokazuje własne pytanie) i zamknąć tę kopię; nic innego nie jest uruchamiane.
+
+<a id="checking-it-yourself"></a>
+
+## Sprawdź to samodzielnie
+
+- **Kod:** wszystko, co aplikacja uruchamia, jest w tym repozytorium (`desktop/` i `web/`).
+- **Budowane przez GitHub:** każde wydanie tworzy GitHub Actions z tego kodu ([`.github/workflows/build.yml`](.github/workflows/build.yml)), na maszynach GitHub; nic nie jest przesyłane ręcznie. Każde wydanie podaje commit i prowadzi do dokładnej kompilacji.
+- **Podpisane poświadczenia:** GitHub podpisuje zapis o tym, która kompilacja utworzyła każdy plik. Przy użyciu [GitHub CLI](https://cli.github.com):
+  ```
+  gh attestation verify aGoldenNovelMaker.exe -R SirGoldenTaco/agoldennovelmaker-public
+  ```
+- **SHA-256 i VirusTotal:** każde wydanie podaje SHA-256 pliku i link do jego skanu w VirusTotal (około 70 silników antywirusowych).
+- **Zbuduj samodzielnie:** zrób fork repozytorium i uruchom workflow *Build apps* albo na swoim komputerze (Node.js 22):
+  ```
+  cd desktop
+  xcopy /E /I ..\web web
+  npm install
+  npm run dist
+  ```
+
+## Usuwanie
+
+> ⚠️ **Zresetuj aplikację** i **Odinstaluj** nie da się cofnąć: usuwają ustawienia aplikacji i twoje klucze AI. **Twoje nowele nigdy nie są ruszane.**
+
+**Z aplikacji:** Ustawienia → **Strefa zagrożenia** (ciemnoczerwona, zwinięta, dopóki jej nie otworzysz). Naciśnij przycisk 3 razy, a aplikacja
+zapyta jeszcze raz i pokaże dokładnie, co znika, a co zostaje; nic się nie dzieje, dopóki nie wybierzesz Tak.
+
+- **Zresetuj aplikację** opróżnia jej folder `Settings` i otwiera ją ponownie.
+- **Odinstaluj** usuwa jej `Settings` i `bin`, skróty i uruchamianie z Windows, a potem mówi ci, gdzie jest plik .exe.
+  Wcześniejsze kopie twoich skryptów i twój folder szablonów zostają, chyba że zaznaczysz **Usuń też moje zapisane pliki** (na początku niezaznaczone).
+
+**Ręcznie:** zamknij aplikację (także w zasobniku), usuń `aGoldenNovelMaker.exe` stamtąd, gdzie go umieściłeś, a potem `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
+Jeśli włączyłeś *Uruchom z Windowsem*, najpierw to wyłącz.
+
+## Uwagi
+
+- Pierwsza publiczna wersja. Zachowaj kopię projektu (lub użyj Git), zanim wypróbujesz ją na noweli, na której ci zależy.
+- Ekrany i obrazy są rysowane podobnie do tego, jak rysuje je Ren'Py, nie dokładnie tak samo: **▶ Uruchom** pokazuje prawdziwy wygląd. Ekranów, które kod Python buduje dopiero w trakcie działania noweli, nie da się narysować; zostają kodem.
+- Nie ma jeszcze wersji dla Linux, Mac ani na telefon.
+- Edytor kodu w środku to [CodeMirror 5](https://codemirror.net/5/) (licencja MIT, zobacz `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) autorstwa Kirill Live pokazał, jak dobre jest drzewo historii; nie ma tu nic z jego kodu.
+- Projekt hobbystyczny, udostępniany w obecnej postaci, bez gwarancji.
+- Znalazłeś błąd? [Otwórz zgłoszenie](../../issues/new/choose) (nie podawaj w nim danych osobowych). Problem z bezpieczeństwem? Zobacz [SECURITY.md](.github/SECURITY.md).
+
+## Co się zmieniło
+
+Zobacz [CHANGELOG.md](CHANGELOG.md). Każde wydanie wymienia też pliki zmienione od poprzedniego.
+
+## Licencja
+
+[MIT](LICENSE).
+
+## O programie
+
+Program do tworzenia visual novel dla Ren'Py na Windows: drzewo historii, bloki i kod, sceny, postacie, ekrany, transformacje i tłumaczenia. Edytuje twoje własne skrypty .rpy. Bez konta, bez śledzenia.

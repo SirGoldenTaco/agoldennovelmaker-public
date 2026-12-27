@@ -1,0 +1,174 @@
+<!-- source-sha256: 0961e0e094a0e4f3f7e0733e3b0326ea1275f51403d320ae18135083d3bd79c8 -->
+> Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
+
+# aGoldenNovelMaker
+
+Cria visual novels com [Ren'Py](https://www.renpy.org), no Windows: a história como árvore, como blocos ou como código, com a cena ao lado. A sua novel continua sendo um projeto Ren'Py comum: arquivos `.rpy` simples, que o Ren'Py e qualquer editor também abrem.
+
+Gratuito e de código aberto. Os downloads são compilados pelo GitHub a partir do código deste repositório, e você pode conferir isso por conta própria (veja [Como conferir por conta própria](#checking-it-yourself)).
+
+Não é feito pela equipe do Ren'Py, e o Ren'Py não vem dentro dele: você precisa do próprio Ren'Py (gratuito, em [renpy.org](https://www.renpy.org)) para executar e compilar a sua novel.
+
+## Idiomas
+
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
+15 idiomas: English, Français, Español, Deutsch, Português (Brasil), Italiano, Nederlands, Polski, Русский,
+Українська, Türkçe, 日本語, 한국어, 简体中文 e 繁體中文. Todos, menos o inglês, foram traduzidos com uma IA (Claude) e depois
+conferidos com um script, não por falantes nativos: algumas frases podem soar um pouco duras. Correções são bem-vindas (abra uma issue).
+
+O app abre no idioma do seu dispositivo quando o tem, e em inglês caso contrário. **Configurações → Idioma** muda isso a
+qualquer momento. Todos os textos estão no próprio app (`web/lang/`): nada é traduzido online e nada é baixado. Os nomes,
+as falas e os arquivos da sua própria novel nunca são traduzidos.
+
+## Agradecimentos especiais
+
+- **Leyley** ([@ThatGirlLeyley](https://github.com/ThatGirlLeyley)): cérebro humano, testes e ideias
+- **ryuuko-kryoto** ([@ryuuko-kryoto](https://github.com/ryuuko-kryoto)): cérebro humano, testes e ideias
+- **licorecoil** ([@licorecoil](https://github.com/licorecoil)): a ideia deste app, o nome dele e a lista do que ele tinha que fazer
+- **paranoid.K** ([@ParanoidKryoTo](https://github.com/ParanoidKryoTo)): cérebro humano, testes e ideias
+
+## Prévia
+
+<table>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-tree-dark.png"><img src="docs/screenshots/novelmaker-tree-dark.png" width="420" alt="A história como árvore"></a><br><b>A história como árvore</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-blocks-dark.png"><img src="docs/screenshots/novelmaker-blocks-dark.png" width="420" alt="A mesma história como blocos"></a><br><b>A mesma história como blocos</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="Telas"></a><br><b>Telas</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="Personagens (tema claro)"></a><br><b>Personagens (tema claro)</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="Transformações"></a><br><b>Transformações</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="Idiomas da novel"></a><br><b>Idiomas da novel</b></td></tr>
+</table>
+
+<sub>As capturas de tela são do próprio app com uma novel inventada, "Harbour Lights".</sub>
+
+## Primeiro início
+
+Na primeira vez que você o abre (e uma vez depois de uma atualização), uma breve **Iniciar configuração** passa por todas as configurações, uma tela por vez. Nada muda a menos que você mude; **Pular a configuração inicial** deixa tudo como está.
+
+Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentro) ou crie um novo. Para executar a sua novel, e para o app saber exatamente o que a sua versão consegue fazer, adicione a sua pasta do Ren'Py (a que tem o `renpy.exe` dentro): **Configurações → Ren'Py**.
+
+## O que ele faz
+
+- **História, de três jeitos:** **Árvore** (um cartão com imagem para cada fala, ramos para cada escolha), **Blocos** (um bloco colorido por linha, com listas para escolher) e **Código** (cores, recolhimento, localizar e substituir, sugestões com Ctrl + Space). São o mesmo arquivo: uma mudança em um aparece nos outros. Os arquivos abrem em abas, e **Todos os arquivos como um mapa** mostra como os scripts levam uns aos outros.
+- **A cena ao lado:** o que o leitor vê naquela linha. Mude quem fala e o que diz, adicione ou remova personagens, e defina para cada um como entra, onde fica e como sai.
+- **Personagens:** todos os criados com `Character()`: nome, cor, as imagens deles e onde falam.
+- **Imagens:** cada imagem e animação (`image`), reproduzida como se move.
+- **Valores:** cada `define`, `default` e `persistent`, e onde é usado.
+- **Telas:** os menus `screen`, desenhados de forma parecida com o que o Ren'Py desenha. Arraste uma parte, mude as configurações dela ou adicione uma.
+- **Transformações:** movimentos, passo a passo, testados em uma imagem sua.
+- **Idiomas:** a pasta `tl` da sua novel como lista: a sua fala à esquerda, a tradução à direita e o que ainda falta.
+- **A sua versão do Ren'Py:** ele lê a versão no projeto ou na sua pasta do Ren'Py e marca, com a linha, o que essa versão ainda não consegue fazer. Por exemplo, `while` funciona na história, mas nunca dentro de uma `screen`, e o Ren'Py 7 usa o Python 2.7.
+- **▶ Executar** inicia a novel com o seu Ren'Py, **Executar daqui** a inicia na linha em que você está, e a verificação do próprio Ren'Py (lint) pode ser pedida na lista de problemas.
+- **Novos projetos** a partir do modelo do próprio app, da sua própria pasta de modelo, do GitHub (digite `name/project` ou pesquise) ou de um `.zip` que você tenha. Programas dentro de um modelo (`.exe`, `.bat` e semelhantes) ficam de fora.
+- **A documentação do Ren'Py** ao lado da sua história, com pesquisa: da sua pasta do Ren'Py, ou lida uma vez de renpy.org quando você pressiona o botão.
+- **Cuidadoso com os seus arquivos:** só as linhas que você muda são gravadas; comentários, linhas vazias e finais de linha continuam. As mudanças são salvas cerca de um segundo depois, **Desfazer** volta passo a passo em todos os arquivos, e uma cópia anterior de cada script alterado é guardada por dia. Se outro programa alterou um arquivo que você também alterou, o app pergunta.
+- **Versão da sua novel:** marca uma beta, uma alpha ou uma demo (`1.0.1d`), e pode contar sozinha (desativado).
+- **✨ Assistente (opcional, desativado):** responde perguntas sobre o seu script e sugere mudanças. Cada mudança é mostrada antes e conferida pelo leitor de scripts do próprio app; nada entra antes de você pressionar **Inserir**. Quem responde é escolha sua: **Claude** (a sua própria chave, `api.anthropic.com`), **OpenRouter** (a sua própria chave, `openrouter.ai`; os modelos gratuitos são executados por provedores que podem guardar o que você envia, e o cartão avisa isso), **Outro serviço** (qualquer endereço compatível com OpenAI e a chave que você digitar) ou **Neste PC** (Ollama em `127.0.0.1:11434`: nada sai do seu computador).
+- **A IA fica fora de vista até você querer.** Configurações → **Mostrar recursos de IA** começa desativado: até você ativar, nada é enviado a uma IA.
+- **Backup (opcional, desativado):** cópias das configurações deste app nos lugares que você escolher: uma pasta (pastas do OneDrive, Google Drive e Dropbox também funcionam), um pen drive ou WebDAV / Nextcloud (um endereço que você digita). As suas chaves só entram em uma cópia quando você a protege com uma senha (AES-256-GCM). As suas novels não estão nela: guarde as suas próprias cópias delas.
+- **Configurações → Registros:** o app mantém uma lista curta dos próprios erros somente neste computador (`Settings\logs\errors.txt`, no máximo 512 KB); nada é enviado.
+- **A sua aparência:** temas Claro, Escuro e AMOLED, tamanho do texto, opções de bandeja e *Iniciar com o Windows*, tudo desativado.
+
+**Tudo começa desativado.** Todas as chaves em Configurações estão desligadas na primeira vez que você abre, e o app não acessa a internet até você pressionar algo. O tema segue a configuração claro / escuro do seu dispositivo até você escolher um.
+
+## Baixar e executar
+
+### Windows 10 / 11 (64 bits)
+1. Baixe o **`aGoldenNovelMaker.exe`** na [versão mais recente](https://github.com/SirGoldenTaco/agoldennovelmaker-public/releases/latest).
+2. Execute. Não há nada para instalar.
+3. O arquivo não tem assinatura de código (isso custa dinheiro todo ano), então o Windows pode dizer *"O Windows protegeu o computador"*: clique em **Mais informações → Executar assim mesmo**. Para ter certeza de que o arquivo foi mesmo compilado a partir deste código, veja [Como conferir por conta própria](#checking-it-yourself).
+
+O .exe roda em qualquer pasta em que você o colocar, e você pode movê-lo quando quiser.
+
+## Onde ele guarda as coisas
+
+- **As suas novels** ficam onde estão. As novas vão para `Documents\Ren'Py projects`, ou para uma pasta que você escolher.
+- **As coisas do próprio app** ficam em uma pasta da sua conta do Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
+  - `Settings`: as configurações dele, os projetos que você abriu recentemente, as suas chaves de IA se você adicionar alguma, a lista de erros, a documentação do Ren'Py se você mandou lê-la de renpy.org, e o que ainda não estava salvo quando ele foi fechado.
+  - `Files`: as cópias anteriores dos seus scripts (uma por dia), a sua própria pasta de modelo e a última verificação do Ren'Py.
+  - `bin`: um pequeno programa auxiliar, se o app precisar (conferido pelo SHA-256 antes de cada início).
+- **As chaves (as suas chaves de IA) são guardadas criptografadas** com a proteção do próprio Windows para a sua conta (DPAPI).
+
+## Em que ele mexe no seu PC
+
+| | |
+|---|---|
+| **Lê** | O projeto que você abre, a pasta do Ren'Py que você adiciona (a versão, a documentação e a lista de comandos) e os arquivos que você traz. |
+| **Grava** | Os scripts que você altera e os arquivos que você traz, dentro do projeto aberto; novos projetos; a própria pasta acima. |
+| **Apaga** | Os arquivos que você remove de um projeto vão para a Lixeira, depois de uma pergunta. |
+| **Inicia** | O seu próprio Ren'Py, quando você pressiona **▶ Executar**, pede a verificação do Ren'Py, cria um novo projeto (o Ren'Py cria os menus dele) ou abre o launcher dele. Uma novel é um programa: só execute projetos e modelos de pessoas em quem você confia. |
+| **Recados do aGoldenHub** | Enquanto o app está em execução, ele procura, cerca de duas vezes por segundo, dois pequenos arquivos de recado na própria pasta `Settings`: `quit.txt`, deixado pelo [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) antes de atualizar, desinstalar ou fechar o app, ou por uma segunda cópia deste app quando você escolhe o **Forçar o fechamento** dela, e `raise.txt`, deixado pelo aGoldenHub quando você clica no app lá enquanto ele já está aberto. O app apaga o recado e não lê nada dele. Nada vai para a internet. |
+| **Mudanças no Windows** | Somente se você ativar *Iniciar com o Windows*: uma entrada na lista de inicialização do seu usuário, removida quando você desativa. |
+| **Direitos de administrador** | Não são necessários. A única exceção é **Forçar o fechamento**, abaixo. |
+
+## O que ele envia pela internet
+
+**Por conta própria:** nada. O corretor ortográfico embutido está desativado, então nenhum dicionário é baixado também.
+
+Todo o resto acontece somente quando você usa o recurso:
+
+- **Verificação de atualizações:** `github.com`, quando você pressiona *Verificar atualizações*, ou a cada vez que o app abre, se você ativar *Verificar atualizações ao abrir o app* (desativado). Ele nunca instala sozinho, a menos que você ative *Instalar automaticamente quando eu clicar em Verificar atualizações* (desativado).
+- **Modelos do GitHub:** as palavras que você pesquisa, ou o projeto que você indica, vão para `api.github.com`; depois o projeto é baixado do GitHub.
+- **Documentação do Ren'Py, se você pressionar o botão para lê-la online:** as páginas são lidas de `www.renpy.org` e guardadas. A pesquisa nelas acontece no seu PC.
+- **✨ Assistente, quando você o usa:** a sua pergunta, o script aberto, uma lista do que há na sua novel e as partes da documentação do Ren'Py que se encaixam vão para a IA que você escolheu: `api.anthropic.com` (Claude), `openrouter.ai` (OpenRouter), o endereço que você digitou (Outro serviço) ou para lugar nenhum fora deste computador (Neste PC, `127.0.0.1:11434`). **Testar** e **Atualizar** pedem a esse serviço a lista de modelos.
+- **Backup para WebDAV / Nextcloud (somente se você adicionar esse lugar):** a cópia das configurações vai para o endereço que você digitou, com o nome de usuário e a senha de app que você informou.
+- **O cartão e a barra do aGoldenHub** (Configurações → aGoldenHub; a barra começa desativada) mostram outros apps aGolden públicos. São links simples: nada é carregado nem enviado até você clicar em um.
+
+Essa é a lista completa dos endereços no código, junto com os que você mesmo digita. A sua novel nunca é enviada, exceto o script aberto para a IA que você escolheu quando você pergunta ao assistente. Não há conta, anúncios, análise de uso nem servidor de registros.
+
+## Janelas pop-up e janelas de comando
+
+As perguntas e mensagens são pop-ups do próprio app; somente a escolha de um arquivo ou pasta usa a janela do próprio Windows. Uma janela de comando só aparece enquanto uma atualização é instalada (o prompt de comando do próprio Windows espera o app fechar, coloca a nova versão no lugar, abre-a novamente e se fecha), e para **Redefinir o app** / **Desinstalar** na Zona de perigo.
+
+**Forçar o fechamento** (oferecido quando você abre uma segunda cópia enquanto outra já está aberta): se a cópia aberta roda como administrador e o Windows se recusa a fechá-la, um pop-up avisa isso e pergunta antes. Somente depois de **Sim** o app inicia o Windows PowerShell uma vez para pedir ao Windows direitos de administrador (o Windows mostra a própria pergunta) e fechar essa cópia; nada mais é executado.
+
+<a id="checking-it-yourself"></a>
+
+## Como conferir por conta própria
+
+- **O código:** tudo o que o app executa está neste repositório (`desktop/` e `web/`).
+- **Compilado pelo GitHub:** cada versão é feita pelo GitHub Actions a partir deste código ([`.github/workflows/build.yml`](.github/workflows/build.yml)), nas máquinas do próprio GitHub; nada é enviado à mão. Cada versão informa o commit e tem o link da compilação exata.
+- **Atestados assinados:** o GitHub assina um registro de qual compilação criou cada arquivo. Com o [GitHub CLI](https://cli.github.com):
+  ```
+  gh attestation verify aGoldenNovelMaker.exe -R SirGoldenTaco/agoldennovelmaker-public
+  ```
+- **SHA-256 e VirusTotal:** cada versão lista o SHA-256 do arquivo e tem o link da análise no VirusTotal (cerca de 70 mecanismos antivírus).
+- **Compile você mesmo:** faça um fork do repositório e execute o workflow *Build apps*, ou no seu PC (Node.js 22):
+  ```
+  cd desktop
+  xcopy /E /I ..\web web
+  npm install
+  npm run dist
+  ```
+
+## Como remover
+
+> ⚠️ **Redefinir o app** e **Desinstalar** não podem ser desfeitos: apagam as configurações do app e as suas chaves de IA. **As suas novels nunca são tocadas.**
+
+**Pelo app:** Configurações → **Zona de perigo** (vermelho-escuro, recolhida até você abrir). Pressione um botão 3 vezes, então o app
+pergunta mais uma vez e mostra exatamente o que sai e o que fica; nada acontece a menos que você diga Sim.
+
+- **Redefinir o app** esvazia a pasta `Settings` dele e o abre novamente.
+- **Desinstalar** remove `Settings` e `bin`, os atalhos e a inicialização com o Windows, e depois diz onde está o .exe.
+  As cópias anteriores dos seus scripts e a sua pasta de modelo ficam, a menos que você marque **Apagar também meus arquivos salvos** (desmarcado no começo).
+
+**À mão:** feche-o (também pela bandeja), apague o `aGoldenNovelMaker.exe` onde quer que você o tenha colocado e depois `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
+Se você ativou *Iniciar com o Windows*, desative primeiro.
+
+## Observações
+
+- A primeira versão pública. Guarde uma cópia do seu projeto (ou use Git) antes de experimentá-lo em uma novel importante para você.
+- As telas e imagens são desenhadas de forma parecida com o que o Ren'Py desenha, não exatamente igual: **▶ Executar** mostra o resultado de verdade. Telas que o código Python monta enquanto a novel roda não podem ser desenhadas; elas continuam como código.
+- Ainda não há versão para Linux, Mac ou celular.
+- O editor de código interno é o [CodeMirror 5](https://codemirror.net/5/) (licença MIT, veja `web/vendor/codemirror-LICENSE.txt`). O [Tuesday JS](https://kirill-live.itch.io/tuesday-js), de Kirill Live, mostrou como uma árvore de história pode ser boa; nada do código dele está aqui.
+- Um projeto de hobby, fornecido como está, sem garantia.
+- Encontrou um erro? [Abra uma issue](../../issues/new/choose) (não coloque dados pessoais nela). Um problema de segurança? Veja [SECURITY.md](.github/SECURITY.md).
+
+## O que mudou
+
+Veja [CHANGELOG.md](CHANGELOG.md). Cada versão também lista os arquivos alterados desde a anterior.
+
+## Licença
+
+[MIT](LICENSE).
+
+## Sobre
+
+Um criador de visual novels para Ren'Py no Windows: árvore da história, blocos e código, cenas, personagens, telas, transformações e traduções. Ele edita os seus próprios scripts .rpy. Sem conta, sem rastreamento.

@@ -1,0 +1,109 @@
+name: Build apps
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', '.github/workflows/cleanup.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+defaults:
+  run:
+    shell: bash
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0       # the whole history, for the release's list of changed files
+      - name: Version 1.x (build number minus 1)
+        run: echo "APP_VERSION=1.$(( ${{ github.run_number }} - 1 ))" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Build aGoldenNovelMaker.exe
+        working-directory: desktop
+        run: |
+          rm -rf web && cp -r ../web web
+          npm pkg set version="${{ env.APP_VERSION }}.0"
+          npm install --no-audit --no-fund
+          if [ -f helper/AgHelper.cs ]; then node helper/build.js; fi      # the helper program, built here from its source with the C# compiler that comes with Windows
+          npm run dist
+          cp dist/aGoldenNovelMaker.exe ../aGoldenNovelMaker.exe
+
+      - name: Release page (what changed, SHA-256, VirusTotal, attestation)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VT_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
+        run: |
+          set +e
+          R="${{ github.repository }}"; NEW="v${{ env.APP_VERSION }}"; RUN="${{ github.server_url }}/$R/actions/runs/${{ github.run_id }}"
+          PREV=$(gh release list -R "$R" -L 1 --exclude-drafts --json tagName -q '.[0].tagName' 2>/dev/null)
+          VT=""
+          if [ -n "$VT_KEY" ]; then
+            # the free key allows about 4 requests a minute (shared with other repos): wait and try again when it's busy
+            sleep $(( RANDOM % 50 ))
+            for f in aGoldenNovelMaker.exe; do
+              code=""
+              for t in 1 2 3 4 5 6; do
+                url=$(curl -s -H "x-apikey: $VT_KEY" https://www.virustotal.com/api/v3/files/upload_url | python -c "import sys,json;print(json.load(sys.stdin)['data'])" 2>/dev/null)
+                if [ -n "$url" ]; then code=$(curl -s -o /dev/null -w "%{http_code}" -H "x-apikey: $VT_KEY" -F "file=@$f" "$url"); fi
+                [ "$code" = "200" ] && break
+                echo "VirusTotal busy for $f (try $t), waiting a minute"; sleep 65
+              done
+              echo "VirusTotal upload $f: $code"; [ "$code" = "200" ] && VT="$VT $f"
+            done
+          else echo "::warning::No VIRUSTOTAL_API_KEY secret: the files were not sent to VirusTotal."; fi
+          {
+            if [ -f RELEASE-NOTES.md ]; then cat RELEASE-NOTES.md; echo; fi
+            if [ -n "$PREV" ]; then
+              echo "**Files changed since ${PREV#v} (from the code itself):**"
+              echo '```'
+              if git diff --numstat "$PREV" "${{ github.sha }}" > numstat.txt 2>/dev/null; then awk -F'\t' '{ if ($1 == "-") print $3 " | binary file"; else print $3 " | +" $1 " -" $2 }' numstat.txt; else echo "(couldn't list them)"; fi
+              echo '```'
+              echo "Line by line: ${{ github.server_url }}/$R/compare/$PREV...$NEW"
+              echo
+            fi
+            echo "## Download"
+            echo
+            echo "- **Windows:** download \`aGoldenNovelMaker.exe\` and run it (nothing to install). If SmartScreen says *Windows protected your PC*, choose **More info → Run anyway** (the file isn't code-signed)."
+            true
+            echo
+            echo "It was built by GitHub from commit \`${GITHUB_SHA:0:7}\` ([the build]($RUN))."
+            echo
+            echo "SHA-256:"
+            for f in aGoldenNovelMaker.exe; do echo "- \`$f\`: \`$(sha256sum "$f" | cut -d' ' -f1)\`"; done
+            echo
+            echo "**Check that a download is really from this code:**"
+            echo '```'
+            for f in aGoldenNovelMaker.exe; do echo "gh attestation verify $f -R $R"; done
+            echo '```'
+            echo "All the build records: ${{ github.server_url }}/$R/attestations"
+            echo
+            if [ -n "$VT" ]; then
+              echo "**Virus scans (VirusTotal, about 70 engines):**"
+              for f in $VT; do echo "- https://www.virustotal.com/gui/file/$(sha256sum "$f" | cut -d' ' -f1)"; done
+              echo
+              echo "Results appear a few minutes after the release. A few engines sometimes flag apps built like this one; the attestation above is the way to confirm a file matches this code."
+            else
+              echo "**Virus scans:** not sent to VirusTotal for this release; you can check a file yourself by uploading it at https://www.virustotal.com."
+            fi
+          } > release-body.md
+          cat release-body.md
+          exit 0
+      - uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: |
+            aGoldenNovelMaker.exe
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ env.APP_VERSION }}" aGoldenNovelMaker.exe -R "${{ github.repository }}" \
+            --title "aGoldenNovelMaker ${{ env.APP_VERSION }}" --draft --notes-file release-body.md
