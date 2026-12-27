@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 
 ## Wat hij doet
 
-- **Het verhaal, op drie manieren:** **Boom** (een afbeeldingskaart voor elke regel, takken voor elke keuze), **Blokken** (één gekleurd blok per regel, met lijsten om uit te kiezen) en **Code** (kleuren, inklappen, zoeken en vervangen, suggesties met Ctrl + Space). Het is hetzelfde bestand: een wijziging in de ene weergave zie je in de andere. Bestanden openen in tabbladen, en **Alle bestanden als kaart** toont hoe de scripts naar elkaar leiden.
+- **Het verhaal, op drie manieren:** **Boom** (een afbeeldingskaart voor elke regel, takken voor elke keuze; Shift + muiswiel zoomt, slepen met de middelste knop verschuift hem overal heen, **Passend** toont de hele breedte), **Blokken** (één gekleurd blok per regel, met lijsten om uit te kiezen) en **Code** (kleuren, inklappen, zoeken en vervangen, suggesties met Ctrl + Space). Het is hetzelfde bestand: een wijziging in de ene weergave zie je in de andere. Bestanden openen in tabbladen, en **Alle bestanden als kaart** toont hoe de scripts naar elkaar leiden.
 - **De scène ernaast:** wat de lezer bij die regel ziet, in het tekstvak, de lettertypen en de keuzeknoppen van je eigen game, met de tinten (`matrixcolor`), vervaging en shaders ervan. Verander wie er spreekt en wat die zegt, voeg personages toe of verwijder ze, en stel voor elk in hoe ze binnenkomen, waar ze staan en hoe ze weggaan. **Los venster** opent de scène in een eigen venster op de echte grootte van de game, en die volgt mee terwijl je schrijft.
 - **Personages:** iedereen die met `Character()` is gemaakt: naam, kleur, hun afbeeldingen en waar ze spreken.
 - **Afbeeldingen:** elke afbeelding en animatie (`image`), afgespeeld zoals ze bewegen.
 - **Waarden:** elke `define`, `default` en `persistent`, en waar die wordt gebruikt.
-- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier.
+- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier. Met de pijltoetsen verplaats je een onderdeel in kleine stapjes. **▶** speelt de bewegingen van de onderdelen af, zodat je ziet waar elk uitkomt.
+- **Je eigen toetsen:** **Instellingen → Toetsen** toont wat elke toets doet; klik erop om die te wijzigen.
 - **Transformaties:** bewegingen, stap voor stap, uitgeprobeerd op een afbeelding van jou, ook de bewegingen die maar één keer lopen of alleen wanneer je ze aanwijst.
 - **Audio:** hoor elk geluid en zie het als golf. Behoud een deel, knip het eruit, maak het stil of laat het vervagen; maak het harder of zachter, sneller of langzamer, laat het zonder sprong rondlopen, zet er een ander geluid in of leg er een overheen. Slaat op als `.ogg` of `.wav`.
 - **Video:** speel elke video beeld voor beeld af. Behoud een deel, snijd de randen af, draai hem, verander het formaat, de snelheid en het geluid, laat hem vervagen, of bewaar één moment als afbeelding. Slaat op als `.webm`.

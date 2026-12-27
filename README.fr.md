@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 
 ## Ce qu'elle fait
 
-- **L'histoire, de trois façons :** **Arbre** (une carte illustrée pour chaque ligne, des branches pour chaque choix), **Blocs** (un bloc coloré par ligne, avec des listes où choisir) et **Code** (couleurs, repliage, recherche et remplacement, suggestions avec Ctrl + Espace). C'est le même fichier : un changement dans une vue apparaît dans les autres. Les fichiers s'ouvrent dans des onglets, et **Tous les fichiers en carte** montre comment les scripts mènent les uns aux autres.
+- **L'histoire, de trois façons :** **Arbre** (une carte illustrée pour chaque ligne, des branches pour chaque choix; Maj + molette zoome, glisser avec le bouton du milieu le déplace où vous voulez, **Ajuster** montre toute la largeur), **Blocs** (un bloc coloré par ligne, avec des listes où choisir) et **Code** (couleurs, repliage, recherche et remplacement, suggestions avec Ctrl + Espace). C'est le même fichier : un changement dans une vue apparaît dans les autres. Les fichiers s'ouvrent dans des onglets, et **Tous les fichiers en carte** montre comment les scripts mènent les uns aux autres.
 - **La scène à côté :** ce que le lecteur voit à cette ligne, dans la boîte de texte, les polices et les boutons de choix de votre propre jeu, avec ses teintes (`matrixcolor`), son flou et ses shaders. Changez qui parle et ce qu'il dit, ajoutez ou retirez des personnages, et réglez pour chacun comment il arrive, où il se tient et comment il s'en va. **Détacher** l'ouvre dans sa propre fenêtre à la taille réelle du jeu, et elle suit pendant que vous écrivez.
 - **Personnages :** tous ceux créés avec `Character()` : nom, couleur, leurs images et les endroits où ils parlent.
 - **Images :** chaque image et chaque animation (`image`), jouée comme elle bouge.
 - **Valeurs :** chaque `define`, `default` et `persistent`, et où il est utilisé.
-- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi.
+- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi. Les flèches du clavier déplacent un élément par petits pas. **▶** joue les mouvements de ses éléments, pour voir où chacun arrive.
+- **Vos propres touches :** **Paramètres → Touches** montre ce que fait chaque touche ; cliquez dessus pour la changer.
 - **Transformations :** des mouvements, étape par étape, essayés sur une de vos images, y compris ceux qui ne s'exécutent qu'une fois ou seulement au survol.
 - **Audio :** écoutez chaque son et voyez-le sous forme d'onde. Gardez, découpez, rendez muet ou mettez en fondu un passage ; rendez-le plus fort ou plus faible, plus rapide ou plus lent, faites-le tourner en boucle sans à-coup, insérez-y un autre son ou superposez-en un. Enregistre en `.ogg` ou `.wav`.
 - **Vidéo :** lisez chaque vidéo image par image. Gardez un passage, rognez les bords, faites-la pivoter, changez sa taille, sa vitesse et son son, mettez-la en fondu ou enregistrez un instant comme image. Enregistre en `.webm`.

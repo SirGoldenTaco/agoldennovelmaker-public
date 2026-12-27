@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), 
 
 ## Co potrafi
 
-- **Historia na trzy sposoby:** **Drzewo** (karta z obrazem dla każdego wiersza, gałęzie dla każdego wyboru), **Bloki** (jeden kolorowy blok na wiersz, z listami do wyboru) i **Kod** (kolory, zwijanie, szukanie i zamiana, podpowiedzi przez Ctrl + Space). To ten sam plik: zmiana w jednym widoku pojawia się w pozostałych. Pliki otwierają się w kartach, a **Wszystkie pliki jako mapa** pokazuje, jak skrypty prowadzą do siebie nawzajem.
+- **Historia na trzy sposoby:** **Drzewo** (karta z obrazem dla każdego wiersza, gałęzie dla każdego wyboru; Shift + rolka myszy powiększa, przeciąganie środkowym przyciskiem przesuwa je dowolnie, **Dopasuj** pokazuje całą szerokość), **Bloki** (jeden kolorowy blok na wiersz, z listami do wyboru) i **Kod** (kolory, zwijanie, szukanie i zamiana, podpowiedzi przez Ctrl + Space). To ten sam plik: zmiana w jednym widoku pojawia się w pozostałych. Pliki otwierają się w kartach, a **Wszystkie pliki jako mapa** pokazuje, jak skrypty prowadzą do siebie nawzajem.
 - **Scena obok:** to, co czytelnik widzi przy tym wierszu, z polem tekstowym, czcionkami i przyciskami wyboru twojej gry, z jej zabarwieniem (`matrixcolor`), rozmyciem i shaderami. Zmień, kto mówi i co mówi, dodawaj lub usuwaj postacie i ustaw dla każdej, jak wchodzi, gdzie stoi i jak wychodzi. **Osobne okno** otwiera scenę we własnym oknie w prawdziwym rozmiarze gry, a ono nadąża za tym, co piszesz.
 - **Postacie:** wszyscy utworzeni przez `Character()`: imię, kolor, ich obrazy i miejsca, w których mówią.
 - **Obrazy:** każdy obraz i animacja (`image`), odtwarzane tak, jak się ruszają.
 - **Wartości:** każde `define`, `default` i `persistent` oraz miejsce, gdzie jest używane.
-- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj.
+- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj. Strzałki przesuwają część małymi krokami. **▶** odtwarza ruchy jego części, więc widać, gdzie każda się zatrzyma.
+- **Własne klawisze:** **Ustawienia → Klawisze** pokazuje, co robi każdy klawisz; kliknij, aby go zmienić.
 - **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie, także te, które odtwarzają się tylko raz lub tylko po wskazaniu.
 - **Dźwięk:** posłuchaj każdego dźwięku i zobacz go jako falę. Zostaw, wytnij, wycisz lub ściemnij fragment; zrób go głośniejszym albo cichszym, szybszym albo wolniejszym, zapętl go bez przeskoku, wstaw w niego inny dźwięk lub nałóż inny na wierzch. Zapisuje jako `.ogg` lub `.wav`.
 - **Wideo:** odtwarzaj każde wideo klatka po klatce. Zostaw fragment, obetnij brzegi, obróć je, zmień rozmiar, prędkość i dźwięk, dodaj zanikanie albo zapisz jedną chwilę jako obraz. Zapisuje jako `.webm`.

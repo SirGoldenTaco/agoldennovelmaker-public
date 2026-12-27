@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 
 ## Was die App kann
 
-- **Die Geschichte, auf drei Arten:** **Baum** (eine Bildkarte für jede Zeile, Zweige für jede Auswahl), **Blöcke** (ein farbiger Block pro Zeile, mit Listen zum Auswählen) und **Code** (Farben, Einklappen, Suchen und Ersetzen, Vorschläge mit Ctrl + Space). Es ist dieselbe Datei: Eine Änderung in einer Ansicht erscheint in den anderen. Dateien öffnen sich in Tabs, und **Alle Dateien als Karte** zeigt, wie die Skripte zueinander führen.
+- **Die Geschichte, auf drei Arten:** **Baum** (eine Bildkarte für jede Zeile, Zweige für jede Auswahl; Umschalt + Mausrad vergrößert, Ziehen mit der mittleren Maustaste verschiebt ihn überallhin, **Einpassen** zeigt die ganze Breite), **Blöcke** (ein farbiger Block pro Zeile, mit Listen zum Auswählen) und **Code** (Farben, Einklappen, Suchen und Ersetzen, Vorschläge mit Ctrl + Space). Es ist dieselbe Datei: Eine Änderung in einer Ansicht erscheint in den anderen. Dateien öffnen sich in Tabs, und **Alle Dateien als Karte** zeigt, wie die Skripte zueinander führen.
 - **Die Szene daneben:** was der Leser bei dieser Zeile sieht, in der Textbox, den Schriften und den Auswahlknöpfen deines eigenen Spiels, mit seinen Färbungen (`matrixcolor`), Unschärfe und Shadern. Ändere, wer spricht und was er sagt, füge Figuren hinzu oder entferne sie, und lege für jede fest, wie sie hereinkommt, wo sie steht und wie sie geht. **Herauslösen** öffnet sie in einem eigenen Fenster in der echten Größe des Spiels, und sie geht mit, während du schreibst.
 - **Figuren:** alle, die mit `Character()` erstellt wurden: Name, Farbe, ihre Bilder und wo sie sprechen.
 - **Bilder:** jedes Bild und jede Animation (`image`), abgespielt, wie es sich bewegt.
 - **Werte:** jedes `define`, `default` und `persistent` und wo es verwendet wird.
-- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier.
+- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier. Die Pfeiltasten verschieben einen Teil in kleinen Schritten. **▶** spielt die Bewegungen seiner Teile ab, so sehen Sie, wo jeder landet.
+- **Eigene Tasten:** **Einstellungen → Tasten** zeigt, was jede Taste tut; ein Klick ändert sie.
 - **Transformationen:** Bewegungen, Schritt für Schritt, an einem deiner Bilder ausprobiert, auch die, die nur einmal oder nur beim Daraufzeigen laufen.
 - **Audio:** Hör dir jeden Klang an und sieh ihn als Welle. Behalte, schneide heraus, schalte stumm oder blende einen Teil; mach ihn lauter oder leiser, schneller oder langsamer, lass ihn ohne Sprung im Kreis laufen, setze einen anderen Klang ein oder lege einen darüber. Speichert als `.ogg` oder `.wav`.
 - **Video:** Spiele jedes Video Bild für Bild ab. Behalte einen Teil, schneide die Ränder ab, drehe es, ändere Größe, Tempo und Ton, blende es, oder speichere einen Moment als Bild. Speichert als `.webm`.

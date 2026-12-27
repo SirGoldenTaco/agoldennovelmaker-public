@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Poi apri un progetto che hai già (la cartella che contiene una cartella `game`)
 
 ## Cosa fa
 
-- **La storia, in tre modi:** **Albero** (una scheda illustrata per ogni riga, rami per ogni scelta), **Blocchi** (un blocco colorato per riga, con elenchi da cui scegliere) e **Codice** (colori, compressione, cerca e sostituisci, suggerimenti con Ctrl + Spazio). Sono lo stesso file: una modifica in uno compare negli altri. I file si aprono in schede, e **Tutti i file come mappa** mostra come gli script portano l'uno all'altro.
+- **La storia, in tre modi:** **Albero** (una scheda illustrata per ogni riga, rami per ogni scelta; Maiusc + rotellina ingrandisce, trascinando con il tasto centrale lo sposti ovunque, **Adatta** mostra tutta la larghezza), **Blocchi** (un blocco colorato per riga, con elenchi da cui scegliere) e **Codice** (colori, compressione, cerca e sostituisci, suggerimenti con Ctrl + Spazio). Sono lo stesso file: una modifica in uno compare negli altri. I file si aprono in schede, e **Tutti i file come mappa** mostra come gli script portano l'uno all'altro.
 - **La scena accanto:** ciò che il lettore vede a quella riga, nel riquadro di testo, con i font e i pulsanti di scelta del tuo gioco, con le sue tinte (`matrixcolor`), la sfocatura e gli shader. Cambia chi parla e cosa dice, aggiungi o togli personaggi, e imposta per ciascuno come entra, dove sta e come esce. **Stacca** la apre in una finestra a sé alla dimensione reale del gioco, e segue mentre scrivi.
 - **Personaggi:** tutti quelli creati con `Character()`: nome, colore, le loro immagini e dove parlano.
 - **Immagini:** ogni immagine e animazione (`image`), riprodotta come si muove.
 - **Valori:** ogni `define`, `default` e `persistent`, e dove è usato.
-- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**.
+- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno.
+- **I tuoi tasti:** **Impostazioni → Tasti** mostra che cosa fa ogni tasto; clicca per cambiarlo.
 - **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine, anche quelli che vengono eseguiti una volta sola o solo quando ci si passa sopra col puntatore.
 - **Audio:** ascolta ogni suono e guardalo come un'onda. Tieni, taglia via, silenzia o sfuma una parte; rendilo più forte o più piano, più veloce o più lento, fallo girare senza salti, mettici dentro un altro suono o sovrapponine uno. Salva come `.ogg` o `.wav`.
 - **Video:** riproduci ogni video fotogramma per fotogramma. Tieni una parte, taglia i bordi, giralo, cambia dimensioni, velocità e audio, sfumalo o salva un momento come immagine. Salva come `.webm`.

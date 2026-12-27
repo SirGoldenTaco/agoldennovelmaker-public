@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 
 ## Neler yapar
 
-- **Hikâye, üç biçimde:** **Ağaç** (her replik için resimli bir kart, her seçim için dallar), **Bloklar** (her satır için renkli bir blok, seçilecek listelerle) ve **Kod** (renklendirme, katlama, bul ve değiştir, Ctrl + Space ile öneriler). Bunlar aynı dosyadır: birinde yapılan değişiklik diğerlerinde de görünür. Dosyalar sekmelerde açılır ve **Tüm dosyalar harita olarak** betiklerin birbirine nasıl bağlandığını gösterir.
+- **Hikâye, üç biçimde:** **Ağaç** (her replik için resimli bir kart, her seçim için dallar; Shift + fare tekerleği yakınlaştırır, orta düğmeyle sürüklemek onu istediğiniz yere taşır, **Sığdır** tüm genişliği gösterir), **Bloklar** (her satır için renkli bir blok, seçilecek listelerle) ve **Kod** (renklendirme, katlama, bul ve değiştir, Ctrl + Space ile öneriler). Bunlar aynı dosyadır: birinde yapılan değişiklik diğerlerinde de görünür. Dosyalar sekmelerde açılır ve **Tüm dosyalar harita olarak** betiklerin birbirine nasıl bağlandığını gösterir.
 - **Yanında sahne:** okuyucunun o satırda gördüğü şey, oyununuzun kendi metin kutusu, yazı tipleri ve seçim düğmeleriyle, renk tonlamaları (`matrixcolor`), bulanıklaştırması ve shader'larıyla. Kimin konuştuğunu ve ne dediğini değiştirin, karakter ekleyin ya da kaldırın, her biri için sahneye nasıl geldiğini, nerede durduğunu ve nasıl gittiğini ayarlayın. **Ayrı pencere** sahneyi oyunun gerçek boyutunda kendi penceresinde açar ve siz yazarken onu izler.
 - **Karakterler:** `Character()` ile oluşturulan herkes: adı, rengi, resimleri ve nerede konuştuğu.
 - **Resimler:** her resim ve animasyon (`image`), hareket ettiği gibi oynatılır.
 - **Değerler:** her `define`, `default` ve `persistent` ve nerede kullanıldığı.
-- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır.
+- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz.
+- **Kendi tuşlarınız:** **Ayarlar → Tuşlar** her tuşun ne yaptığını gösterir; değiştirmek için tıklayın.
 - **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir; yalnızca bir kez ya da yalnızca üzerine gelindiğinde çalışanlar da.
 - **Ses:** her sesi dinleyin ve dalga olarak görün. Bir bölümü tutun, kesip çıkarın, susturun ya da yavaşça kısın; sesi yükseltin ya da alçaltın, hızlandırın ya da yavaşlatın, sıçrama olmadan döngüye alın, içine başka bir ses koyun ya da üstüne bir tane bindirin. `.ogg` ya da `.wav` olarak kaydeder.
 - **Video:** her videoyu kare kare oynatın. Bir bölümü tutun, kenarlarını kırpın, döndürün, boyutunu, hızını ve sesini değiştirin, karartarak geçiş ekleyin ya da bir anı resim olarak kaydedin. `.webm` olarak kaydeder.

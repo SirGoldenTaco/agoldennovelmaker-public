@@ -85,6 +85,10 @@ transform bounce:
     ease 0.4 yoffset -24
     ease 0.4 yoffset 0
     repeat
+
+transform title_in:
+    alpha 0.0 yoffset -40
+    ease 0.8 alpha 1.0 yoffset 0
 `, "screens.rpy": `screen main_menu():
     tag menu
     add "bg harbour"
@@ -98,7 +102,7 @@ transform bounce:
             textbutton _("Load") action ShowMenu("load")
             textbutton _("Preferences") action ShowMenu("preferences")
             textbutton _("Quit") action Quit(confirm=False)
-    text "[config.name]" xalign 0.95 yalign 0.08 size 54
+    text "[config.name]" xalign 0.95 yalign 0.08 size 54 at title_in
 
 screen route_map():
     vbox:

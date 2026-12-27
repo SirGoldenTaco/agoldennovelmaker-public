@@ -1,4 +1,4 @@
-<!-- source-sha256: ecbaa08217e3168790813c4e07c5e8c501d16fbf2c75e9d4d69fcaf2d1a5fc32 -->
+<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -48,12 +48,13 @@ Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentr
 
 ## O que ele faz
 
-- **História, de três jeitos:** **Árvore** (um cartão com imagem para cada fala, ramos para cada escolha), **Blocos** (um bloco colorido por linha, com listas para escolher) e **Código** (cores, recolhimento, localizar e substituir, sugestões com Ctrl + Space). São o mesmo arquivo: uma mudança em um aparece nos outros. Os arquivos abrem em abas, e **Todos os arquivos como um mapa** mostra como os scripts levam uns aos outros.
+- **História, de três jeitos:** **Árvore** (um cartão com imagem para cada fala, ramos para cada escolha; Shift + roda do mouse amplia, arrastar com o botão do meio a move para qualquer lugar, **Ajustar** mostra toda a largura), **Blocos** (um bloco colorido por linha, com listas para escolher) e **Código** (cores, recolhimento, localizar e substituir, sugestões com Ctrl + Space). São o mesmo arquivo: uma mudança em um aparece nos outros. Os arquivos abrem em abas, e **Todos os arquivos como um mapa** mostra como os scripts levam uns aos outros.
 - **A cena ao lado:** o que o leitor vê naquela linha, na caixa de texto, nas fontes e nos botões de escolha do seu próprio jogo, com as tonalidades (`matrixcolor`), o desfoque e os shaders dele. Mude quem fala e o que diz, adicione ou remova personagens, e defina para cada um como entra, onde fica e como sai. **Abrir à parte** abre a cena em uma janela própria no tamanho real do jogo, e ela acompanha enquanto você escreve.
 - **Personagens:** todos os criados com `Character()`: nome, cor, as imagens deles e onde falam.
 - **Imagens:** cada imagem e animação (`image`), reproduzida como se move.
 - **Valores:** cada `define`, `default` e `persistent`, e onde é usado.
-- **Telas:** os menus `screen`, desenhados com o visual do seu próprio jogo: as fontes, os tamanhos e as cores de `gui.rpy`, e as imagens de botões e molduras da pasta `gui` dele. Arraste uma parte, mude as configurações dela ou adicione uma. **Mostrar como** testa cada `if` da tela, e **Abrir à parte** também funciona aqui.
+- **Telas:** os menus `screen`, desenhados com o visual do seu próprio jogo: as fontes, os tamanhos e as cores de `gui.rpy`, e as imagens de botões e molduras da pasta `gui` dele. Arraste uma parte, mude as configurações dela ou adicione uma. **Mostrar como** testa cada `if` da tela, e **Abrir à parte** também funciona aqui. As setas do teclado movem uma parte em passos pequenos. **▶** reproduz os movimentos das partes, para ver onde cada uma termina.
+- **Suas próprias teclas:** **Configurações → Teclas** mostra o que cada tecla faz; clique em uma para mudá-la.
 - **Transformações:** movimentos, passo a passo, testados em uma imagem sua, também os que rodam só uma vez ou só quando o mouse está em cima.
 - **Áudio:** ouça cada som e veja-o como uma onda. Mantenha, recorte, silencie ou aplique um fade em um trecho; deixe mais alto ou mais baixo, mais rápido ou mais lento, faça-o dar a volta sem salto, coloque outro som dentro dele ou sobreponha um. Salva como `.ogg` ou `.wav`.
 - **Vídeo:** reproduza cada vídeo quadro a quadro. Mantenha um trecho, corte as bordas, gire, mude o tamanho, a velocidade e o som, aplique um fade ou salve um momento como imagem. Salva como `.webm`.

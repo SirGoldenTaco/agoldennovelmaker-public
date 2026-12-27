@@ -156,8 +156,8 @@ function one(L, ctx, doc) {
         c.q = t; c.caption = R.unq(t); c.sp.caption = sp(y, s); c.args = y.paren(); if (y.kw("if")) { const e = y.p; c.cond = y.s.slice(y.p).replace(/:\s*$/, "").trim(); y.p = y.s.length; while (y.p > e && /[:\s]/.test(y.s[y.p - 1])) y.p--; c.sp.cond = sp(y, e); }
         if (/:\s*$/.test(C.text)) { c.block = many(C.block, "story", doc); c.block.forEach((b) => { b.up = c; }); n.items.push(c); n.block.push(c); } else { n.caption = c.caption; n.capNode = c; c.type = "caption"; c.what = c.caption; n.block.push(c); } }
       return n;
-    case "jump": n.type = "jump"; q = x.p; if (x.kw("expression")) n.expr = x.rest(); else { n.target = x.dotted(); if (n.target && n.target[0] === ".") n.target = (doc.lastLabel || "") + n.target; } n.sp.target = sp(x, q); return n;
-    case "call": if (/^call\s+screen(?!\w)/.test(L.text)) { x.kw("screen"); n.type = "callscreen"; n.name = x.dotted(); n.args = x.paren(); n.tail = x.rest(); return n; } n.type = "call"; q = x.p; if (x.kw("expression")) { n.expr = x.expr(); if (x.kw("pass")) n.args = x.paren(); } else { n.target = x.dotted(); if (n.target && n.target[0] === ".") n.target = (doc.lastLabel || "") + n.target; } n.sp.target = sp(x, q); if (!n.args) n.args = x.paren(); if (x.kw("from")) n.from = x.dotted(); return n;
+    case "jump": n.type = "jump"; q = x.p; if (x.kw("expression")) n.expr = x.rest(); else { n.target = x.dotted(); if (n.target && n.target[0] === ".") n.target = (doc.lastLabel || "") + n.target; } if (!n.target && !n.expr) n.bad = "The name of a label has to come after this"; n.sp.target = sp(x, q); return n;
+    case "call": if (/^call\s+screen(?!\w)/.test(L.text)) { x.kw("screen"); n.type = "callscreen"; n.name = x.dotted(); n.args = x.paren(); n.tail = x.rest(); return n; } n.type = "call"; q = x.p; if (x.kw("expression")) { n.expr = x.expr(); if (x.kw("pass")) n.args = x.paren(); } else { n.target = x.dotted(); if (n.target && n.target[0] === ".") n.target = (doc.lastLabel || "") + n.target; } if (!n.target && !n.expr) n.bad = "The name of a label has to come after this"; n.sp.target = sp(x, q); if (!n.args) n.args = x.paren(); if (x.kw("from")) n.from = x.dotted(); return n;
     case "return": n.type = "return"; n.expr = x.rest(); return n;
     case "pass": if (!x.eol()) break; n.type = "pass"; return n;
     case "scene": case "show": case "hide":
@@ -229,7 +229,7 @@ function scr(L, doc) {
     if (n.left) doc.errors.push({ line: L.line, code: "ui", msg: "Ren'Py can't read this part: " + n.left.slice(0, 40) }); return n;
   }
   /* a line of settings, or a part made by the game's own Python */
-  if (/^at$/.test(w) && /^at\s+transform\s*:/.test(L.text)) { n.type = "keep"; return n; }
+  if (/^at$/.test(w) && /^at\s+transform\s*:/.test(L.text)) { n.type = "keep"; try { n.atl = many(L.block, "atl", { errors: [] }); } catch (e) {} return n; }
   const y = new Lex(L); props(y, n); if (n.props.length && !n.left && !L.block.length) { n.type = "prop"; return n; }
   n.type = "own"; n.props = []; n.block = many(L.block, "screen", doc); return n;
 }
@@ -261,6 +261,10 @@ const nlOf = (t) => /\r\n/.test(t) ? "\r\n" : "\n";
 R.pad = (n) => " ".repeat(n);
 /* put whole lines in, before or after a statement (with everything inside it) */
 R.insert = function (text, n, lines, after) { const nl = nlOf(text), L = n.L, ind = R.pad(L.indent), t = [].concat(lines).map((x) => ind + x + nl).join(""); if (!after) return { a: L.ls, b: L.ls, t }; const p = L.le2; return text[p - 1] === "\n" || !p ? { a: p, b: p, t } : { a: p, b: p, t: nl + t.slice(0, -nl.length) }; };
+/* what stands right after a label's block without being indented under it, and the same indented (the story stays the same).
+   It ends at the first line that isn't part of the story (a define, a screen…): those stay where they are */
+R.loose = (l) => { const up = l.up ? l.up.block : (l.D || {}).nodes || [], o = []; for (let i = up.indexOf(l) + 1; i > 0 && i < up.length && (l.rest || []).includes(up[i]); i++) o.push(up[i]); return o; };
+R.tidy = (text, l) => { const o = R.loose(l); if (!o.length) return null; const by = (l.block.length ? l.block[0].L.indent : l.L.indent + 4) - o[0].L.indent, a = o[0].L.ls, b = o[o.length - 1].L.le2; return by > 0 ? { a, b, t: text.slice(a, b).split("\n").map((x) => x.trim() ? R.pad(by) + x : x).join("\n") } : null; };
 R.remove = (n) => ({ a: n.L.ls, b: n.L.le2, t: "" });
 R.move = function (text, n, to, after) { const body = text.slice(n.L.ls, n.L.le2), nl = nlOf(text), d = to.L.indent - n.L.indent; let b = body.endsWith("\n") ? body : body + nl; if (d) b = b.split("\n").map((l) => !l.trim() ? l : d > 0 ? R.pad(d) + l : l.replace(new RegExp("^ {0," + -d + "}"), "")).join("\n"); const p = after ? to.L.le2 : to.L.ls; if (p > n.L.ls && p < n.L.le2) return null; return [R.remove(n), { a: p, b: p, t: (p && text[p - 1] !== "\n" ? nl : "") + b }]; };
 R.setSay = function (n, v) { v = Object.assign({ who: n.who, attrs: n.attrs, temp: n.temp, what: n.what }, v); const out = []; if (v.who) out.push(v.who); if (v.who && v.attrs && v.attrs.length) out.push(...v.attrs); if (v.who && v.temp && v.temp.length) out.push("@", ...v.temp);
