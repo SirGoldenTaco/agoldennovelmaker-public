@@ -50,7 +50,7 @@ Then open a project you already have (the folder that has a folder `game` in it)
 - **Characters:** everyone made with `Character()`: name, colour, their pictures and where they speak.
 - **Images:** every picture and animation (`image`), played as it moves.
 - **Values:** every `define`, `default` and `persistent`, and where it is used.
-- **Screens:** `screen` menus drawn with your game's own look: the fonts, sizes and colours of `gui.rpy`, and the button and frame pictures of its `gui` folder. Drag a part, change its settings, or add one. **Show it as** tries each `if` of the screen, and **Pop out** works here too. The arrow keys move a part in small steps. **▶** plays the transforms of its parts, so you see where each one ends up.
+- **Screens:** `screen` menus drawn with your game's own look: the fonts, sizes and colours of `gui.rpy`, and the button and frame pictures of its `gui` folder. Drag a part, change its settings, or add one. **Show it as** tries each `if` of the screen, and **Pop out** works here too. The arrow keys move a part in small steps. **▶** plays the transforms of its parts, so you see where each one ends up. The picture zooms and drags like the tree.
 - **Your own keys:** **Settings → Keys** lists what each key does; click one to change it.
 - **Transforms:** movements, step by step, tried on a picture of yours, also the ones that run only once or only when pointed at.
 - **Audio:** hear every sound and see it as a wave. Keep, cut out, silence or fade a part; make it louder or quieter, faster or slower, let it go round without a jump, put another sound in or lay one over it. Saves as `.ogg` or `.wav`.

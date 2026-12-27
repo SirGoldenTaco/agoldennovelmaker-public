@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 - **Figuren:** alle, die mit `Character()` erstellt wurden: Name, Farbe, ihre Bilder und wo sie sprechen.
 - **Bilder:** jedes Bild und jede Animation (`image`), abgespielt, wie es sich bewegt.
 - **Werte:** jedes `define`, `default` und `persistent` und wo es verwendet wird.
-- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier. Die Pfeiltasten verschieben einen Teil in kleinen Schritten. **▶** spielt die Bewegungen seiner Teile ab, so sehen Sie, wo jeder landet.
+- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier. Die Pfeiltasten verschieben einen Teil in kleinen Schritten. **▶** spielt die Bewegungen seiner Teile ab, so sehen Sie, wo jeder landet. Das Bild lässt sich vergrößern und verschieben wie der Baum.
 - **Eigene Tasten:** **Einstellungen → Tasten** zeigt, was jede Taste tut; ein Klick ändert sie.
 - **Transformationen:** Bewegungen, Schritt für Schritt, an einem deiner Bilder ausprobiert, auch die, die nur einmal oder nur beim Daraufzeigen laufen.
 - **Audio:** Hör dir jeden Klang an und sieh ihn als Welle. Behalte, schneide heraus, schalte stumm oder blende einen Teil; mach ihn lauter oder leiser, schneller oder langsamer, lass ihn ohne Sprung im Kreis laufen, setze einen anderen Klang ein oder lege einen darüber. Speichert als `.ogg` oder `.wav`.

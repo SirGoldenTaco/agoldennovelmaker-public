@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Poi apri un progetto che hai già (la cartella che contiene una cartella `game`)
 - **Personaggi:** tutti quelli creati con `Character()`: nome, colore, le loro immagini e dove parlano.
 - **Immagini:** ogni immagine e animazione (`image`), riprodotta come si muove.
 - **Valori:** ogni `define`, `default` e `persistent`, e dove è usato.
-- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno.
+- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno. L'immagine si ingrandisce e si trascina come l'albero.
 - **I tuoi tasti:** **Impostazioni → Tasti** mostra che cosa fa ogni tasto; clicca per cambiarlo.
 - **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine, anche quelli che vengono eseguiti una volta sola o solo quando ci si passa sopra col puntatore.
 - **Audio:** ascolta ogni suono e guardalo come un'onda. Tieni, taglia via, silenzia o sfuma una parte; rendilo più forte o più piano, più veloce o più lento, fallo girare senza salti, mettici dentro un altro suono o sovrapponine uno. Salva come `.ogg` o `.wav`.

@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Después abre un proyecto que ya tengas (la carpeta que tiene dentro una carpeta
 - **Personajes:** todos los creados con `Character()`: nombre, color, sus imágenes y dónde hablan.
 - **Imágenes:** cada imagen y animación (`image`), reproducida tal como se mueve.
 - **Valores:** cada `define`, `default` y `persistent`, y dónde se usa.
-- **Pantallas:** los menús `screen` dibujados con el aspecto propio de tu juego: las fuentes, tamaños y colores de `gui.rpy`, y las imágenes de botones y marcos de su carpeta `gui`. Arrastra un elemento, cambia sus ajustes o añade uno. **Mostrarla como** prueba cada `if` de la pantalla, y **Abrir aparte** también funciona aquí. Las flechas del teclado mueven un elemento en pasos pequeños. **▶** reproduce los movimientos de sus elementos, para ver dónde acaba cada uno.
+- **Pantallas:** los menús `screen` dibujados con el aspecto propio de tu juego: las fuentes, tamaños y colores de `gui.rpy`, y las imágenes de botones y marcos de su carpeta `gui`. Arrastra un elemento, cambia sus ajustes o añade uno. **Mostrarla como** prueba cada `if` de la pantalla, y **Abrir aparte** también funciona aquí. Las flechas del teclado mueven un elemento en pasos pequeños. **▶** reproduce los movimientos de sus elementos, para ver dónde acaba cada uno. La imagen se amplía y se arrastra como el árbol.
 - **Tus propias teclas:** **Ajustes → Teclas** muestra qué hace cada tecla; haz clic en una para cambiarla.
 - **Transformaciones:** movimientos, paso a paso, probados en una imagen tuya, también los que se ejecutan una sola vez o solo al pasar el ratón por encima.
 - **Audio:** escucha cada sonido y velo como una onda. Conserva, recorta, silencia o funde una parte; hazlo más fuerte o más suave, más rápido o más lento, haz que dé la vuelta sin salto, mete otro sonido dentro o ponle uno encima. Guarda como `.ogg` o `.wav`.

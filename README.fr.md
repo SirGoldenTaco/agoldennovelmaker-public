@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 - **Personnages :** tous ceux créés avec `Character()` : nom, couleur, leurs images et les endroits où ils parlent.
 - **Images :** chaque image et chaque animation (`image`), jouée comme elle bouge.
 - **Valeurs :** chaque `define`, `default` et `persistent`, et où il est utilisé.
-- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi. Les flèches du clavier déplacent un élément par petits pas. **▶** joue les mouvements de ses éléments, pour voir où chacun arrive.
+- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi. Les flèches du clavier déplacent un élément par petits pas. **▶** joue les mouvements de ses éléments, pour voir où chacun arrive. L'image se zoome et se déplace comme l'arbre.
 - **Vos propres touches :** **Paramètres → Touches** montre ce que fait chaque touche ; cliquez dessus pour la changer.
 - **Transformations :** des mouvements, étape par étape, essayés sur une de vos images, y compris ceux qui ne s'exécutent qu'une fois ou seulement au survol.
 - **Audio :** écoutez chaque son et voyez-le sous forme d'onde. Gardez, découpez, rendez muet ou mettez en fondu un passage ; rendez-le plus fort ou plus faible, plus rapide ou plus lent, faites-le tourner en boucle sans à-coup, insérez-y un autre son ou superposez-en un. Enregistre en `.ogg` ou `.wav`.

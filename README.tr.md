@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Karakterler:** `Character()` ile oluşturulan herkes: adı, rengi, resimleri ve nerede konuştuğu.
 - **Resimler:** her resim ve animasyon (`image`), hareket ettiği gibi oynatılır.
 - **Değerler:** her `define`, `default` ve `persistent` ve nerede kullanıldığı.
-- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz.
+- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz. Resim de ağaç gibi yakınlaştırılır ve sürüklenir.
 - **Kendi tuşlarınız:** **Ayarlar → Tuşlar** her tuşun ne yaptığını gösterir; değiştirmek için tıklayın.
 - **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir; yalnızca bir kez ya da yalnızca üzerine gelindiğinde çalışanlar da.
 - **Ses:** her sesi dinleyin ve dalga olarak görün. Bir bölümü tutun, kesip çıkarın, susturun ya da yavaşça kısın; sesi yükseltin ya da alçaltın, hızlandırın ya da yavaşlatın, sıçrama olmadan döngüye alın, içine başka bir ses koyun ya da üstüne bir tane bindirin. `.ogg` ya da `.wav` olarak kaydeder.

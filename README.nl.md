@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 - **Personages:** iedereen die met `Character()` is gemaakt: naam, kleur, hun afbeeldingen en waar ze spreken.
 - **Afbeeldingen:** elke afbeelding en animatie (`image`), afgespeeld zoals ze bewegen.
 - **Waarden:** elke `define`, `default` en `persistent`, en waar die wordt gebruikt.
-- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier. Met de pijltoetsen verplaats je een onderdeel in kleine stapjes. **▶** speelt de bewegingen van de onderdelen af, zodat je ziet waar elk uitkomt.
+- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier. Met de pijltoetsen verplaats je een onderdeel in kleine stapjes. **▶** speelt de bewegingen van de onderdelen af, zodat je ziet waar elk uitkomt. De afbeelding zoomt en versleept net als de boom.
 - **Je eigen toetsen:** **Instellingen → Toetsen** toont wat elke toets doet; klik erop om die te wijzigen.
 - **Transformaties:** bewegingen, stap voor stap, uitgeprobeerd op een afbeelding van jou, ook de bewegingen die maar één keer lopen of alleen wanneer je ze aanwijst.
 - **Audio:** hoor elk geluid en zie het als golf. Behoud een deel, knip het eruit, maak het stil of laat het vervagen; maak het harder of zachter, sneller of langzamer, laat het zonder sprong rondlopen, zet er een ander geluid in of leg er een overheen. Slaat op als `.ogg` of `.wav`.

@@ -1,4 +1,4 @@
-<!-- source-sha256: 0788dea72bd41350cab220b1f5684c1643e5f212eef603a29e9b35718f889b07 -->
+<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,7 +53,7 @@ Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentr
 - **Personagens:** todos os criados com `Character()`: nome, cor, as imagens deles e onde falam.
 - **Imagens:** cada imagem e animação (`image`), reproduzida como se move.
 - **Valores:** cada `define`, `default` e `persistent`, e onde é usado.
-- **Telas:** os menus `screen`, desenhados com o visual do seu próprio jogo: as fontes, os tamanhos e as cores de `gui.rpy`, e as imagens de botões e molduras da pasta `gui` dele. Arraste uma parte, mude as configurações dela ou adicione uma. **Mostrar como** testa cada `if` da tela, e **Abrir à parte** também funciona aqui. As setas do teclado movem uma parte em passos pequenos. **▶** reproduz os movimentos das partes, para ver onde cada uma termina.
+- **Telas:** os menus `screen`, desenhados com o visual do seu próprio jogo: as fontes, os tamanhos e as cores de `gui.rpy`, e as imagens de botões e molduras da pasta `gui` dele. Arraste uma parte, mude as configurações dela ou adicione uma. **Mostrar como** testa cada `if` da tela, e **Abrir à parte** também funciona aqui. As setas do teclado movem uma parte em passos pequenos. **▶** reproduz os movimentos das partes, para ver onde cada uma termina. A imagem amplia e se arrasta como a árvore.
 - **Suas próprias teclas:** **Configurações → Teclas** mostra o que cada tecla faz; clique em uma para mudá-la.
 - **Transformações:** movimentos, passo a passo, testados em uma imagem sua, também os que rodam só uma vez ou só quando o mouse está em cima.
 - **Áudio:** ouça cada som e veja-o como uma onda. Mantenha, recorte, silencie ou aplique um fade em um trecho; deixe mais alto ou mais baixo, mais rápido ou mais lento, faça-o dar a volta sem salto, coloque outro som dentro dele ou sobreponha um. Salva como `.ogg` ou `.wav`.
