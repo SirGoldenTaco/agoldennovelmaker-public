@@ -50,12 +50,15 @@ Then open a project you already have (the folder that has a folder `game` in it)
 - **Characters:** everyone made with `Character()`: name, colour, their pictures and where they speak.
 - **Images:** every picture and animation (`image`), played as it moves.
 - **Values:** every `define`, `default` and `persistent`, and where it is used.
-- **Screens:** `screen` menus drawn with your game's own look: the fonts, sizes and colours of `gui.rpy`, and the button and frame pictures of its `gui` folder. Drag a part, change its settings, or add one. **Show it as** tries each `if` of the screen, and **Pop out** works here too. The arrow keys move a part in small steps. **▶** plays the transforms of its parts, so you see where each one ends up. The picture zooms and drags like the tree.
+- **Screens:** `screen` menus drawn with your game's own look: the fonts, sizes and colours of `gui.rpy`, and the button and frame pictures of its `gui` folder. Drag a part, change its settings, or add one. **Show it as** tries each `if` of the screen, and **Pop out** works here too. The arrow keys move a part in small steps. **▶** plays the transforms of its parts, so you see where each one ends up. The picture zooms and drags like the tree. A part you drag catches on the middle, the edges and the other parts, and one click lines it up. Ctrl + click picks several parts, to move, line up and space them together.
 - **Your own keys:** **Settings → Keys** lists what each key does; click one to change it.
 - **Transforms:** movements, step by step, tried on a picture of yours, also the ones that run only once or only when pointed at.
 - **Audio:** hear every sound and see it as a wave. Keep, cut out, silence or fade a part; make it louder or quieter, faster or slower, let it go round without a jump, put another sound in or lay one over it. Saves as `.ogg` or `.wav`.
 - **Video:** play every video picture by picture. Keep a part, cut off the edges, turn it, change its size, speed and sound, fade it, or save one moment as a picture. Saves as `.webm`.
 - **Languages:** your novel's `tl` folder as a list: your line on the left, the translation on the right, and what is still missing.
+- **Your novel in numbers:** words, reading time, choices and endings, who speaks how much, and the files no script names (in the **Project** menu).
+- **Find in all scripts** (Ctrl + Shift + F): every place is listed before anything changes, and **Replace all** is one step back with **Undo**. It can look only at what is read, and leaves your translations alone.
+- **The dialogue as a file:** everyone's lines or one character's, as text or as a table (`.csv`), for voice actors or to read it through (in the **Project** menu).
 - **Build:** what goes into the finished game: `build.classify`, `build.archive` and `build.documentation` as lists you change and put in order. For every file it shows where it goes and which rule decided that. Ren'Py's own launcher then makes the game.
 - **Your version of Ren'Py:** it reads the version from the project or from your Ren'Py folder and marks what that version can't do yet, with the line. For example, `while` works in the story but never inside a `screen`, and Ren'Py 7 runs Python 2.7.
 - **▶ Run** starts the novel with your Ren'Py, **Run from here** starts it at the line you are on, and Ren'Py's own check (lint) can be asked from the list of problems.
@@ -94,7 +97,7 @@ The .exe runs from any folder you put it in, and you can move it any time.
 | | |
 |---|---|
 | **Reads** | The project you open, the Ren'Py folder you add (its version, its documentation and its list of commands), and files you bring in. When you press the button to add a Ren'Py folder, it looks for folders with "renpy" in their name beside your project, in Documents, Downloads, Desktop and your own folder, and at the top of your drives and a few usual folders there (such as Games and Program Files). |
-| **Writes** | Scripts you change, sounds, videos and pictures you save, and files you bring in, inside the open project; new projects; its own folder above. |
+| **Writes** | Scripts you change, sounds, videos and pictures you save, and files you bring in, inside the open project; the dialogue file, where you choose; new projects; its own folder above. |
 | **Deletes** | Files you remove from a project go to the Recycle Bin, after a question. |
 | **Starts** | Your own Ren'Py, when you press **▶ Run**, ask for Ren'Py's check, make a new project (Ren'Py makes its menus) or open its launcher. A novel is a program: only run projects and templates from people you trust. |
 | **Notes from aGoldenHub** | While the app runs, it looks about twice a second for two small note files in its own `Settings` folder: `quit.txt`, left by [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) before it updates, uninstalls or closes the app, or by a second copy of this app when you choose its **Force close**, and `raise.txt`, left by aGoldenHub when you click the app there while it is already open. The app deletes the note and reads nothing from it. Nothing goes online. |

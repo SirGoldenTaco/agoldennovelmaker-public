@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Karakterler:** `Character()` ile oluşturulan herkes: adı, rengi, resimleri ve nerede konuştuğu.
 - **Resimler:** her resim ve animasyon (`image`), hareket ettiği gibi oynatılır.
 - **Değerler:** her `define`, `default` ve `persistent` ve nerede kullanıldığı.
-- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz. Resim de ağaç gibi yakınlaştırılır ve sürüklenir.
+- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz. Resim de ağaç gibi yakınlaştırılır ve sürüklenir. Sürüklenen parça ortaya, kenarlara ve diğer parçalara yapışır; tek tıkla da hizalanır. Ctrl + tıklama birden çok parça seçer; birlikte taşıyın, hizalayın ve aralayın.
 - **Kendi tuşlarınız:** **Ayarlar → Tuşlar** her tuşun ne yaptığını gösterir; değiştirmek için tıklayın.
 - **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir; yalnızca bir kez ya da yalnızca üzerine gelindiğinde çalışanlar da.
 - **Ses:** her sesi dinleyin ve dalga olarak görün. Bir bölümü tutun, kesip çıkarın, susturun ya da yavaşça kısın; sesi yükseltin ya da alçaltın, hızlandırın ya da yavaşlatın, sıçrama olmadan döngüye alın, içine başka bir ses koyun ya da üstüne bir tane bindirin. `.ogg` ya da `.wav` olarak kaydeder.
 - **Video:** her videoyu kare kare oynatın. Bir bölümü tutun, kenarlarını kırpın, döndürün, boyutunu, hızını ve sesini değiştirin, karartarak geçiş ekleyin ya da bir anı resim olarak kaydedin. `.webm` olarak kaydeder.
 - **Diller:** romanınızın `tl` klasörü bir liste olarak: solda sizin satırınız, sağda çevirisi ve hâlâ neyin eksik olduğu.
+- **Sayılarla romanınız:** kelimeler, okuma süresi, seçimler ve sonlar, kimin ne kadar konuştuğu ve hiçbir betikte adı geçmeyen dosyalar (proje menüsünde).
+- **Tüm betiklerde bul** (Ctrl + Shift + F): bir şey değişmeden önce her yer listelenir; **Tümünü değiştir**, **Geri al** ile tek adımda geri alınır. Yalnızca okunan metinde arayabilir ve çevirilerinize dokunmaz.
+- **Diyaloglar dosya olarak:** herkesin ya da tek bir karakterin replikleri, metin veya tablo (`.csv`) olarak; seslendirenler için ya da baştan okumak için (proje menüsünde).
 - **Derleme:** bitmiş oyuna neler girer: `build.classify`, `build.archive` ve `build.documentation`, değiştirip sıraya koyduğunuz listeler olarak. Her dosya için nereye gittiğini ve buna hangi kuralın karar verdiğini gösterir. Ardından oyunu Ren'Py'nin kendi başlatıcısı oluşturur.
 - **Ren'Py sürümünüz:** sürümü projeden ya da Ren'Py klasörünüzden okur ve o sürümün henüz yapamadıklarını satırıyla işaretler. Örneğin `while` hikâyede çalışır ama `screen` içinde asla çalışmaz ve Ren'Py 7, Python 2.7 çalıştırır.
 - **▶ Çalıştır** romanı Ren'Py'nizle başlatır, **Buradan çalıştır** bulunduğunuz satırdan başlatır ve Ren'Py'nin kendi denetimi (lint) sorunlar listesinden istenebilir.
@@ -97,7 +100,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 | | |
 |---|---|
 | **Okur** | Açtığınız projeyi, eklediğiniz Ren'Py klasörünü (sürümünü, belgelerini ve komut listesini) ve içeri aldığınız dosyaları. Ren'Py klasörü ekleme düğmesine bastığınızda, adında "renpy" geçen klasörleri projenizin yanında, Documents, Downloads, Desktop ve kendi klasörünüzde, sürücülerinizin en üst düzeyinde ve oradaki birkaç alışılmış klasörde (Games ve Program Files gibi) arar. |
-| **Yazar** | Açık projenin içinde değiştirdiğiniz betikleri, kaydettiğiniz sesleri, videoları ve resimleri ve içeri aldığınız dosyaları; yeni projeleri; yukarıdaki kendi klasörünü. |
+| **Yazar** | Açık projenin içinde değiştirdiğiniz betikleri, kaydettiğiniz sesleri, videoları ve resimleri ve içeri aldığınız dosyaları; seçtiğiniz yere diyalog dosyasını; yeni projeleri; yukarıdaki kendi klasörünü. |
 | **Siler** | Bir projeden kaldırdığınız dosyalar, bir sorudan sonra Geri Dönüşüm Kutusu'na gider. |
 | **Başlatır** | **▶ Çalıştır**'a bastığınızda, Ren'Py'nin denetimini istediğinizde, yeni proje oluşturduğunuzda (menülerini Ren'Py yapar) ya da başlatıcısını açtığınızda kendi Ren'Py'nizi. Bir roman bir programdır: yalnızca güvendiğiniz kişilerin projelerini ve şablonlarını çalıştırın. |
 | **aGoldenHub notları** | Uygulama çalışırken kendi `Settings` klasöründe iki küçük not dosyasına saniyede yaklaşık iki kez bakar: [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public)'ın uygulamayı güncellemeden, kaldırmadan ya da kapatmadan önce, veya bu uygulamanın ikinci bir kopyasının **Zorla kapat** seçtiğinizde bıraktığı `quit.txt` ve uygulama zaten açıkken aGoldenHub'da ona tıkladığınızda aGoldenHub'ın bıraktığı `raise.txt`. Uygulama notu siler ve içinden hiçbir şey okumaz. İnternete hiçbir şey çıkmaz. |

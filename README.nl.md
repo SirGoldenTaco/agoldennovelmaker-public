@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 - **Personages:** iedereen die met `Character()` is gemaakt: naam, kleur, hun afbeeldingen en waar ze spreken.
 - **Afbeeldingen:** elke afbeelding en animatie (`image`), afgespeeld zoals ze bewegen.
 - **Waarden:** elke `define`, `default` en `persistent`, en waar die wordt gebruikt.
-- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier. Met de pijltoetsen verplaats je een onderdeel in kleine stapjes. **▶** speelt de bewegingen van de onderdelen af, zodat je ziet waar elk uitkomt. De afbeelding zoomt en versleept net als de boom.
+- **Schermen:** `screen`-menu's, getekend met het uiterlijk van je eigen game: de lettertypen, groottes en kleuren van `gui.rpy`, en de afbeeldingen voor knoppen en kaders uit de map `gui`. Sleep een onderdeel, wijzig de instellingen ervan of voeg er een toe. **Tonen als** probeert elke `if` van het scherm, en **Los venster** werkt ook hier. Met de pijltoetsen verplaats je een onderdeel in kleine stapjes. **▶** speelt de bewegingen van de onderdelen af, zodat je ziet waar elk uitkomt. De afbeelding zoomt en versleept net als de boom. Een versleept onderdeel klikt vast op het midden, de randen en de andere onderdelen, en één klik lijnt het uit. Ctrl + klik kiest meerdere onderdelen, om ze samen te verplaatsen, uit te lijnen en te verdelen.
 - **Je eigen toetsen:** **Instellingen → Toetsen** toont wat elke toets doet; klik erop om die te wijzigen.
 - **Transformaties:** bewegingen, stap voor stap, uitgeprobeerd op een afbeelding van jou, ook de bewegingen die maar één keer lopen of alleen wanneer je ze aanwijst.
 - **Audio:** hoor elk geluid en zie het als golf. Behoud een deel, knip het eruit, maak het stil of laat het vervagen; maak het harder of zachter, sneller of langzamer, laat het zonder sprong rondlopen, zet er een ander geluid in of leg er een overheen. Slaat op als `.ogg` of `.wav`.
 - **Video:** speel elke video beeld voor beeld af. Behoud een deel, snijd de randen af, draai hem, verander het formaat, de snelheid en het geluid, laat hem vervagen, of bewaar één moment als afbeelding. Slaat op als `.webm`.
 - **Talen:** de map `tl` van je novel als lijst: links jouw regel, rechts de vertaling, en wat er nog ontbreekt.
+- **Je roman in cijfers:** woorden, leestijd, keuzes en eindes, wie hoeveel spreekt, en de bestanden die geen script noemt (in het menu van het project).
+- **Zoeken in alle scripts** (Ctrl + Shift + F): elke plek staat in een lijst voordat er iets verandert, en **Alles vervangen** is met **Ongedaan maken** één stap terug. Het kan alleen zoeken in wat gelezen wordt en laat je vertalingen met rust.
+- **De dialoog als bestand:** de regels van iedereen of van één personage, als tekst of als tabel (`.csv`), voor stemacteurs of om het na te lezen (in het menu van het project).
 - **Bouwen:** wat er in de afgewerkte game komt: `build.classify`, `build.archive` en `build.documentation` als lijsten die je wijzigt en op volgorde zet. Bij elk bestand zie je waar het heen gaat en welke regel dat heeft bepaald. Daarna maakt de eigen launcher van Ren'Py de game.
 - **Jouw versie van Ren'Py:** hij leest de versie uit het project of uit je Ren'Py-map en markeert, met de regel, wat die versie nog niet kan. `while` werkt bijvoorbeeld in het verhaal maar nooit binnen een `screen`, en Ren'Py 7 draait Python 2.7.
 - **▶ Starten** start de novel met jouw Ren'Py, **Vanaf hier starten** start hem bij de regel waar je bent, en de eigen controle van Ren'Py (lint) kun je vanuit de lijst met problemen vragen.
@@ -97,7 +100,7 @@ De .exe draait vanuit elke map waarin je hem zet, en je kunt hem op elk moment v
 | | |
 |---|---|
 | **Leest** | Het project dat je opent, de Ren'Py-map die je toevoegt (de versie, de documentatie en de lijst met opdrachten), en bestanden die je binnenhaalt. Wanneer je op de knop drukt om een Ren'Py-map toe te voegen, zoekt hij naar mappen met "renpy" in de naam naast je project, in Documents, Downloads, Desktop en je eigen map, en bovenaan je schijven en in een paar gebruikelijke mappen daar (zoals Games en Program Files). |
-| **Schrijft** | Scripts die je wijzigt, geluiden, video's en afbeeldingen die je opslaat, en bestanden die je binnenhaalt, binnen het geopende project; nieuwe projecten; zijn eigen map hierboven. |
+| **Schrijft** | Scripts die je wijzigt, geluiden, video's en afbeeldingen die je opslaat, en bestanden die je binnenhaalt, binnen het geopende project; het dialoogbestand, waar jij kiest; nieuwe projecten; zijn eigen map hierboven. |
 | **Verwijdert** | Bestanden die je uit een project verwijdert, gaan na een vraag naar de Prullenbak. |
 | **Start** | Je eigen Ren'Py, wanneer je op **▶ Starten** drukt, om de controle van Ren'Py vraagt, een nieuw project maakt (Ren'Py maakt de menu's ervan) of de launcher opent. Een novel is een programma: start alleen projecten en sjablonen van mensen die je vertrouwt. |
 | **Briefjes van aGoldenHub** | Terwijl de app draait, kijkt hij ongeveer twee keer per seconde naar twee kleine briefbestanden in zijn eigen map `Settings`: `quit.txt`, achtergelaten door [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) voordat die de app bijwerkt, verwijdert of sluit, of door een tweede kopie van deze app wanneer je daarin **Geforceerd sluiten** kiest, en `raise.txt`, achtergelaten door aGoldenHub wanneer je daar op de app klikt terwijl die al open is. De app verwijdert het briefje en leest er niets uit. Niets gaat online. |

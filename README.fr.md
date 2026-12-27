@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 - **Personnages :** tous ceux créés avec `Character()` : nom, couleur, leurs images et les endroits où ils parlent.
 - **Images :** chaque image et chaque animation (`image`), jouée comme elle bouge.
 - **Valeurs :** chaque `define`, `default` et `persistent`, et où il est utilisé.
-- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi. Les flèches du clavier déplacent un élément par petits pas. **▶** joue les mouvements de ses éléments, pour voir où chacun arrive. L'image se zoome et se déplace comme l'arbre.
+- **Écrans :** les menus `screen`, dessinés avec l'apparence propre à votre jeu : les polices, les tailles et les couleurs de `gui.rpy`, et les images de boutons et de cadres de son dossier `gui`. Faites glisser un élément, changez ses réglages ou ajoutez-en un. **L'afficher comme** essaie chaque `if` de l'écran, et **Détacher** fonctionne ici aussi. Les flèches du clavier déplacent un élément par petits pas. **▶** joue les mouvements de ses éléments, pour voir où chacun arrive. L'image se zoome et se déplace comme l'arbre. Un élément déplacé s'accroche au milieu, aux bords et aux autres éléments, et un clic l'aligne. Ctrl + clic choisit plusieurs éléments, pour les déplacer, les aligner et les espacer ensemble.
 - **Vos propres touches :** **Paramètres → Touches** montre ce que fait chaque touche ; cliquez dessus pour la changer.
 - **Transformations :** des mouvements, étape par étape, essayés sur une de vos images, y compris ceux qui ne s'exécutent qu'une fois ou seulement au survol.
 - **Audio :** écoutez chaque son et voyez-le sous forme d'onde. Gardez, découpez, rendez muet ou mettez en fondu un passage ; rendez-le plus fort ou plus faible, plus rapide ou plus lent, faites-le tourner en boucle sans à-coup, insérez-y un autre son ou superposez-en un. Enregistre en `.ogg` ou `.wav`.
 - **Vidéo :** lisez chaque vidéo image par image. Gardez un passage, rognez les bords, faites-la pivoter, changez sa taille, sa vitesse et son son, mettez-la en fondu ou enregistrez un instant comme image. Enregistre en `.webm`.
 - **Langues :** le dossier `tl` de votre roman sous forme de liste : votre ligne à gauche, la traduction à droite, et ce qui manque encore.
+- **Votre roman en chiffres :** mots, temps de lecture, choix et fins, qui parle combien, et les fichiers qu'aucun script ne nomme (dans le menu du projet).
+- **Chercher dans tous les scripts** (Ctrl + Maj + F) : chaque endroit est listé avant tout changement, et **Tout remplacer** s'annule en une seule étape avec **Annuler**. La recherche peut se limiter à ce qui se lit et ne touche pas à vos traductions.
+- **Les dialogues dans un fichier :** les répliques de tout le monde ou d'un personnage, en texte ou en tableau (`.csv`), pour des comédiens de doublage ou pour les relire (dans le menu du projet).
 - **Générer :** ce qui entre dans le jeu terminé : `build.classify`, `build.archive` et `build.documentation` sous forme de listes que vous modifiez et ordonnez. Pour chaque fichier, elle montre où il va et quelle règle en a décidé. Le lanceur de Ren'Py crée ensuite le jeu.
 - **Votre version de Ren'Py :** elle lit la version dans le projet ou dans votre dossier Ren'Py et signale, avec la ligne, ce que cette version ne peut pas encore faire. Par exemple, `while` fonctionne dans l'histoire mais jamais dans un `screen`, et Ren'Py 7 exécute Python 2.7.
 - **▶ Lancer** démarre le roman avec votre Ren'Py, **Lancer à partir d'ici** le démarre à la ligne où vous êtes, et la propre vérification de Ren'Py (lint) peut être demandée depuis la liste des problèmes.
@@ -97,7 +100,7 @@ Le .exe fonctionne depuis n'importe quel dossier où vous le mettez, et vous pou
 | | |
 |---|---|
 | **Lit** | Le projet que vous ouvrez, le dossier Ren'Py que vous ajoutez (sa version, sa documentation et sa liste de commandes) et les fichiers que vous importez. Quand vous appuyez sur le bouton pour ajouter un dossier Ren'Py, elle cherche les dossiers dont le nom contient « renpy » à côté de votre projet, dans Documents, Téléchargements, le Bureau et votre dossier personnel, ainsi qu'à la racine de vos disques et dans quelques dossiers habituels qui s'y trouvent (comme Games et Program Files). |
-| **Écrit** | Les scripts que vous modifiez, les sons, les vidéos et les images que vous enregistrez, et les fichiers que vous importez, dans le projet ouvert ; les nouveaux projets ; son propre dossier ci-dessus. |
+| **Écrit** | Les scripts que vous modifiez, les sons, les vidéos et les images que vous enregistrez, et les fichiers que vous importez, dans le projet ouvert ; le fichier des dialogues, où vous voulez ; les nouveaux projets ; son propre dossier ci-dessus. |
 | **Supprime** | Les fichiers que vous retirez d'un projet vont à la corbeille, après une question. |
 | **Démarre** | Votre propre Ren'Py, quand vous appuyez sur **▶ Lancer**, demandez la vérification de Ren'Py, créez un nouveau projet (Ren'Py en crée les menus) ou ouvrez son lanceur. Un roman est un programme : ne lancez que les projets et modèles de personnes de confiance. |
 | **Mots d'aGoldenHub** | Tant que l'application tourne, elle cherche environ deux fois par seconde deux petits fichiers dans son propre dossier `Settings` : `quit.txt`, laissé par [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) avant de mettre à jour, désinstaller ou fermer l'application, ou par une deuxième copie de cette application quand vous choisissez **Forcer sa fermeture**, et `raise.txt`, laissé par aGoldenHub quand vous y cliquez sur l'application alors qu'elle est déjà ouverte. L'application supprime le fichier et n'en lit rien. Rien ne va en ligne. |

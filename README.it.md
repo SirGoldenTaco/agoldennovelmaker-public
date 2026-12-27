@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Poi apri un progetto che hai già (la cartella che contiene una cartella `game`)
 - **Personaggi:** tutti quelli creati con `Character()`: nome, colore, le loro immagini e dove parlano.
 - **Immagini:** ogni immagine e animazione (`image`), riprodotta come si muove.
 - **Valori:** ogni `define`, `default` e `persistent`, e dove è usato.
-- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno. L'immagine si ingrandisce e si trascina come l'albero.
+- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno. L'immagine si ingrandisce e si trascina come l'albero. Un elemento trascinato si aggancia al centro, ai bordi e agli altri elementi, e un clic lo allinea. Ctrl + clic sceglie più elementi, per spostarli, allinearli e distanziarli insieme.
 - **I tuoi tasti:** **Impostazioni → Tasti** mostra che cosa fa ogni tasto; clicca per cambiarlo.
 - **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine, anche quelli che vengono eseguiti una volta sola o solo quando ci si passa sopra col puntatore.
 - **Audio:** ascolta ogni suono e guardalo come un'onda. Tieni, taglia via, silenzia o sfuma una parte; rendilo più forte o più piano, più veloce o più lento, fallo girare senza salti, mettici dentro un altro suono o sovrapponine uno. Salva come `.ogg` o `.wav`.
 - **Video:** riproduci ogni video fotogramma per fotogramma. Tieni una parte, taglia i bordi, giralo, cambia dimensioni, velocità e audio, sfumalo o salva un momento come immagine. Salva come `.webm`.
 - **Lingue:** la cartella `tl` del tuo romanzo come elenco: la tua riga a sinistra, la traduzione a destra, e ciò che manca ancora.
+- **Il tuo romanzo in numeri:** parole, tempo di lettura, scelte e finali, chi parla quanto e i file che nessuno script nomina (nel menu del progetto).
+- **Cerca in tutti gli script** (Ctrl + Maiusc + F): ogni punto è in un elenco prima che cambi qualcosa, e **Sostituisci tutto** si annulla in un solo passo con **Annulla**. Può cercare solo in ciò che si legge e non tocca le tue traduzioni.
+- **I dialoghi come file:** le battute di tutti o di un personaggio, come testo o come tabella (`.csv`), per i doppiatori o per rileggerli (nel menu del progetto).
 - **Crea gioco:** cosa finisce nel gioco completo: `build.classify`, `build.archive` e `build.documentation` come elenchi che modifichi e metti in ordine. Per ogni file mostra dove va e quale regola l'ha deciso. Poi è il launcher di Ren'Py a creare il gioco.
 - **La tua versione di Ren'Py:** legge la versione dal progetto o dalla tua cartella di Ren'Py e segnala, con la riga, ciò che quella versione non sa ancora fare. Per esempio, `while` funziona nella storia ma mai dentro uno `screen`, e Ren'Py 7 esegue Python 2.7.
 - **▶ Avvia** avvia il romanzo con il tuo Ren'Py, **Avvia da qui** lo avvia dalla riga in cui sei, e il controllo proprio di Ren'Py (lint) si può chiedere dall'elenco dei problemi.
@@ -97,7 +100,7 @@ Il file .exe funziona da qualsiasi cartella in cui lo metti, e puoi spostarlo qu
 | | |
 |---|---|
 | **Legge** | Il progetto che apri, la cartella di Ren'Py che aggiungi (la sua versione, la documentazione e l'elenco dei comandi) e i file che importi. Quando premi il pulsante per aggiungere una cartella di Ren'Py, cerca le cartelle con "renpy" nel nome accanto al tuo progetto, in Documenti, Download, Desktop e nella tua cartella personale, e nella radice delle tue unità e in alcune cartelle abituali al loro interno (come Games e Program Files). |
-| **Scrive** | Gli script che modifichi, i suoni, i video e le immagini che salvi e i file che importi, dentro il progetto aperto; i nuovi progetti; la sua cartella qui sopra. |
+| **Scrive** | Gli script che modifichi, i suoni, i video e le immagini che salvi e i file che importi, dentro il progetto aperto; il file dei dialoghi, dove scegli tu; i nuovi progetti; la sua cartella qui sopra. |
 | **Elimina** | I file che togli da un progetto vanno nel Cestino, dopo una domanda. |
 | **Avvia** | Il tuo Ren'Py, quando premi **▶ Avvia**, chiedi il controllo di Ren'Py, crei un nuovo progetto (Ren'Py ne crea i menu) o apri il suo launcher. Un romanzo è un programma: avvia solo progetti e modelli di persone di cui ti fidi. |
 | **Note da aGoldenHub** | Mentre l'app è in esecuzione, circa due volte al secondo cerca due piccoli file di nota nella propria cartella `Settings`: `quit.txt`, lasciato da [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) prima di aggiornare, disinstallare o chiudere l'app, oppure da una seconda copia di questa app quando scegli **Forza la chiusura**, e `raise.txt`, lasciato da aGoldenHub quando lì fai clic sull'app mentre è già aperta. L'app elimina la nota e non ne legge nulla. Niente va online. |

@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 - **Figuren:** alle, die mit `Character()` erstellt wurden: Name, Farbe, ihre Bilder und wo sie sprechen.
 - **Bilder:** jedes Bild und jede Animation (`image`), abgespielt, wie es sich bewegt.
 - **Werte:** jedes `define`, `default` und `persistent` und wo es verwendet wird.
-- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier. Die Pfeiltasten verschieben einen Teil in kleinen Schritten. **▶** spielt die Bewegungen seiner Teile ab, so sehen Sie, wo jeder landet. Das Bild lässt sich vergrößern und verschieben wie der Baum.
+- **Bildschirme:** `screen`-Menüs, gezeichnet im Aussehen deines eigenen Spiels: die Schriften, Größen und Farben aus `gui.rpy` und die Schaltflächen- und Rahmenbilder aus seinem `gui`-Ordner. Zieh einen Teil, ändere seine Einstellungen oder füge einen hinzu. **Zeigen als** probiert jedes `if` des Bildschirms aus, und **Herauslösen** funktioniert auch hier. Die Pfeiltasten verschieben einen Teil in kleinen Schritten. **▶** spielt die Bewegungen seiner Teile ab, so sehen Sie, wo jeder landet. Das Bild lässt sich vergrößern und verschieben wie der Baum. Ein gezogener Teil rastet an der Mitte, den Rändern und den anderen Teilen ein, und ein Klick richtet ihn aus. Strg + Klick wählt mehrere Teile aus, um sie gemeinsam zu bewegen, auszurichten und zu verteilen.
 - **Eigene Tasten:** **Einstellungen → Tasten** zeigt, was jede Taste tut; ein Klick ändert sie.
 - **Transformationen:** Bewegungen, Schritt für Schritt, an einem deiner Bilder ausprobiert, auch die, die nur einmal oder nur beim Daraufzeigen laufen.
 - **Audio:** Hör dir jeden Klang an und sieh ihn als Welle. Behalte, schneide heraus, schalte stumm oder blende einen Teil; mach ihn lauter oder leiser, schneller oder langsamer, lass ihn ohne Sprung im Kreis laufen, setze einen anderen Klang ein oder lege einen darüber. Speichert als `.ogg` oder `.wav`.
 - **Video:** Spiele jedes Video Bild für Bild ab. Behalte einen Teil, schneide die Ränder ab, drehe es, ändere Größe, Tempo und Ton, blende es, oder speichere einen Moment als Bild. Speichert als `.webm`.
 - **Sprachen:** der Ordner `tl` deiner Novel als Liste: links deine Zeile, rechts die Übersetzung und was noch fehlt.
+- **Dein Roman in Zahlen:** Wörter, Lesezeit, Auswahlen und Enden, wer wie viel spricht, und die Dateien, die kein Skript nennt (im Menü des Projekts).
+- **In allen Skripten suchen** (Strg + Umschalt + F): Jede Stelle steht in einer Liste, bevor sich etwas ändert, und **Alle ersetzen** ist mit **Rückgängig** ein einziger Schritt zurück. Es kann nur in dem suchen, was gelesen wird, und lässt deine Übersetzungen unberührt.
+- **Der Dialog als Datei:** die Zeilen von allen oder von einer Figur, als Text oder als Tabelle (`.csv`), für Sprecher oder zum Durchlesen (im Menü des Projekts).
 - **Erstellen:** was ins fertige Spiel kommt: `build.classify`, `build.archive` und `build.documentation` als Listen, die du änderst und ordnest. Bei jeder Datei zeigt es, wohin sie geht und welche Regel das entschieden hat. Das Spiel macht dann der eigene Launcher von Ren'Py.
 - **Deine Ren'Py-Version:** Die App liest die Version aus dem Projekt oder aus deinem Ren'Py-Ordner und markiert samt Zeile, was diese Version noch nicht kann. Zum Beispiel funktioniert `while` in der Geschichte, aber nie in einem `screen`, und Ren'Py 7 läuft mit Python 2.7.
 - **▶ Starten** startet die Novel mit deinem Ren'Py, **Ab hier starten** startet sie bei der Zeile, in der du bist, und die eigene Prüfung von Ren'Py (lint) lässt sich aus der Liste der Probleme aufrufen.
@@ -97,7 +100,7 @@ Die .exe läuft aus jedem Ordner, in den du sie legst, und du kannst sie jederze
 | | |
 |---|---|
 | **Liest** | Das Projekt, das du öffnest, den Ren'Py-Ordner, den du hinzufügst (seine Version, seine Dokumentation und seine Befehlsliste), und Dateien, die du hereinholst. Wenn du die Schaltfläche drückst, um einen Ren'Py-Ordner hinzuzufügen, sucht sie nach Ordnern mit „renpy“ im Namen neben deinem Projekt, in Dokumente, Downloads, Desktop und deinem eigenen Ordner sowie ganz oben auf deinen Laufwerken und in einigen üblichen Ordnern dort (etwa Games und Program Files). |
-| **Schreibt** | Skripte, die du änderst, Klänge, Videos und Bilder, die du speicherst, und Dateien, die du hereinholst, im offenen Projekt; neue Projekte; ihren eigenen Ordner oben. |
+| **Schreibt** | Skripte, die du änderst, Klänge, Videos und Bilder, die du speicherst, und Dateien, die du hereinholst, im offenen Projekt; die Dialogdatei, wo du es willst; neue Projekte; ihren eigenen Ordner oben. |
 | **Löscht** | Dateien, die du aus einem Projekt entfernst, kommen nach einer Frage in den Papierkorb. |
 | **Startet** | Dein eigenes Ren'Py, wenn du **▶ Starten** drückst, um Ren'Pys Prüfung bittest, ein neues Projekt erstellst (Ren'Py macht seine Menüs) oder seinen Launcher öffnest. Eine Novel ist ein Programm: Starte nur Projekte und Vorlagen von Leuten, denen du vertraust. |
 | **Notizen von aGoldenHub** | Während die App läuft, sucht sie etwa zweimal pro Sekunde nach zwei kleinen Notizdateien in ihrem eigenen Ordner `Settings`: `quit.txt`, hinterlassen von [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public), bevor er die App aktualisiert, deinstalliert oder schließt, oder von einer zweiten Kopie dieser App, wenn du deren **Zwangsschließen** wählst, und `raise.txt`, hinterlassen von aGoldenHub, wenn du dort auf die App klickst, während sie schon offen ist. Die App löscht die Notiz und liest nichts daraus. Nichts geht online. |

@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentr
 - **Personagens:** todos os criados com `Character()`: nome, cor, as imagens deles e onde falam.
 - **Imagens:** cada imagem e animação (`image`), reproduzida como se move.
 - **Valores:** cada `define`, `default` e `persistent`, e onde é usado.
-- **Telas:** os menus `screen`, desenhados com o visual do seu próprio jogo: as fontes, os tamanhos e as cores de `gui.rpy`, e as imagens de botões e molduras da pasta `gui` dele. Arraste uma parte, mude as configurações dela ou adicione uma. **Mostrar como** testa cada `if` da tela, e **Abrir à parte** também funciona aqui. As setas do teclado movem uma parte em passos pequenos. **▶** reproduz os movimentos das partes, para ver onde cada uma termina. A imagem amplia e se arrasta como a árvore.
+- **Telas:** os menus `screen`, desenhados com o visual do seu próprio jogo: as fontes, os tamanhos e as cores de `gui.rpy`, e as imagens de botões e molduras da pasta `gui` dele. Arraste uma parte, mude as configurações dela ou adicione uma. **Mostrar como** testa cada `if` da tela, e **Abrir à parte** também funciona aqui. As setas do teclado movem uma parte em passos pequenos. **▶** reproduz os movimentos das partes, para ver onde cada uma termina. A imagem amplia e se arrasta como a árvore. Uma parte arrastada se encaixa no meio, nas bordas e nas outras partes, e um clique a alinha. Ctrl + clique escolhe várias partes, para mover, alinhar e distribuir todas juntas.
 - **Suas próprias teclas:** **Configurações → Teclas** mostra o que cada tecla faz; clique em uma para mudá-la.
 - **Transformações:** movimentos, passo a passo, testados em uma imagem sua, também os que rodam só uma vez ou só quando o mouse está em cima.
 - **Áudio:** ouça cada som e veja-o como uma onda. Mantenha, recorte, silencie ou aplique um fade em um trecho; deixe mais alto ou mais baixo, mais rápido ou mais lento, faça-o dar a volta sem salto, coloque outro som dentro dele ou sobreponha um. Salva como `.ogg` ou `.wav`.
 - **Vídeo:** reproduza cada vídeo quadro a quadro. Mantenha um trecho, corte as bordas, gire, mude o tamanho, a velocidade e o som, aplique um fade ou salve um momento como imagem. Salva como `.webm`.
 - **Idiomas:** a pasta `tl` da sua novel como lista: a sua fala à esquerda, a tradução à direita e o que ainda falta.
+- **Seu romance em números:** palavras, tempo de leitura, escolhas e finais, quem fala quanto e os arquivos que nenhum script cita (no menu do projeto).
+- **Procurar em todos os scripts** (Ctrl + Shift + F): cada lugar aparece em uma lista antes de qualquer mudança, e **Substituir tudo** volta em um só passo com **Desfazer**. Pode procurar só no que se lê e não mexe nas suas traduções.
+- **Os diálogos em um arquivo:** as falas de todos ou de um personagem, como texto ou tabela (`.csv`), para dubladores ou para reler (no menu do projeto).
 - **Gerar jogo:** o que entra no jogo pronto: `build.classify`, `build.archive` e `build.documentation` como listas que você altera e coloca em ordem. Para cada arquivo, mostra para onde ele vai e qual regra decidiu isso. Depois o próprio launcher do Ren'Py cria o jogo.
 - **A sua versão do Ren'Py:** ele lê a versão no projeto ou na sua pasta do Ren'Py e marca, com a linha, o que essa versão ainda não consegue fazer. Por exemplo, `while` funciona na história, mas nunca dentro de uma `screen`, e o Ren'Py 7 usa o Python 2.7.
 - **▶ Executar** inicia a novel com o seu Ren'Py, **Executar daqui** a inicia na linha em que você está, e a verificação do próprio Ren'Py (lint) pode ser pedida na lista de problemas.
@@ -97,7 +100,7 @@ O .exe roda em qualquer pasta em que você o colocar, e você pode movê-lo quan
 | | |
 |---|---|
 | **Lê** | O projeto que você abre, a pasta do Ren'Py que você adiciona (a versão, a documentação e a lista de comandos) e os arquivos que você traz. Quando você pressiona o botão para adicionar uma pasta do Ren'Py, ele procura pastas com "renpy" no nome ao lado do seu projeto, em Documentos, Downloads, Área de Trabalho e na sua própria pasta, e na raiz das suas unidades e em algumas pastas comuns ali (como Games e Program Files). |
-| **Grava** | Os scripts que você altera, os sons, vídeos e imagens que você salva e os arquivos que você traz, dentro do projeto aberto; novos projetos; a própria pasta acima. |
+| **Grava** | Os scripts que você altera, os sons, vídeos e imagens que você salva e os arquivos que você traz, dentro do projeto aberto; o arquivo dos diálogos, onde você escolher; novos projetos; a própria pasta acima. |
 | **Apaga** | Os arquivos que você remove de um projeto vão para a Lixeira, depois de uma pergunta. |
 | **Inicia** | O seu próprio Ren'Py, quando você pressiona **▶ Executar**, pede a verificação do Ren'Py, cria um novo projeto (o Ren'Py cria os menus dele) ou abre o launcher dele. Uma novel é um programa: só execute projetos e modelos de pessoas em quem você confia. |
 | **Recados do aGoldenHub** | Enquanto o app está em execução, ele procura, cerca de duas vezes por segundo, dois pequenos arquivos de recado na própria pasta `Settings`: `quit.txt`, deixado pelo [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) antes de atualizar, desinstalar ou fechar o app, ou por uma segunda cópia deste app quando você escolhe o **Forçar o fechamento** dela, e `raise.txt`, deixado pelo aGoldenHub quando você clica no app lá enquanto ele já está aberto. O app apaga o recado e não lê nada dele. Nada vai para a internet. |

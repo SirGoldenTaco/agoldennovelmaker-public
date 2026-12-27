@@ -70,6 +70,8 @@ const calls = {
   list: async () => proj.list(), text: async (a) => proj.text(a.rel), write: async (a) => proj.write(a.rel, String(a.text), a.mt), rename: async (a) => proj.rename(a.rel, a.name),
   bring: async (a) => { let l = a.paths; if (!l) l = await pick({ title: "Bring files into the project", properties: ["openFile", "multiSelections"] }); return l.length ? proj.bring(l.slice(0, 500), a.dir) : []; },
   drop: async (a) => { await shell.trashItem(proj.full(a.rel)); }, show: async (a) => { shell.showItemInFolder(a.rel ? proj.full(a.rel) : path.join(proj.root, "game")); },
+  /* the dialogue as a file, where the person wants it; Windows itself asks before one is written over */
+  saveText: async (a) => { const e = a.name && /\.csv$/i.test(a.name) ? "csv" : "txt", n = String(a.name || "dialogue").replace(/\.\w+$/, "").replace(/[\\/:*?"<>|\u0000-\u001f]/g, "_").slice(0, 90).trim() || "dialogue", r = await dialog.showSaveDialog(mainWin, { title: require("./i18n-main").t("Save the dialogue"), defaultPath: path.join(app.getPath("documents"), n + "." + e), filters: [{ name: e.toUpperCase(), extensions: [e] }] }); if (r.canceled || !r.filePath) return ""; await fs.promises.writeFile(r.filePath, String(a.text), "utf8"); return r.filePath; },
   popSize: async (a) => pop ? pop.size(a) : 0,
   saveMedia: async (a) => proj.saveMedia(String(a.rel), a.data, a.over === true), keptBack: async (a) => proj.keptBack(String(a.day), String(a.rel)), tree: async () => proj.tree(),
   kept: async () => proj.kept_(), keptText: async (a) => proj.keptText(a.day, a.rel),

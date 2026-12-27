@@ -1,4 +1,4 @@
-<!-- source-sha256: eb5e1870241579b46a4584349cee1854eb941ebe2a9b260716ce1b5d282368e5 -->
+<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,12 +53,15 @@ Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), 
 - **Postacie:** wszyscy utworzeni przez `Character()`: imię, kolor, ich obrazy i miejsca, w których mówią.
 - **Obrazy:** każdy obraz i animacja (`image`), odtwarzane tak, jak się ruszają.
 - **Wartości:** każde `define`, `default` i `persistent` oraz miejsce, gdzie jest używane.
-- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj. Strzałki przesuwają część małymi krokami. **▶** odtwarza ruchy jego części, więc widać, gdzie każda się zatrzyma. Obraz powiększa się i przesuwa tak jak drzewo.
+- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj. Strzałki przesuwają część małymi krokami. **▶** odtwarza ruchy jego części, więc widać, gdzie każda się zatrzyma. Obraz powiększa się i przesuwa tak jak drzewo. Przeciągana część przyciąga się do środka, krawędzi i innych części, a jedno kliknięcie ją wyrównuje. Ctrl + kliknięcie wybiera kilka części, aby je razem przesuwać, wyrównywać i rozmieszczać.
 - **Własne klawisze:** **Ustawienia → Klawisze** pokazuje, co robi każdy klawisz; kliknij, aby go zmienić.
 - **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie, także te, które odtwarzają się tylko raz lub tylko po wskazaniu.
 - **Dźwięk:** posłuchaj każdego dźwięku i zobacz go jako falę. Zostaw, wytnij, wycisz lub ściemnij fragment; zrób go głośniejszym albo cichszym, szybszym albo wolniejszym, zapętl go bez przeskoku, wstaw w niego inny dźwięk lub nałóż inny na wierzch. Zapisuje jako `.ogg` lub `.wav`.
 - **Wideo:** odtwarzaj każde wideo klatka po klatce. Zostaw fragment, obetnij brzegi, obróć je, zmień rozmiar, prędkość i dźwięk, dodaj zanikanie albo zapisz jedną chwilę jako obraz. Zapisuje jako `.webm`.
 - **Języki:** folder `tl` twojej noweli jako lista: twój wiersz po lewej, tłumaczenie po prawej i to, czego jeszcze brakuje.
+- **Twoja powieść w liczbach:** słowa, czas czytania, wybory i zakończenia, kto ile mówi oraz pliki, których nie wymienia żaden skrypt (w menu projektu).
+- **Szukaj we wszystkich skryptach** (Ctrl + Shift + F): każde miejsce jest na liście, zanim cokolwiek się zmieni, a **Zamień wszystko** cofa się jednym krokiem przez **Cofnij**. Może szukać tylko w tym, co się czyta, i nie rusza tłumaczeń.
+- **Dialogi jako plik:** kwestie wszystkich lub jednej postaci, jako tekst lub tabela (`.csv`), dla aktorów głosowych albo do przeczytania (w menu projektu).
 - **Budowanie:** co trafia do gotowej gry: `build.classify`, `build.archive` i `build.documentation` jako listy, które zmieniasz i układasz w kolejności. Dla każdego pliku widać, dokąd trafia i która reguła o tym zdecydowała. Grę tworzy potem własny launcher Ren'Py.
 - **Twoja wersja Ren'Py:** aplikacja odczytuje wersję z projektu lub z twojego folderu Ren'Py i zaznacza, wraz z wierszem, czego ta wersja jeszcze nie potrafi. Na przykład `while` działa w historii, ale nigdy wewnątrz `screen`, a Ren'Py 7 działa na Python 2.7.
 - **▶ Uruchom** uruchamia nowelę w twoim Ren'Py, **Uruchom od tego miejsca** uruchamia ją od wiersza, w którym jesteś, a własne sprawdzanie Ren'Py (lint) można wywołać z listy problemów.
@@ -97,7 +100,7 @@ Plik .exe działa z każdego folderu, w którym go umieścisz, i możesz go w ka
 | | |
 |---|---|
 | **Czyta** | Projekt, który otwierasz, folder Ren'Py, który dodajesz (jego wersję, dokumentację i listę poleceń), oraz pliki, które wczytujesz. Gdy naciśniesz przycisk dodawania folderu Ren'Py, aplikacja szuka folderów z "renpy" w nazwie obok twojego projektu, w Documents, Downloads, Desktop i twoim własnym folderze oraz na najwyższym poziomie twoich dysków i w kilku typowych folderach na nich (takich jak Games i Program Files). |
-| **Zapisuje** | Skrypty, które zmieniasz, dźwięki, wideo i obrazy, które zapisujesz, oraz pliki, które wczytujesz, w otwartym projekcie; nowe projekty; swój własny folder wymieniony wyżej. |
+| **Zapisuje** | Skrypty, które zmieniasz, dźwięki, wideo i obrazy, które zapisujesz, oraz pliki, które wczytujesz, w otwartym projekcie; plik z dialogami tam, gdzie wskażesz; nowe projekty; swój własny folder wymieniony wyżej. |
 | **Usuwa** | Pliki, które usuwasz z projektu, trafiają po pytaniu do Kosza. |
 | **Uruchamia** | Twój własny Ren'Py, gdy naciśniesz **▶ Uruchom**, poprosisz o sprawdzenie Ren'Py, tworzysz nowy projekt (Ren'Py tworzy jego menu) lub otwierasz jego launcher. Nowela to program: uruchamiaj tylko projekty i szablony od osób, którym ufasz. |
 | **Notatki od aGoldenHub** | Gdy aplikacja działa, mniej więcej dwa razy na sekundę szuka dwóch małych plików z notatkami w swoim folderze `Settings`: `quit.txt`, zostawianego przez [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) przed aktualizacją, odinstalowaniem lub zamknięciem aplikacji albo przez drugą kopię tej aplikacji, gdy wybierzesz w niej **Wymuś zamknięcie**, oraz `raise.txt`, zostawianego przez aGoldenHub, gdy klikniesz tam aplikację, która jest już otwarta. Aplikacja usuwa notatkę i nic z niej nie czyta. Nic nie trafia do internetu. |
