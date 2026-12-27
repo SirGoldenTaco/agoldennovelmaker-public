@@ -1,4 +1,4 @@
-<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
+<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -60,8 +60,9 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Video:** her videoyu kare kare oynatın. Bir bölümü tutun, kenarlarını kırpın, döndürün, boyutunu, hızını ve sesini değiştirin, karartarak geçiş ekleyin ya da bir anı resim olarak kaydedin. `.webm` olarak kaydeder.
 - **Diller:** romanınızın `tl` klasörü bir liste olarak: solda sizin satırınız, sağda çevirisi ve hâlâ neyin eksik olduğu.
 - **Sayılarla romanınız:** kelimeler, okuma süresi, seçimler ve sonlar, kimin ne kadar konuştuğu ve hiçbir betikte adı geçmeyen dosyalar (proje menüsünde).
-- **Tüm betiklerde bul** (Ctrl + Shift + F): bir şey değişmeden önce her yer listelenir; **Tümünü değiştir**, **Geri al** ile tek adımda geri alınır. Yalnızca okunan metinde arayabilir ve çevirilerinize dokunmaz.
-- **Diyaloglar dosya olarak:** herkesin ya da tek bir karakterin replikleri, metin veya tablo (`.csv`) olarak; seslendirenler için ya da baştan okumak için (proje menüsünde).
+- **Tüm betiklerde bul** (Ctrl + Shift + F): bir şey değişmeden önce her yer listelenir; **Tümünü değiştir**, **Geri al** ile tek adımda geri alınır. Yalnızca okunan metinde arayabilir ve çevirilerinize dokunmaz. İşaretini kaldırdığınız yerler olduğu gibi kalır.
+- **Diyaloglar dosya olarak:** herkesin ya da tek bir karakterin replikleri, metin veya tablo (`.csv`) olarak; seslendirenler için ya da baştan okumak için (proje menüsünde). Düzeltilmiş tablo betiklere geri alınabilir: önce değişen her satır gösterilir.
+- **Ses denetimi:** hangi satırların ses dosyası var, hangilerinin yok ve hangi dosyalar eksik, karakter karakter (proje menüsünde).
 - **Derleme:** bitmiş oyuna neler girer: `build.classify`, `build.archive` ve `build.documentation`, değiştirip sıraya koyduğunuz listeler olarak. Her dosya için nereye gittiğini ve buna hangi kuralın karar verdiğini gösterir. Ardından oyunu Ren'Py'nin kendi başlatıcısı oluşturur.
 - **Ren'Py sürümünüz:** sürümü projeden ya da Ren'Py klasörünüzden okur ve o sürümün henüz yapamadıklarını satırıyla işaretler. Örneğin `while` hikâyede çalışır ama `screen` içinde asla çalışmaz ve Ren'Py 7, Python 2.7 çalıştırır.
 - **▶ Çalıştır** romanı Ren'Py'nizle başlatır, **Buradan çalıştır** bulunduğunuz satırdan başlatır ve Ren'Py'nin kendi denetimi (lint) sorunlar listesinden istenebilir.

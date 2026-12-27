@@ -1,4 +1,4 @@
-<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
+<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -60,8 +60,9 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 - **Vidéo :** lisez chaque vidéo image par image. Gardez un passage, rognez les bords, faites-la pivoter, changez sa taille, sa vitesse et son son, mettez-la en fondu ou enregistrez un instant comme image. Enregistre en `.webm`.
 - **Langues :** le dossier `tl` de votre roman sous forme de liste : votre ligne à gauche, la traduction à droite, et ce qui manque encore.
 - **Votre roman en chiffres :** mots, temps de lecture, choix et fins, qui parle combien, et les fichiers qu'aucun script ne nomme (dans le menu du projet).
-- **Chercher dans tous les scripts** (Ctrl + Maj + F) : chaque endroit est listé avant tout changement, et **Tout remplacer** s'annule en une seule étape avec **Annuler**. La recherche peut se limiter à ce qui se lit et ne touche pas à vos traductions.
-- **Les dialogues dans un fichier :** les répliques de tout le monde ou d'un personnage, en texte ou en tableau (`.csv`), pour des comédiens de doublage ou pour les relire (dans le menu du projet).
+- **Chercher dans tous les scripts** (Ctrl + Maj + F) : chaque endroit est listé avant tout changement, et **Tout remplacer** s'annule en une seule étape avec **Annuler**. La recherche peut se limiter à ce qui se lit et ne touche pas à vos traductions. Les endroits que vous décochez restent tels quels.
+- **Les dialogues dans un fichier :** les répliques de tout le monde ou d'un personnage, en texte ou en tableau (`.csv`), pour des comédiens de doublage ou pour les relire (dans le menu du projet). Un tableau corrigé peut revenir dans les scripts : chaque réplique modifiée est montrée d'abord.
+- **Vérification des voix :** quelles répliques ont un fichier de voix, lesquelles n'en ont pas et quels fichiers manquent, personnage par personnage (dans le menu du projet).
 - **Générer :** ce qui entre dans le jeu terminé : `build.classify`, `build.archive` et `build.documentation` sous forme de listes que vous modifiez et ordonnez. Pour chaque fichier, elle montre où il va et quelle règle en a décidé. Le lanceur de Ren'Py crée ensuite le jeu.
 - **Votre version de Ren'Py :** elle lit la version dans le projet ou dans votre dossier Ren'Py et signale, avec la ligne, ce que cette version ne peut pas encore faire. Par exemple, `while` fonctionne dans l'histoire mais jamais dans un `screen`, et Ren'Py 7 exécute Python 2.7.
 - **▶ Lancer** démarre le roman avec votre Ren'Py, **Lancer à partir d'ici** le démarre à la ligne où vous êtes, et la propre vérification de Ren'Py (lint) peut être demandée depuis la liste des problèmes.

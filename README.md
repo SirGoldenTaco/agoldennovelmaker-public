@@ -57,8 +57,9 @@ Then open a project you already have (the folder that has a folder `game` in it)
 - **Video:** play every video picture by picture. Keep a part, cut off the edges, turn it, change its size, speed and sound, fade it, or save one moment as a picture. Saves as `.webm`.
 - **Languages:** your novel's `tl` folder as a list: your line on the left, the translation on the right, and what is still missing.
 - **Your novel in numbers:** words, reading time, choices and endings, who speaks how much, and the files no script names (in the **Project** menu).
-- **Find in all scripts** (Ctrl + Shift + F): every place is listed before anything changes, and **Replace all** is one step back with **Undo**. It can look only at what is read, and leaves your translations alone.
-- **The dialogue as a file:** everyone's lines or one character's, as text or as a table (`.csv`), for voice actors or to read it through (in the **Project** menu).
+- **Find in all scripts** (Ctrl + Shift + F): every place is listed before anything changes, and **Replace all** is one step back with **Undo**. It can look only at what is read, and leaves your translations alone. Places you untick stay as they are.
+- **The dialogue as a file:** everyone's lines or one character's, as text or as a table (`.csv`), for voice actors or to read it through (in the **Project** menu). A corrected table can go back into the scripts: every changed line is shown first.
+- **Voice check:** which lines have a voice file, which don't, and which files are missing, character by character (in the **Project** menu).
 - **Build:** what goes into the finished game: `build.classify`, `build.archive` and `build.documentation` as lists you change and put in order. For every file it shows where it goes and which rule decided that. Ren'Py's own launcher then makes the game.
 - **Your version of Ren'Py:** it reads the version from the project or from your Ren'Py folder and marks what that version can't do yet, with the line. For example, `while` works in the story but never inside a `screen`, and Ren'Py 7 runs Python 2.7.
 - **▶ Run** starts the novel with your Ren'Py, **Run from here** starts it at the line you are on, and Ren'Py's own check (lint) can be asked from the list of problems.
@@ -96,7 +97,7 @@ The .exe runs from any folder you put it in, and you can move it any time.
 
 | | |
 |---|---|
-| **Reads** | The project you open, the Ren'Py folder you add (its version, its documentation and its list of commands), and files you bring in. When you press the button to add a Ren'Py folder, it looks for folders with "renpy" in their name beside your project, in Documents, Downloads, Desktop and your own folder, and at the top of your drives and a few usual folders there (such as Games and Program Files). |
+| **Reads** | The project you open, the Ren'Py folder you add (its version, its documentation and its list of commands), and files you bring in, a corrected dialogue table included. When you press the button to add a Ren'Py folder, it looks for folders with "renpy" in their name beside your project, in Documents, Downloads, Desktop and your own folder, and at the top of your drives and a few usual folders there (such as Games and Program Files). |
 | **Writes** | Scripts you change, sounds, videos and pictures you save, and files you bring in, inside the open project; the dialogue file, where you choose; new projects; its own folder above. |
 | **Deletes** | Files you remove from a project go to the Recycle Bin, after a question. |
 | **Starts** | Your own Ren'Py, when you press **▶ Run**, ask for Ren'Py's check, make a new project (Ren'Py makes its menus) or open its launcher. A novel is a program: only run projects and templates from people you trust. |

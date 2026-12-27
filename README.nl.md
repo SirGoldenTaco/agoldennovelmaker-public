@@ -1,4 +1,4 @@
-<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
+<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -60,8 +60,9 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 - **Video:** speel elke video beeld voor beeld af. Behoud een deel, snijd de randen af, draai hem, verander het formaat, de snelheid en het geluid, laat hem vervagen, of bewaar één moment als afbeelding. Slaat op als `.webm`.
 - **Talen:** de map `tl` van je novel als lijst: links jouw regel, rechts de vertaling, en wat er nog ontbreekt.
 - **Je roman in cijfers:** woorden, leestijd, keuzes en eindes, wie hoeveel spreekt, en de bestanden die geen script noemt (in het menu van het project).
-- **Zoeken in alle scripts** (Ctrl + Shift + F): elke plek staat in een lijst voordat er iets verandert, en **Alles vervangen** is met **Ongedaan maken** één stap terug. Het kan alleen zoeken in wat gelezen wordt en laat je vertalingen met rust.
-- **De dialoog als bestand:** de regels van iedereen of van één personage, als tekst of als tabel (`.csv`), voor stemacteurs of om het na te lezen (in het menu van het project).
+- **Zoeken in alle scripts** (Ctrl + Shift + F): elke plek staat in een lijst voordat er iets verandert, en **Alles vervangen** is met **Ongedaan maken** één stap terug. Het kan alleen zoeken in wat gelezen wordt en laat je vertalingen met rust. Plekken die je uitvinkt blijven zoals ze zijn.
+- **De dialoog als bestand:** de regels van iedereen of van één personage, als tekst of als tabel (`.csv`), voor stemacteurs of om het na te lezen (in het menu van het project). Een verbeterde tabel kan terug in de scripts: eerst zie je elke gewijzigde regel.
+- **Stemmen nakijken:** welke regels een stembestand hebben, welke niet en welke bestanden ontbreken, per personage (in het menu van het project).
 - **Bouwen:** wat er in de afgewerkte game komt: `build.classify`, `build.archive` en `build.documentation` als lijsten die je wijzigt en op volgorde zet. Bij elk bestand zie je waar het heen gaat en welke regel dat heeft bepaald. Daarna maakt de eigen launcher van Ren'Py de game.
 - **Jouw versie van Ren'Py:** hij leest de versie uit het project of uit je Ren'Py-map en markeert, met de regel, wat die versie nog niet kan. `while` werkt bijvoorbeeld in het verhaal maar nooit binnen een `screen`, en Ren'Py 7 draait Python 2.7.
 - **▶ Starten** start de novel met jouw Ren'Py, **Vanaf hier starten** start hem bij de regel waar je bent, en de eigen controle van Ren'Py (lint) kun je vanuit de lijst met problemen vragen.

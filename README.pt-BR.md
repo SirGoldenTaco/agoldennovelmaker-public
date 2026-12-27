@@ -1,4 +1,4 @@
-<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
+<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -60,8 +60,9 @@ Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentr
 - **Vídeo:** reproduza cada vídeo quadro a quadro. Mantenha um trecho, corte as bordas, gire, mude o tamanho, a velocidade e o som, aplique um fade ou salve um momento como imagem. Salva como `.webm`.
 - **Idiomas:** a pasta `tl` da sua novel como lista: a sua fala à esquerda, a tradução à direita e o que ainda falta.
 - **Seu romance em números:** palavras, tempo de leitura, escolhas e finais, quem fala quanto e os arquivos que nenhum script cita (no menu do projeto).
-- **Procurar em todos os scripts** (Ctrl + Shift + F): cada lugar aparece em uma lista antes de qualquer mudança, e **Substituir tudo** volta em um só passo com **Desfazer**. Pode procurar só no que se lê e não mexe nas suas traduções.
-- **Os diálogos em um arquivo:** as falas de todos ou de um personagem, como texto ou tabela (`.csv`), para dubladores ou para reler (no menu do projeto).
+- **Procurar em todos os scripts** (Ctrl + Shift + F): cada lugar aparece em uma lista antes de qualquer mudança, e **Substituir tudo** volta em um só passo com **Desfazer**. Pode procurar só no que se lê e não mexe nas suas traduções. Os lugares que você desmarcar ficam como estão.
+- **Os diálogos em um arquivo:** as falas de todos ou de um personagem, como texto ou tabela (`.csv`), para dubladores ou para reler (no menu do projeto). Uma tabela corrigida pode voltar para os scripts: antes, cada fala mudada é mostrada.
+- **Verificação de vozes:** quais falas têm arquivo de voz, quais não têm e quais arquivos estão ausentes, personagem por personagem (no menu do projeto).
 - **Gerar jogo:** o que entra no jogo pronto: `build.classify`, `build.archive` e `build.documentation` como listas que você altera e coloca em ordem. Para cada arquivo, mostra para onde ele vai e qual regra decidiu isso. Depois o próprio launcher do Ren'Py cria o jogo.
 - **A sua versão do Ren'Py:** ele lê a versão no projeto ou na sua pasta do Ren'Py e marca, com a linha, o que essa versão ainda não consegue fazer. Por exemplo, `while` funciona na história, mas nunca dentro de uma `screen`, e o Ren'Py 7 usa o Python 2.7.
 - **▶ Executar** inicia a novel com o seu Ren'Py, **Executar daqui** a inicia na linha em que você está, e a verificação do próprio Ren'Py (lint) pode ser pedida na lista de problemas.

@@ -1,4 +1,4 @@
-<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
+<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -60,8 +60,9 @@ Después abre un proyecto que ya tengas (la carpeta que tiene dentro una carpeta
 - **Vídeo:** reproduce cada vídeo fotograma a fotograma. Conserva una parte, recorta los bordes, gíralo, cambia su tamaño, velocidad y sonido, fúndelo o guarda un momento como imagen. Guarda como `.webm`.
 - **Idiomas:** la carpeta `tl` de tu novela como lista: tu línea a la izquierda, la traducción a la derecha, y lo que aún falta.
 - **Tu novela en cifras:** palabras, tiempo de lectura, opciones y finales, quién habla cuánto y los archivos que ningún script nombra (en el menú del proyecto).
-- **Buscar en todos los scripts** (Ctrl + Mayús + F): cada lugar aparece en una lista antes de que cambie nada, y **Reemplazar todo** se deshace en un solo paso con **Deshacer**. Puede buscar solo en lo que se lee y no toca tus traducciones.
-- **El diálogo como archivo:** las líneas de todos o de un personaje, como texto o como tabla (`.csv`), para actores de voz o para repasarlo (en el menú del proyecto).
+- **Buscar en todos los scripts** (Ctrl + Mayús + F): cada lugar aparece en una lista antes de que cambie nada, y **Reemplazar todo** se deshace en un solo paso con **Deshacer**. Puede buscar solo en lo que se lee y no toca tus traducciones. Los lugares que desmarques quedan como están.
+- **El diálogo como archivo:** las líneas de todos o de un personaje, como texto o como tabla (`.csv`), para actores de voz o para repasarlo (en el menú del proyecto). Una tabla corregida puede volver a los scripts: antes se muestra cada línea cambiada.
+- **Revisión de voces:** qué líneas tienen archivo de voz, cuáles no y qué archivos faltan, personaje por personaje (en el menú del proyecto).
 - **Crear juego:** lo que entra en el juego terminado: `build.classify`, `build.archive` y `build.documentation` como listas que cambias y ordenas. Para cada archivo muestra a dónde va y qué regla lo decidió. Después el propio lanzador de Ren'Py crea el juego.
 - **Tu versión de Ren'Py:** lee la versión del proyecto o de tu carpeta de Ren'Py y marca, con la línea, lo que esa versión todavía no puede hacer. Por ejemplo, `while` funciona en la historia pero nunca dentro de un `screen`, y Ren'Py 7 usa Python 2.7.
 - **▶ Ejecutar** inicia la novela con tu Ren'Py, **Ejecutar desde aquí** la inicia en la línea en la que estás, y la comprobación propia de Ren'Py (lint) se puede pedir desde la lista de problemas.

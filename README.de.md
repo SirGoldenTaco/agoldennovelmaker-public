@@ -1,4 +1,4 @@
-<!-- source-sha256: a98fcc76780b0d1b91f9138140bcbb53207b6a815872eafcf5c733d54de59727 -->
+<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -60,8 +60,9 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 - **Video:** Spiele jedes Video Bild für Bild ab. Behalte einen Teil, schneide die Ränder ab, drehe es, ändere Größe, Tempo und Ton, blende es, oder speichere einen Moment als Bild. Speichert als `.webm`.
 - **Sprachen:** der Ordner `tl` deiner Novel als Liste: links deine Zeile, rechts die Übersetzung und was noch fehlt.
 - **Dein Roman in Zahlen:** Wörter, Lesezeit, Auswahlen und Enden, wer wie viel spricht, und die Dateien, die kein Skript nennt (im Menü des Projekts).
-- **In allen Skripten suchen** (Strg + Umschalt + F): Jede Stelle steht in einer Liste, bevor sich etwas ändert, und **Alle ersetzen** ist mit **Rückgängig** ein einziger Schritt zurück. Es kann nur in dem suchen, was gelesen wird, und lässt deine Übersetzungen unberührt.
-- **Der Dialog als Datei:** die Zeilen von allen oder von einer Figur, als Text oder als Tabelle (`.csv`), für Sprecher oder zum Durchlesen (im Menü des Projekts).
+- **In allen Skripten suchen** (Strg + Umschalt + F): Jede Stelle steht in einer Liste, bevor sich etwas ändert, und **Alle ersetzen** ist mit **Rückgängig** ein einziger Schritt zurück. Es kann nur in dem suchen, was gelesen wird, und lässt deine Übersetzungen unberührt. Stellen ohne Häkchen bleiben, wie sie sind.
+- **Der Dialog als Datei:** die Zeilen von allen oder von einer Figur, als Text oder als Tabelle (`.csv`), für Sprecher oder zum Durchlesen (im Menü des Projekts). Eine korrigierte Tabelle kann zurück in die Skripte: Vorher wird jede geänderte Zeile gezeigt.
+- **Stimmen prüfen:** welche Zeilen eine Stimmdatei haben, welche nicht und welche Dateien fehlen, Figur für Figur (im Menü des Projekts).
 - **Erstellen:** was ins fertige Spiel kommt: `build.classify`, `build.archive` und `build.documentation` als Listen, die du änderst und ordnest. Bei jeder Datei zeigt es, wohin sie geht und welche Regel das entschieden hat. Das Spiel macht dann der eigene Launcher von Ren'Py.
 - **Deine Ren'Py-Version:** Die App liest die Version aus dem Projekt oder aus deinem Ren'Py-Ordner und markiert samt Zeile, was diese Version noch nicht kann. Zum Beispiel funktioniert `while` in der Geschichte, aber nie in einem `screen`, und Ren'Py 7 läuft mit Python 2.7.
 - **▶ Starten** startet die Novel mit deinem Ren'Py, **Ab hier starten** startet sie bei der Zeile, in der du bist, und die eigene Prüfung von Ren'Py (lint) lässt sich aus der Liste der Probleme aufrufen.
