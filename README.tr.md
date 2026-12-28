@@ -1,4 +1,4 @@
-<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
+<!-- source-sha256: 1bd536c392064d3345e3816b54817a579acacba7d07bb6fb38ee128373eedccf -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,9 +53,9 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Karakterler:** `Character()` ile oluşturulan herkes: adı, rengi, resimleri ve nerede konuştuğu.
 - **Resimler:** her resim ve animasyon (`image`), hareket ettiği gibi oynatılır.
 - **Değerler:** her `define`, `default` ve `persistent` ve nerede kullanıldığı.
-- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz. Resim de ağaç gibi yakınlaştırılır ve sürüklenir. Sürüklenen parça ortaya, kenarlara ve diğer parçalara yapışır; tek tıkla da hizalanır. Ctrl + tıklama birden çok parça seçer; birlikte taşıyın, hizalayın ve aralayın.
+- **Ekranlar:** `screen` menüleri, oyununuzun kendi görünümüyle çizilir: `gui.rpy` dosyasının yazı tipleri, boyutları ve renkleri ile `gui` klasöründeki düğme ve çerçeve resimleri. Bir parçayı sürükleyin, ayarlarını değiştirin ya da yeni bir tane ekleyin. **Şöyle göster** ekrandaki her `if` durumunu dener ve **Ayrı pencere** burada da çalışır. Ok tuşları bir parçayı küçük adımlarla taşır. **▶** parçaların hareketlerini oynatır, böylece her birinin nerede durduğunu görürsünüz. Resim de ağaç gibi yakınlaştırılır ve sürüklenir. Sürüklenen parça ortaya, kenarlara ve diğer parçalara yapışır; tek tıkla da hizalanır. Ctrl + tıklama birden çok parça seçer; birlikte taşıyın, hizalayın ve aralayın. Bir parçaya tıklayıp kullandığı `gui.rpy` renklerini, yazı tipini ve boyutunu gör ve hemen orada değiştir. Shift'i basılı tutup bir düğmenin üzerine gelerek fare altındaki resmini, renklerini, ipucunu ve hareketini gör.
 - **Kendi tuşlarınız:** **Ayarlar → Tuşlar** her tuşun ne yaptığını gösterir; değiştirmek için tıklayın.
-- **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir; yalnızca bir kez ya da yalnızca üzerine gelindiğinde çalışanlar da.
+- **Dönüşümler:** adım adım hareketler, kendi resimlerinizden biri üzerinde denenir; yalnızca bir kez ya da yalnızca üzerine gelindiğinde çalışanlar da. **Normal**, **On show** ve **On hide** ayrı ayrı oynatılır ve düzenlenir; eksik olanı tek tık ekler.
 - **Ses:** her sesi dinleyin ve dalga olarak görün. Bir bölümü tutun, kesip çıkarın, susturun ya da yavaşça kısın; sesi yükseltin ya da alçaltın, hızlandırın ya da yavaşlatın, sıçrama olmadan döngüye alın, içine başka bir ses koyun ya da üstüne bir tane bindirin. `.ogg` ya da `.wav` olarak kaydeder.
 - **Video:** her videoyu kare kare oynatın. Bir bölümü tutun, kenarlarını kırpın, döndürün, boyutunu, hızını ve sesini değiştirin, karartarak geçiş ekleyin ya da bir anı resim olarak kaydedin. `.webm` olarak kaydeder.
 - **Diller:** romanınızın `tl` klasörü bir liste olarak: solda sizin satırınız, sağda çevirisi ve hâlâ neyin eksik olduğu.

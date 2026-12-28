@@ -1,4 +1,4 @@
-<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
+<!-- source-sha256: 1bd536c392064d3345e3816b54817a579acacba7d07bb6fb38ee128373eedccf -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,9 +53,9 @@ Después abre un proyecto que ya tengas (la carpeta que tiene dentro una carpeta
 - **Personajes:** todos los creados con `Character()`: nombre, color, sus imágenes y dónde hablan.
 - **Imágenes:** cada imagen y animación (`image`), reproducida tal como se mueve.
 - **Valores:** cada `define`, `default` y `persistent`, y dónde se usa.
-- **Pantallas:** los menús `screen` dibujados con el aspecto propio de tu juego: las fuentes, tamaños y colores de `gui.rpy`, y las imágenes de botones y marcos de su carpeta `gui`. Arrastra un elemento, cambia sus ajustes o añade uno. **Mostrarla como** prueba cada `if` de la pantalla, y **Abrir aparte** también funciona aquí. Las flechas del teclado mueven un elemento en pasos pequeños. **▶** reproduce los movimientos de sus elementos, para ver dónde acaba cada uno. La imagen se amplía y se arrastra como el árbol. Una parte arrastrada se ajusta al centro, a los bordes y a las otras partes, y un clic la alinea. Ctrl + clic elige varias partes para moverlas, alinearlas y repartirlas juntas.
+- **Pantallas:** los menús `screen` dibujados con el aspecto propio de tu juego: las fuentes, tamaños y colores de `gui.rpy`, y las imágenes de botones y marcos de su carpeta `gui`. Arrastra un elemento, cambia sus ajustes o añade uno. **Mostrarla como** prueba cada `if` de la pantalla, y **Abrir aparte** también funciona aquí. Las flechas del teclado mueven un elemento en pasos pequeños. **▶** reproduce los movimientos de sus elementos, para ver dónde acaba cada uno. La imagen se amplía y se arrastra como el árbol. Una parte arrastrada se ajusta al centro, a los bordes y a las otras partes, y un clic la alinea. Ctrl + clic elige varias partes para moverlas, alinearlas y repartirlas juntas. Haz clic en una parte para ver los colores, la fuente y el tamaño de `gui.rpy` que usa, y cámbialos ahí mismo. Mantén Mayús y señala un botón para ver su imagen, colores, texto de ayuda y movimiento al pasar el ratón.
 - **Tus propias teclas:** **Ajustes → Teclas** muestra qué hace cada tecla; haz clic en una para cambiarla.
-- **Transformaciones:** movimientos, paso a paso, probados en una imagen tuya, también los que se ejecutan una sola vez o solo al pasar el ratón por encima.
+- **Transformaciones:** movimientos, paso a paso, probados en una imagen tuya, también los que se ejecutan una sola vez o solo al pasar el ratón por encima. **Normal**, **On show** y **On hide** se reproducen y editan por separado, y un clic añade el que falta.
 - **Audio:** escucha cada sonido y velo como una onda. Conserva, recorta, silencia o funde una parte; hazlo más fuerte o más suave, más rápido o más lento, haz que dé la vuelta sin salto, mete otro sonido dentro o ponle uno encima. Guarda como `.ogg` o `.wav`.
 - **Vídeo:** reproduce cada vídeo fotograma a fotograma. Conserva una parte, recorta los bordes, gíralo, cambia su tamaño, velocidad y sonido, fúndelo o guarda un momento como imagen. Guarda como `.webm`.
 - **Idiomas:** la carpeta `tl` de tu novela como lista: tu línea a la izquierda, la traducción a la derecha, y lo que aún falta.

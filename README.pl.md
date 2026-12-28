@@ -1,4 +1,4 @@
-<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
+<!-- source-sha256: 1bd536c392064d3345e3816b54817a579acacba7d07bb6fb38ee128373eedccf -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,9 +53,9 @@ Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), 
 - **Postacie:** wszyscy utworzeni przez `Character()`: imię, kolor, ich obrazy i miejsca, w których mówią.
 - **Obrazy:** każdy obraz i animacja (`image`), odtwarzane tak, jak się ruszają.
 - **Wartości:** każde `define`, `default` i `persistent` oraz miejsce, gdzie jest używane.
-- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj. Strzałki przesuwają część małymi krokami. **▶** odtwarza ruchy jego części, więc widać, gdzie każda się zatrzyma. Obraz powiększa się i przesuwa tak jak drzewo. Przeciągana część przyciąga się do środka, krawędzi i innych części, a jedno kliknięcie ją wyrównuje. Ctrl + kliknięcie wybiera kilka części, aby je razem przesuwać, wyrównywać i rozmieszczać.
+- **Ekrany:** menu `screen` rysowane w wyglądzie twojej gry: czcionki, rozmiary i kolory z `gui.rpy` oraz obrazy przycisków i ramek z jej folderu `gui`. Przeciągnij część, zmień jej ustawienia albo dodaj nową. **Pokaż jako** sprawdza każdy `if` ekranu, a **Osobne okno** działa też tutaj. Strzałki przesuwają część małymi krokami. **▶** odtwarza ruchy jego części, więc widać, gdzie każda się zatrzyma. Obraz powiększa się i przesuwa tak jak drzewo. Przeciągana część przyciąga się do środka, krawędzi i innych części, a jedno kliknięcie ją wyrównuje. Ctrl + kliknięcie wybiera kilka części, aby je razem przesuwać, wyrównywać i rozmieszczać. Kliknij część, aby zobaczyć używane przez nią kolory, czcionkę i rozmiar z `gui.rpy`, i zmień je od razu tam. Przytrzymaj Shift i wskaż przycisk, aby zobaczyć jego obraz, kolory, podpowiedź i ruch pod myszą.
 - **Własne klawisze:** **Ustawienia → Klawisze** pokazuje, co robi każdy klawisz; kliknij, aby go zmienić.
-- **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie, także te, które odtwarzają się tylko raz lub tylko po wskazaniu.
+- **Transformacje:** ruchy, krok po kroku, wypróbowane na twoim obrazie, także te, które odtwarzają się tylko raz lub tylko po wskazaniu. **Zwykłe**, **On show** i **On hide** odtwarza się i edytuje osobno, a jedno kliknięcie dodaje brakującą część.
 - **Dźwięk:** posłuchaj każdego dźwięku i zobacz go jako falę. Zostaw, wytnij, wycisz lub ściemnij fragment; zrób go głośniejszym albo cichszym, szybszym albo wolniejszym, zapętl go bez przeskoku, wstaw w niego inny dźwięk lub nałóż inny na wierzch. Zapisuje jako `.ogg` lub `.wav`.
 - **Wideo:** odtwarzaj każde wideo klatka po klatce. Zostaw fragment, obetnij brzegi, obróć je, zmień rozmiar, prędkość i dźwięk, dodaj zanikanie albo zapisz jedną chwilę jako obraz. Zapisuje jako `.webm`.
 - **Języki:** folder `tl` twojej noweli jako lista: twój wiersz po lewej, tłumaczenie po prawej i to, czego jeszcze brakuje.

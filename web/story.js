@@ -65,7 +65,10 @@ S.START = { xpos: 0, ypos: 0, xanchor: 0, yanchor: 0, xoffset: 0, yoffset: 0, zo
 /* Ren'Py's own places */
 const f = (v) => new S.F(v), P = (x, y) => ({ xpos: f(x), xanchor: f(x), ypos: f(y), yanchor: f(y) });
 S.OWN = { "default": P(.5, 1), left: P(0, 1), right: P(1, 1), center: P(.5, 1), truecenter: P(.5, .5), topleft: P(0, 0), topright: P(1, 0), top: P(.5, 0), offscreenleft: { xpos: f(0), xanchor: f(1), ypos: f(1), yanchor: f(1) }, offscreenright: { xpos: f(1), xanchor: f(0), ypos: f(1), yanchor: f(1) }, reset: Object.assign({}, S.START) };
-/* plays the lines of a movement up to second t. Gives back { t: seconds left over, pic, busy }. env: values of its settings; ctx: { find(name) } */
+/* does something in these lines answer to a moment (on show, on hide …)? */
+const answers = (lines, ctx, d) => lines.some((n) => { if (n.k === "on") return true; if (n.block && n.block.length && answers(n.block, ctx, d)) return true; const tr = n.k === "child" && (d || 0) < 8 && ctx.find && ctx.find((R.args(n.arg || "") || {}).fn || n.arg, n.arg); return !!tr && answers(tr.lines, ctx, (d || 0) + 1); });
+/* ev: nothing or "show": as it comes in. "=": only the lines outside every on. "hide", "=show" …: that moment by itself, with everything before it done.
+   plays the lines of a movement up to second t. Gives back { t: seconds left over, pic, busy }. env: values of its settings; ctx: { find(name) } */
 S.play = function (lines, t, st, env, ctx, ev) {
   ctx = ctx || {}; const num = (e, d) => { const v = S.raw(S.val(e, env)); return typeof v === "number" ? v : d; }; let used = 0, i = 0, r;
   const run1 = (n, t) => { switch (n.k) {
@@ -78,8 +81,15 @@ S.play = function (lines, t, st, env, ctx, ev) {
       case "block": case "contains": { if (!n.block.length) return 0; const q = S.play(n.block, t, st, env, ctx, ev); return q.busy ? Infinity : t - q.t; }
       case "time": return Math.max(0, num(n.arg, 0) - used); }
     return 0; };
-  const ons = lines.filter((n) => n.k === "on");
-  if (ons.length) { const g = (e) => ons.find((n) => n.arg.split(",").map((x) => x.trim()).includes(e)); const n = g(ev || "show") || (ev === "hide" ? null : g("appear") || g("start") || g("default") || g("idle")); for (const x of lines) if (x.k === "set") run1(x, 0); if (!n) return { t, busy: false }; const q = S.play(n.block, t, st, env, ctx, ev); if (q.busy || ev === "hide") return q; const d = g("default") || (/^(show|replace|start|update|appear)?$/.test(ev || "") ? g("idle") : null); return d && d !== n ? S.play(d.block, q.t, st, env, ctx, ev) : q; }
+  const at = lines.findIndex((n) => n.k === "on"), one = !!ev && ev !== "show" && ev !== "=";
+  /* like Ren'Py: the lines before the first on are played, then on takes over and never gives back. Behind lines that take time the show has passed */
+  if (at >= 0) { const pre = lines.slice(0, at), ons = []; for (let k = at; lines[k] && lines[k].k === "on"; k++) ons.push(lines[k]); if (ev === "=") return S.play(pre, t, st, env, ctx, ev);
+    const e = (ev || "show").replace(/^=/, ""), has = (w) => ons.filter((n) => n.arg.split(",").map((x) => x.trim()).includes(w)).pop(), g = (w) => { for (let k = w; k; k = k.includes("_") ? k.slice(k.indexOf("_") + 1) : "") { const n = has(k); if (n) return n; } return null; }; let n, left = t;
+    if (one) { if (pre.length) S.play(pre, 1e6, st, env, ctx); n = g(e); } else { if (pre.length) { const q = S.play(pre, t, st, env, ctx, ev); if (q.busy) return q; left = q.t; } n = left < t ? g("start") : g(e) || g("appear") || g("start") || g("default") || g("idle"); }
+    if (!n) return { t: left, busy: false }; const q = S.play(n.block, left, st, env, ctx); if (q.busy || /^(hide|replaced|default)$/.test(e)) return q; const d = g("default") || (/^(show|replace|start|update|appear)$/.test(e) ? g("idle") : null); return d && d !== n ? S.play(d.block, q.t, st, env, ctx) : q; }
+  /* a moment by itself: what doesn't answer to it is done already */
+  if (one && !answers(lines, ctx)) { S.play(lines, 1e6, st, env, ctx); return { t, busy: false }; }
+  if (one && lines.length > 1) { let least = t, busy = false; for (const n of lines) { if (n.k === "repeat" || (n.k === "choice" && lines.find((x) => x.k === "choice") !== n)) continue; const q = S.play([n], t, st, env, ctx, ev); busy = busy || q.busy; least = Math.min(least, q.t); } return { t: busy ? 0 : least, busy }; }
   let guard = 0;
   while (i < lines.length) { const n = lines[i]; if (++guard > 4000) return { t: 0, busy: true };
     if (n.k === "repeat") { const T = used, times = n.arg ? num(n.arg, 1) : Infinity; if (T <= 0) return { t, busy: false }; const loops = Math.min(times - 1, Math.floor(t / T)); if (loops >= times - 1 && t >= T * (times - 1)) { t -= T * (times - 1); i++; if (times > 1) return replay(lines, t, st, env, ctx, ev, i); return { t, busy: false }; } const rest = lines.slice(0, i), q = S.play(rest, t - loops * T, st, env, ctx, ev); return { t: 0, busy: true, q }; }

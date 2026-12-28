@@ -1,4 +1,4 @@
-<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
+<!-- source-sha256: 1bd536c392064d3345e3816b54817a579acacba7d07bb6fb38ee128373eedccf -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -53,9 +53,9 @@ Poi apri un progetto che hai già (la cartella che contiene una cartella `game`)
 - **Personaggi:** tutti quelli creati con `Character()`: nome, colore, le loro immagini e dove parlano.
 - **Immagini:** ogni immagine e animazione (`image`), riprodotta come si muove.
 - **Valori:** ogni `define`, `default` e `persistent`, e dove è usato.
-- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno. L'immagine si ingrandisce e si trascina come l'albero. Un elemento trascinato si aggancia al centro, ai bordi e agli altri elementi, e un clic lo allinea. Ctrl + clic sceglie più elementi, per spostarli, allinearli e distanziarli insieme.
+- **Schermate:** i menu `screen` disegnati con l'aspetto del tuo gioco: i font, le dimensioni e i colori di `gui.rpy`, e le immagini di pulsanti e cornici della sua cartella `gui`. Trascina un elemento, cambia le sue impostazioni o aggiungine uno. **Mostrala come** prova ogni `if` della schermata, e anche qui funziona **Stacca**. Le frecce della tastiera spostano un elemento a piccoli passi. **▶** riproduce i movimenti dei suoi elementi, così vedi dove finisce ognuno. L'immagine si ingrandisce e si trascina come l'albero. Un elemento trascinato si aggancia al centro, ai bordi e agli altri elementi, e un clic lo allinea. Ctrl + clic sceglie più elementi, per spostarli, allinearli e distanziarli insieme. Fai clic su una parte per vedere i colori, il carattere e la dimensione di `gui.rpy` che usa, e cambiali lì. Tieni premuto Maiusc e punta un pulsante per vederne immagine, colori, suggerimento e movimento sotto il mouse.
 - **I tuoi tasti:** **Impostazioni → Tasti** mostra che cosa fa ogni tasto; clicca per cambiarlo.
-- **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine, anche quelli che vengono eseguiti una volta sola o solo quando ci si passa sopra col puntatore.
+- **Trasformazioni:** movimenti, passo per passo, provati su una tua immagine, anche quelli che vengono eseguiti una volta sola o solo quando ci si passa sopra col puntatore. **Normale**, **On show** e **On hide** si riproducono e si modificano a parte, e un clic aggiunge quello che manca.
 - **Audio:** ascolta ogni suono e guardalo come un'onda. Tieni, taglia via, silenzia o sfuma una parte; rendilo più forte o più piano, più veloce o più lento, fallo girare senza salti, mettici dentro un altro suono o sovrapponine uno. Salva come `.ogg` o `.wav`.
 - **Video:** riproduci ogni video fotogramma per fotogramma. Tieni una parte, taglia i bordi, giralo, cambia dimensioni, velocità e audio, sfumalo o salva un momento come immagine. Salva come `.webm`.
 - **Lingue:** la cartella `tl` del tuo romanzo come elenco: la tua riga a sinistra, la traduzione a destra, e ciò che manca ancora.
