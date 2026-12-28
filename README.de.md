@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ Die .exe läuft aus jedem Ordner, in den du sie legst, und du kannst sie jederze
 | **Löscht** | Dateien, die du aus einem Projekt entfernst, kommen nach einer Frage in den Papierkorb. |
 | **Startet** | Dein eigenes Ren'Py, wenn du **▶ Starten** drückst, um Ren'Pys Prüfung bittest, ein neues Projekt erstellst (Ren'Py macht seine Menüs) oder seinen Launcher öffnest. Eine Novel ist ein Programm: Starte nur Projekte und Vorlagen von Leuten, denen du vertraust. |
 | **Notizen von aGoldenHub** | Während die App läuft, sucht sie etwa zweimal pro Sekunde nach zwei kleinen Notizdateien in ihrem eigenen Ordner `Settings`: `quit.txt`, hinterlassen von [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public), bevor er die App aktualisiert, deinstalliert oder schließt, oder von einer zweiten Kopie dieser App, wenn du deren **Zwangsschließen** wählst, und `raise.txt`, hinterlassen von aGoldenHub, wenn du dort auf die App klickst, während sie schon offen ist. Die App löscht die Notiz und liest nichts daraus. Nichts geht online. |
+| **Startmenü-Eintrag** | Windows bekommt einen für die App, wenn sie zum ersten Mal eine Meldung zeigt. Bei jedem Start prüft die App, ob dieser Eintrag (und eine an die Taskleiste angeheftete Kopie) die `.exe` öffnet, die Sie behalten, damit Symbol und Eintrag auch nach einem Update funktionieren. Sonst wird im Startmenü nichts angefasst. |
 | **Änderungen an Windows** | Nur wenn du *Mit Windows starten* einschaltest: ein Eintrag in der Autostartliste deines Benutzers, der beim Ausschalten entfernt wird. |
 | **Administratorrechte** | Nicht nötig. Die einzige Ausnahme ist **Zwangsschließen**, siehe unten. |
 

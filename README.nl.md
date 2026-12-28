@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ De .exe draait vanuit elke map waarin je hem zet, en je kunt hem op elk moment v
 | **Verwijdert** | Bestanden die je uit een project verwijdert, gaan na een vraag naar de Prullenbak. |
 | **Start** | Je eigen Ren'Py, wanneer je op **▶ Starten** drukt, om de controle van Ren'Py vraagt, een nieuw project maakt (Ren'Py maakt de menu's ervan) of de launcher opent. Een novel is een programma: start alleen projecten en sjablonen van mensen die je vertrouwt. |
 | **Briefjes van aGoldenHub** | Terwijl de app draait, kijkt hij ongeveer twee keer per seconde naar twee kleine briefbestanden in zijn eigen map `Settings`: `quit.txt`, achtergelaten door [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) voordat die de app bijwerkt, verwijdert of sluit, of door een tweede kopie van deze app wanneer je daarin **Geforceerd sluiten** kiest, en `raise.txt`, achtergelaten door aGoldenHub wanneer je daar op de app klikt terwijl die al open is. De app verwijdert het briefje en leest er niets uit. Niets gaat online. |
+| **Item in het menu Start** | Windows krijgt er een voor de app zodra die voor het eerst een melding toont. Bij elke start controleert de app of dit item (en een kopie die aan de taakbalk is vastgemaakt) de `.exe` opent die u bewaart, zodat het pictogram en het item ook na een update blijven werken. Verder wordt niets in het menu Start aangeraakt. |
 | **Wijzigingen aan Windows** | Alleen als je *Start met Windows* aanzet: één item in de opstartlijst van je gebruiker, verwijderd wanneer je het uitzet. |
 | **Beheerdersrechten** | Niet nodig. De enige uitzondering is **Geforceerd sluiten**, hieronder. |
 

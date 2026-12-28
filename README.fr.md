@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ Le .exe fonctionne depuis n'importe quel dossier où vous le mettez, et vous pou
 | **Supprime** | Les fichiers que vous retirez d'un projet vont à la corbeille, après une question. |
 | **Démarre** | Votre propre Ren'Py, quand vous appuyez sur **▶ Lancer**, demandez la vérification de Ren'Py, créez un nouveau projet (Ren'Py en crée les menus) ou ouvrez son lanceur. Un roman est un programme : ne lancez que les projets et modèles de personnes de confiance. |
 | **Mots d'aGoldenHub** | Tant que l'application tourne, elle cherche environ deux fois par seconde deux petits fichiers dans son propre dossier `Settings` : `quit.txt`, laissé par [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) avant de mettre à jour, désinstaller ou fermer l'application, ou par une deuxième copie de cette application quand vous choisissez **Forcer sa fermeture**, et `raise.txt`, laissé par aGoldenHub quand vous y cliquez sur l'application alors qu'elle est déjà ouverte. L'application supprime le fichier et n'en lit rien. Rien ne va en ligne. |
+| **Entrée du menu Démarrer** | Windows en reçoit une pour l'application la première fois qu'elle affiche un avis. À chaque démarrage, l'application vérifie que cette entrée (et une copie épinglée à la barre des tâches) ouvre le `.exe` que vous gardez, pour que son icône et l'entrée fonctionnent encore après une mise à jour. Rien d'autre dans le menu Démarrer n'est touché. |
 | **Changements à Windows** | Seulement si vous activez *Démarrer avec Windows* : une entrée dans la liste de démarrage de votre utilisateur, retirée quand vous désactivez l'option. |
 | **Droits d'administrateur** | Pas nécessaires. La seule exception est **Forcer sa fermeture**, ci-dessous. |
 

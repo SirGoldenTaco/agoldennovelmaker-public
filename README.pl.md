@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ Plik .exe działa z każdego folderu, w którym go umieścisz, i możesz go w ka
 | **Usuwa** | Pliki, które usuwasz z projektu, trafiają po pytaniu do Kosza. |
 | **Uruchamia** | Twój własny Ren'Py, gdy naciśniesz **▶ Uruchom**, poprosisz o sprawdzenie Ren'Py, tworzysz nowy projekt (Ren'Py tworzy jego menu) lub otwierasz jego launcher. Nowela to program: uruchamiaj tylko projekty i szablony od osób, którym ufasz. |
 | **Notatki od aGoldenHub** | Gdy aplikacja działa, mniej więcej dwa razy na sekundę szuka dwóch małych plików z notatkami w swoim folderze `Settings`: `quit.txt`, zostawianego przez [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) przed aktualizacją, odinstalowaniem lub zamknięciem aplikacji albo przez drugą kopię tej aplikacji, gdy wybierzesz w niej **Wymuś zamknięcie**, oraz `raise.txt`, zostawianego przez aGoldenHub, gdy klikniesz tam aplikację, która jest już otwarta. Aplikacja usuwa notatkę i nic z niej nie czyta. Nic nie trafia do internetu. |
+| **Wpis w menu Start** | Windows otrzymuje wpis dla aplikacji, gdy po raz pierwszy pokaże ona powiadomienie. Przy każdym uruchomieniu aplikacja sprawdza, czy ten wpis (i kopia przypięta do paska zadań) otwiera zachowany przez Ciebie plik `.exe`, aby ikona i wpis działały także po aktualizacji. Nic innego w menu Start nie jest zmieniane. |
 | **Zmiany w Windows** | Tylko jeśli włączysz *Uruchom z Windowsem*: jeden wpis na liście autostartu twojego użytkownika, usuwany po wyłączeniu. |
 | **Uprawnienia administratora** | Niepotrzebne. Jedynym wyjątkiem jest **Wymuś zamknięcie**, opisane niżej. |
 

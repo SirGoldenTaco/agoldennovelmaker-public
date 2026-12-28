@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 | **Siler** | Bir projeden kaldırdığınız dosyalar, bir sorudan sonra Geri Dönüşüm Kutusu'na gider. |
 | **Başlatır** | **▶ Çalıştır**'a bastığınızda, Ren'Py'nin denetimini istediğinizde, yeni proje oluşturduğunuzda (menülerini Ren'Py yapar) ya da başlatıcısını açtığınızda kendi Ren'Py'nizi. Bir roman bir programdır: yalnızca güvendiğiniz kişilerin projelerini ve şablonlarını çalıştırın. |
 | **aGoldenHub notları** | Uygulama çalışırken kendi `Settings` klasöründe iki küçük not dosyasına saniyede yaklaşık iki kez bakar: [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public)'ın uygulamayı güncellemeden, kaldırmadan ya da kapatmadan önce, veya bu uygulamanın ikinci bir kopyasının **Zorla kapat** seçtiğinizde bıraktığı `quit.txt` ve uygulama zaten açıkken aGoldenHub'da ona tıkladığınızda aGoldenHub'ın bıraktığı `raise.txt`. Uygulama notu siler ve içinden hiçbir şey okumaz. İnternete hiçbir şey çıkmaz. |
+| **Başlat menüsü girdisi** | Uygulama ilk kez bir bildirim gösterdiğinde Windows'ta onun için bir girdi oluşur. Uygulama her açılışta bu girdinin (ve görev çubuğuna sabitlenmiş kopyasının) sakladığınız `.exe` dosyasını açtığını denetler; böylece simgesi ve girdi güncellemeden sonra da çalışır. Başlat menüsünde başka hiçbir şeye dokunulmaz. |
 | **Windows'ta değişiklikler** | Yalnızca *Windows ile birlikte başlat*'ı açarsanız: kullanıcınızın başlangıç listesinde tek bir giriş, kapattığınızda kaldırılır. |
 | **Yönetici hakları** | Gerekmez. Tek istisna aşağıdaki **Zorla kapat**'tır. |
 

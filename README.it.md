@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ Il file .exe funziona da qualsiasi cartella in cui lo metti, e puoi spostarlo qu
 | **Elimina** | I file che togli da un progetto vanno nel Cestino, dopo una domanda. |
 | **Avvia** | Il tuo Ren'Py, quando premi **▶ Avvia**, chiedi il controllo di Ren'Py, crei un nuovo progetto (Ren'Py ne crea i menu) o apri il suo launcher. Un romanzo è un programma: avvia solo progetti e modelli di persone di cui ti fidi. |
 | **Note da aGoldenHub** | Mentre l'app è in esecuzione, circa due volte al secondo cerca due piccoli file di nota nella propria cartella `Settings`: `quit.txt`, lasciato da [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) prima di aggiornare, disinstallare o chiudere l'app, oppure da una seconda copia di questa app quando scegli **Forza la chiusura**, e `raise.txt`, lasciato da aGoldenHub quando lì fai clic sull'app mentre è già aperta. L'app elimina la nota e non ne legge nulla. Niente va online. |
+| **Voce del menu Start** | Windows ne riceve una per l'app la prima volta che mostra un avviso. A ogni avvio l'app controlla che questa voce (e una copia aggiunta alla barra delle applicazioni) apra il file `.exe` che conservi, così l'icona e la voce funzionano anche dopo un aggiornamento. Nient'altro nel menu Start viene toccato. |
 | **Modifiche a Windows** | Solo se attivi *Avvia con Windows*: una voce nell'elenco di avvio del tuo utente, rimossa quando lo disattivi. |
 | **Diritti di amministratore** | Non servono. L'unica eccezione è **Forza la chiusura**, qui sotto. |
 

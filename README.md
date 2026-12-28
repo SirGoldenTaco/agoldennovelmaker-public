@@ -102,6 +102,7 @@ The .exe runs from any folder you put it in, and you can move it any time.
 | **Deletes** | Files you remove from a project go to the Recycle Bin, after a question. |
 | **Starts** | Your own Ren'Py, when you press **▶ Run**, ask for Ren'Py's check, make a new project (Ren'Py makes its menus) or open its launcher. A novel is a program: only run projects and templates from people you trust. |
 | **Notes from aGoldenHub** | While the app runs, it looks about twice a second for two small note files in its own `Settings` folder: `quit.txt`, left by [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) before it updates, uninstalls or closes the app, or by a second copy of this app when you choose its **Force close**, and `raise.txt`, left by aGoldenHub when you click the app there while it is already open. The app deletes the note and reads nothing from it. Nothing goes online. |
+| **Start menu entry** | Windows gets one for the app the first time it shows a notice. At each start the app checks that this entry (and a copy pinned to the taskbar) opens the `.exe` you keep, so its icon and the entry still work after an update. Nothing else in the Start menu is touched. |
 | **Changes to Windows** | Only if you turn on *Start with Windows*: one entry in your user's startup list, removed when you turn it off. |
 | **Administrator rights** | Not needed. The one exception is **Force close**, below. |
 

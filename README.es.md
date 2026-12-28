@@ -1,4 +1,4 @@
-<!-- source-sha256: 008fe2d7e0d1b95ab5c4082016ab9dc54b1e434cf66fb966212508c87e69076c -->
+<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
 
 # aGoldenNovelMaker
@@ -105,6 +105,7 @@ El .exe funciona desde cualquier carpeta en la que lo pongas, y puedes moverlo c
 | **Borra** | Los archivos que quitas de un proyecto van a la Papelera de reciclaje, después de una pregunta. |
 | **Inicia** | Tu propio Ren'Py, cuando pulsas **▶ Ejecutar**, pides la comprobación de Ren'Py, creas un proyecto nuevo (Ren'Py crea sus menús) o abres su lanzador. Una novela es un programa: ejecuta solo proyectos y plantillas de gente en la que confíes. |
 | **Notas de aGoldenHub** | Mientras la aplicación está en marcha, busca unas dos veces por segundo dos pequeños archivos de nota en su propia carpeta `Settings`: `quit.txt`, que deja [aGoldenHub](https://github.com/SirGoldenTaco/agoldenhub-public) antes de actualizar, desinstalar o cerrar la aplicación, o una segunda copia de esta aplicación cuando eliges **Forzar el cierre**, y `raise.txt`, que deja aGoldenHub cuando haces clic allí en la aplicación y ya está abierta. La aplicación borra la nota y no lee nada de ella. No sale nada a internet. |
+| **Entrada del menú Inicio** | Windows recibe una para la aplicación la primera vez que muestra un aviso. En cada inicio la aplicación comprueba que esa entrada (y una copia anclada a la barra de tareas) abra el `.exe` que usted conserva, para que su icono y la entrada sigan funcionando después de una actualización. No se toca nada más del menú Inicio. |
 | **Cambios en Windows** | Solo si activas *Iniciar con Windows*: una entrada en la lista de inicio de tu usuario, que se quita cuando lo desactivas. |
 | **Permisos de administrador** | No hacen falta. La única excepción es **Forzar el cierre**, más abajo. |
 
