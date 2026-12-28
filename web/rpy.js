@@ -178,7 +178,7 @@ function one(L, ctx, doc) {
     case "layeredimage": { n.type = "layered"; n.name = []; let c; while ((c = x.imgw()) !== null) n.name.push(c); n.block = many(L.block, "keep", doc); doc.images.push(n); return n; }
     case "transform": n.type = "transform"; if (/^-?\d/.test(x.ws().s.slice(x.p))) x.m("-?\\d+"); q = x.p; n.name = x.dotted(); if (!n.name) break; n.sp.name = sp(x, q); n.params = x.paren(); n.block = many(L.block, "atl", doc); doc.transforms.push(n); return n;
     case "screen": n.type = "screen"; q = x.p; n.name = x.dotted(); if (!n.name) break; n.sp.name = sp(x, q); n.params = x.paren(); n.block = many(L.block, "screen", doc); doc.screens.push(n); return n;
-    case "style": n.type = "style"; n.name = x.dotted(); n.tail = x.rest(); n.block = many(L.block, "keep", doc); doc.styles.push(n); return n;
+    case "style": n.type = "style"; q = x.p; n.name = x.dotted(); n.sp.name = sp(x, q); n.tp = x.p; n.tail = x.rest(); n.block = many(L.block, "keep", doc); doc.styles.push(n); return n;
     case "init": if (/^init\s+offset\s*=/.test(L.text)) { n.type = "initoffset"; n.off = +(/=\s*(-?\d+)/.exec(L.text) || [0, 0])[1]; return n; } if (/^init\s+label(?!\w)/.test(L.text)) { n.type = "keep"; n.block = many(L.block, "story", doc); return n; }
       n.type = "init"; n.prio = x.m("-?\\d+"); if (x.kw("python")) { n.type = "python"; n.tail = x.rest(); n.init = 1; n.block = []; return n; }
       if (x.m(":") !== null) { n.block = many(L.block, "story", doc); return n; }
@@ -258,6 +258,7 @@ R.walk = function (nodes, f, up) { for (const n of nodes) { if (f(n, up) === fal
 /* ---------- changing the text ---------- */
 R.apply = function (text, edits) { let t = text; for (const e of edits.slice().sort((a, b) => b.a - a.a || b.b - a.b)) t = t.slice(0, e.a) + e.t + t.slice(e.b); return t; };
 const nlOf = (t) => /\r\n/.test(t) ? "\r\n" : "\n";
+R.sp = sp;
 R.pad = (n) => " ".repeat(n);
 /* put whole lines in, before or after a statement (with everything inside it) */
 R.insert = function (text, n, lines, after) { const nl = nlOf(text), L = n.L, ind = R.pad(L.indent), t = [].concat(lines).map((x) => ind + x + nl).join(""); if (!after) return { a: L.ls, b: L.ls, t }; const p = L.le2; return text[p - 1] === "\n" || !p ? { a: p, b: p, t } : { a: p, b: p, t: nl + t.slice(0, -nl.length) }; };
