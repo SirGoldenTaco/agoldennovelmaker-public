@@ -2,6 +2,11 @@
 
 Newest first. Each release on GitHub also lists the files changed since the one before.
 
+## 1.8.2
+
+- **New: hold Shift and point at a button in the Story picture too.** The choices and the quick menu show their hover picture, colours and movement there, as in the game. Until now only the screen editor did that.
+- **Clean-up:** a few old, unused parts of the code are gone. Nothing you use changed.
+
 ## 1.8.1
 
 - **Fixed: a transform with `on show` or `on hide` plays its other lines too.** One such block made the preview play only that block and leave out everything before it. The lines before it now play first, the way Ren'Py does it, also in the story and in the screens.

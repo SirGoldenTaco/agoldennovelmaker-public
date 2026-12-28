@@ -383,7 +383,7 @@ html[data-agtheme=light] ::-webkit-scrollbar-thumb{background:#c3c8cf}
     var r; for (var i = 0; i < 2; i++) { r = await check().catch(function () { return { ok: false, error: "network" }; }); if (r.ok || r.error !== "network") break; await new Promise(function (x) { setTimeout(x, 1200); }); }
     busy = false; $("updBtn").disabled = false;
     if (!r.ok) return msg(why(r.error));
-    if (!r.available) { pending = false; $("updBtn").textContent = "Check for updates"; $("updBtn").className = ""; msg("You have the latest version (v" + String(r.current || version).replace(/^(\d+\.\d+)\.0$/, "$1") + ")."); if (AN) setTimeout(function () { if (!pending && !busy) msg(""); }, 4000); return; }
+    if (!r.available) { pending = false; $("updBtn").textContent = "Check for updates"; $("updBtn").className = ""; msg("You have the latest version (v" + String(r.current || version) + ")."); if (AN) setTimeout(function () { if (!pending && !busy) msg(""); }, 4000); return; }
     offer(r);
   }
   async function runInstall() {
@@ -396,7 +396,7 @@ html[data-agtheme=light] ::-webkit-scrollbar-thumb{background:#c3c8cf}
     force: async function () { var r = await check().catch(function () { return { ok: false, error: "network" }; }); if (!r.ok) return why(r.error); await runInstall(); return $("updMsg").textContent; }
   };
   $("updBtn").onclick = function () { return pending ? runInstall() : runCheck(); };
-  if (WN && WN.checkUpdate) { $("upd").hidden = false; if (WN.version) Promise.resolve(WN.version()).then(function (v) { /* the title row shows it beside the name */ var e = document.createElement("span"); e.id = "ver"; e.textContent = "v" + String(v).replace(/^(\d+\.\d+)\.0$/, "$1"); document.body.appendChild(e); version = v; }); if (agAutoCheck()) setTimeout(runCheck, 1500); }
+  if (WN && WN.checkUpdate) { $("upd").hidden = false; if (WN.version) Promise.resolve(WN.version()).then(function (v) { /* the title row shows it beside the name */ var e = document.createElement("span"); e.id = "ver"; e.textContent = "v" + String(v); document.body.appendChild(e); version = v; }); if (agAutoCheck()) setTimeout(runCheck, 1500); }
   else if (AN) {
     try { version = AN.version(); } catch (e) {}
     setTimeout(async function () { var r = await check().catch(function () { return null; }); if (r && r.ok && r.available) offer(r); }, 1500);
@@ -662,8 +662,8 @@ html[data-agtheme=light] ::-webkit-scrollbar-thumb{background:#c3c8cf}
       m = re.exec(t); rest = m ? m[2] : "";
       if (!m && /^(foot|verTop|ver|version)$/.test(e.id)) { m = /^v(?:ersion)?\s*(\d+(?:\.\d+)+)$/i.exec(t); rest = ""; }
       if (!m) continue;
-      if (told(t)) { ver = told(t).replace(/^(\d+\.\d+)\.0$/, "$1"); continue; }
-      ver = m[1].replace(/^(\d+\.\d+)\.0$/, "$1");   // 2.0.0 -> 2.0, 2.0 stays 2.0
+      if (told(t)) { ver = told(t); continue; }
+      ver = m[1];
       if (rest) { e.textContent = rest.charAt(0).toUpperCase() + rest.slice(1); if (e.style.display === "none") { e.style.display = ""; if (e.parentNode && e.parentNode.style) e.parentNode.style.display = ""; } }
       else { e.style.display = "none"; e.setAttribute("data-agver", "1"); par = e.parentNode; if (par && par !== document.body && par.children.length === 1 && !par.textContent.replace(e.textContent, "").trim()) { par.style.display = "none"; par.setAttribute("data-agverp", "1"); } } }
     var V = document.querySelectorAll("[data-agver]");
@@ -774,7 +774,6 @@ html[data-agtheme=light] ::-webkit-scrollbar-thumb{background:#c3c8cf}
   var icon = function (k, z) { var n = document.createElementNS("http://www.w3.org/2000/svg", "svg"); n.setAttribute("viewBox", "0 0 24 24"); n.setAttribute("width", z); n.setAttribute("height", z); n.setAttribute("fill", "none"); n.setAttribute("stroke", "currentColor"); n.setAttribute("stroke-width", "1.8"); n.setAttribute("stroke-linecap", "round"); n.setAttribute("stroke-linejoin", "round"); n.style.flex = "none"; n.innerHTML = ICO[k] || ICO.gear; return n; };
   var iconFor = function (s) { if (s.k === "lang") return "chat"; if (s.k === "welcome") return "play"; if (s.k === "end") return "flag"; var t = String(s.t || "");
     return /ai|internet|ia\b/i.test(t) ? "globe" : /window|fen[eê]tre/i.test(t) ? "win" : /display|affichage/i.test(t) ? "mon" : /language|langue/i.test(t) ? "chat" : /agoldenhub/i.test(t) ? "grid" : /update|mise/i.test(t) ? "dl" : /privacy|confidential/i.test(t) ? "eye" : /sav|folder|fichier|enregistr/i.test(t) ? "folder" : /shar|partag/i.test(t) ? "share" : /download|t[eé]l[eé]charg/i.test(t) ? "dl" : /search|find|look|cherch/i.test(t) ? "eye" : /timeline|uninstall|d[eé]sinstall|split|space/i.test(t) ? "tools" : /sync|account|compte|sign/i.test(t) ? "sync" : /coin|pi[eè]ce/i.test(t) ? "coin" : /time.s up|alarm|alarme|notif|remind|rappel/i.test(t) ? "bell" : /timer|minuteur|clock|log|journal|history|historique|backup|report/i.test(t) ? "clock" : /server|serveur/i.test(t) ? "server" : /tool|outil|ffmpeg|engine/i.test(t) ? "tools" : /sound|son\b|audio|music|musique|noise|bruit|speaker|play/i.test(t) ? "sound" : /key|shortcut|hotkey|raccourci|touche/i.test(t) ? "key" : /protect|watch|block|bloqu|scan|guard/i.test(t) ? "shield" : /video|vid[eé]o|record|capture|gif|picture|image|player/i.test(t) ? "media" : /editor|[eé]diteur|text|texte|template|mod[eè]le/i.test(t) ? "edit" : /game|jeu|controller|manette|steam/i.test(t) ? "game" : "gear"; };
-  var langName = function () { var I = window.agI18n; if (!I) return ""; return I.chosen && I.chosen !== "auto" ? ((I.langs.filter(function (l) { return l.code === I.chosen; })[0] || {}).name || I.chosen) : I.systemName(); };
   var done = function () { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return true; } };
   var setDone = function () { try { localStorage.setItem(KEY, "1"); } catch (e) {} };
   /* The first open (and the one after an update): the app's own screen never shows before the start setup. Its content
@@ -2050,7 +2049,7 @@ if (!window.AGUP) window.AGUP = (function () {
     ask(""); back(false); head("Updating…", ""); var d = line("dl", "now", "Downloading the update…"); d.querySelector(".ubar i").style.width = "3%"; var bgb = o.querySelector('[data-u="bg"]'); if (bgb) bgb.hidden = false;
     lastInstall = undefined; inInstall = true;
     try { if (window.agUpdInstall) await window.agUpdInstall(); else await origInstall.call(window); } catch (e) {} finally { inInstall = false; busy = false; } { var bgb2 = o.querySelector('[data-u="bg"]'); if (bgb2) bgb2.hidden = true; }
-    var wasBg = !!(pill && !pill.hidden); fromBg(!(lastInstall && lastInstall.ok));   // in the background: back on screen only when something went wrong
+    fromBg(!(lastInstall && lastInstall.ok));   // in the background: back on screen only when something went wrong
     if (lastInstall && lastInstall.ok) { line("dl", "ok", "Downloaded"); line("inst", "now", "Installing. The app reopens in a moment."); head("Updating…", ""); return; }
     if (lastInstall === undefined) { line("dl", "ok", "Not installed", "You can update later with Check for updates."); head("Update available", "", "ask"); ask('<button type="button" class="small" data-u="go">Update now</button><button type="button" class="ghost small" data-u="later">Later</button>'); return; }
     line("dl", "bad", "Couldn't install the update", said()); head("Something went wrong", "", "bad"); ask('<button type="button" class="small" data-u="go">Try again</button>'); back(true); var U1 = g("updUI"); problem([{ step: "Installing " + ((U1 && U1.latest) || "the update"), ver: (U1 && U1.current) || "", msg: [said(), lastInstall && lastInstall.error].filter(Boolean).join(" · ") }]);
