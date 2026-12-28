@@ -1,4 +1,4 @@
-<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
+<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
 > 本頁面為機器翻譯，可能有錯誤。以英文頁面為準：[README.md](README.md)
 
 # aGoldenNovelMaker
@@ -35,7 +35,7 @@
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="畫面"></a><br><b>畫面</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="角色（淺色主題）"></a><br><b>角色（淺色主題）</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="動態效果"></a><br><b>動態效果</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="小說的語言"></a><br><b>小說的語言</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="音訊"></a><br><b>音訊</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="影片"></a><br><b>影片</b></td></tr>
-<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="建置"></a><br><b>建置</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="建置"></a><br><b>建置</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-code-dark.png"><img src="docs/screenshots/novelmaker-code-dark.png" width="420" alt="程式碼，附選色器"></a><br><b>程式碼，附選色器</b></td></tr>
 </table>
 
 <sub>螢幕截圖是應用程式本身搭配一部虛構小說 "Harbour Lights"。</sub>
@@ -48,7 +48,7 @@
 
 ## 功能
 
-- **故事的三種檢視：** **樹狀**（每行台詞一張圖片卡片，每個選項一條分支；Shift + 滑鼠滾輪縮放，按住中鍵可隨意拖曳，**符合寬度** 顯示整個寬度）、**積木**（每行一個彩色積木，內容從清單中挑選）和 **程式碼**（語法上色、摺疊、尋找和取代、按 Ctrl + Space 取得建議）。它們是同一個檔案：在一處修改，其他檢視會跟著顯示。檔案以分頁開啟，**以地圖檢視所有檔案** 會顯示腳本之間如何彼此通往。
+- **故事的三種檢視：** **樹狀**（每行台詞一張圖片卡片，每個選項一條分支；Shift + 滑鼠滾輪縮放，按住中鍵可隨意拖曳，**符合寬度** 顯示整個寬度）、**積木**（每行一個彩色積木，內容從清單中挑選）和 **程式碼**（語法上色、每個顏色代碼前有對應顏色的方塊，點擊可開啟選色器、摺疊、尋找和取代、按 Ctrl + Space 取得建議）。它們是同一個檔案：在一處修改，其他檢視會跟著顯示。檔案以分頁開啟，**以地圖檢視所有檔案** 會顯示腳本之間如何彼此通往。
 - **旁邊的場景：** 讀者在那一行看到的畫面，使用您遊戲自己的文字框、字型和選項按鈕，並帶有它的色調（`matrixcolor`）、模糊和著色器。可以變更說話者和台詞、新增或移除角色，並為每個角色設定如何出現、站在哪裡、如何退場。**獨立視窗** 會依遊戲的實際大小在單獨的視窗中開啟它，並在您編寫時隨之更新。
 - **角色：** 所有用 `Character()` 建立的角色：名字、顏色、他們的圖片以及在哪裡說話。
 - **圖片：** 每張圖片和每個動畫（`image`），依實際動作播放。
@@ -69,6 +69,8 @@
 - **新增專案**：可使用應用程式內建的範本、您自己的範本資料夾、GitHub（輸入 `name/project` 或搜尋），或您手上的 `.zip` 檔。範本中的程式（`.exe`、`.bat` 等）會被略過。
 - **Ren'Py 說明文件** 就在故事旁邊，可供搜尋：來自您的 Ren'Py 資料夾，或在您按下按鈕時從 renpy.org 讀取一次。
 - **謹慎對待您的檔案：** 只寫入您改過的行；註解、空行和換行字元維持不變。變更約一秒後儲存，**復原** 可跨所有檔案逐步退回，每個改過的腳本、聲音和影片每天保留一份較早的複本。若另一個程式改了您也改過的檔案，應用程式會詢問您。
+- **同時開啟多部小說：** **+** 或 Ctrl + T 會在同一視窗中開啟另一個分頁，每個分頁都有自己的小說、復原和預覽。
+- **依您的方式儲存：** 有一個**儲存**按鈕，並可在**設定 → 儲存方式**中選擇何時自動儲存：每次變更後片刻、每隔幾分鐘，或從不。未儲存的文字和開啟的小說清單保存在這台電腦上應用程式的 `Settings` 資料夾中；當機或停電之後，應用程式會讓您選擇**還原**或**重新開始**。
 - **小說版本號：** 標示 beta 版、alpha 版或試玩版（`1.0.1d`），並可自動累加（預設關閉）。
 - **✨ 助理（選用，預設關閉）：** 回答關於腳本的問題並提出修改建議。每項修改都會先顯示出來，並由應用程式自己的腳本讀取器檢查；在您按下 **寫入** 之前，不會寫入任何內容。由誰回答由您決定：**Claude**（您自己的金鑰，`api.anthropic.com`）、**OpenRouter**（您自己的金鑰，`openrouter.ai`；免費模型由可能保留您所傳內容的供應商執行，卡片上會註明）、**其他服務**（您輸入的任何相容 OpenAI 的位址和金鑰）或 **這台電腦**（位於 `127.0.0.1:11434` 的 Ollama：任何內容都不會離開您的電腦）。
 - **不想用時，AI 不會出現。** 設定 → **顯示 AI 功能** 一開始是關閉的：在您開啟之前，絕不會傳送任何內容給 AI。

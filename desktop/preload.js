@@ -1,7 +1,7 @@
 const { contextBridge, ipcRenderer, webUtils } = require("electron");
 
 contextBridge.exposeInMainWorld("native", {
-  nm: { call: (name, a) => ipcRenderer.invoke("nm", name, a), on: (cb) => ipcRenderer.on("nm-event", (_e, type, data) => cb(type, data)), kept: () => ipcRenderer.send("nm-kept"), path: (f) => { try { return webUtils.getPathForFile(f); } catch { return ""; } } },
+  nm: { tab: ((process.argv.find((a) => /^--nm-tab=\w+$/.test(a)) || "").slice(9)) || "p", call: (name, a) => ipcRenderer.invoke("nm", name, a), on: (cb) => ipcRenderer.on("nm-event", (_e, type, data) => cb(type, data)), kept: () => ipcRenderer.send("nm-kept"), path: (f) => { try { return webUtils.getPathForFile(f); } catch { return ""; } } },
   version: () => ipcRenderer.invoke("app-version"),
   checkUpdate: () => ipcRenderer.invoke("update-check"),
   installUpdate: () => ipcRenderer.invoke("update-install"),

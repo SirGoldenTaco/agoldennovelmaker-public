@@ -1,4 +1,4 @@
-<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
+<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
 > このページは機械翻訳されており、誤りが含まれている可能性があります。英語のページが基準です: [README.md](README.md)
 
 # aGoldenNovelMaker
@@ -35,7 +35,7 @@ Ren'Py チームが作ったものではなく、Ren'Py は含まれていませ
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="スクリーン"></a><br><b>スクリーン</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="キャラクター（ライトテーマ）"></a><br><b>キャラクター（ライトテーマ）</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="トランスフォーム"></a><br><b>トランスフォーム</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="ノベルの言語"></a><br><b>ノベルの言語</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="オーディオ"></a><br><b>オーディオ</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="ビデオ"></a><br><b>ビデオ</b></td></tr>
-<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="ビルド"></a><br><b>ビルド</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="ビルド"></a><br><b>ビルド</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-code-dark.png"><img src="docs/screenshots/novelmaker-code-dark.png" width="420" alt="コード（カラーピッカー付き）"></a><br><b>コード（カラーピッカー付き）</b></td></tr>
 </table>
 
 <sub>スクリーンショットは、架空のノベル「Harbour Lights」を開いたアプリそのものです。</sub>
@@ -48,7 +48,7 @@ Ren'Py チームが作ったものではなく、Ren'Py は含まれていませ
 
 ## できること
 
-- **ストーリーを3通りで:** **ツリー**（セリフごとの画像カード、選択肢ごとの分岐；Shift + マウスホイールで拡大・縮小、中ボタンのドラッグで自由に移動、**合わせる** で横幅全体を表示）、**ブロック**（1行につき色付きブロック1つ、一覧から選択）、**コード**（色分け、折りたたみ、検索と置換、Ctrl + Space で入力候補）。これらは同じファイルで、一方の変更はほかにも反映されます。ファイルはタブで開き、**全ファイルをマップで表示**ではスクリプト同士のつながりを確認できます。
+- **ストーリーを3通りで:** **ツリー**（セリフごとの画像カード、選択肢ごとの分岐；Shift + マウスホイールで拡大・縮小、中ボタンのドラッグで自由に移動、**合わせる** で横幅全体を表示）、**ブロック**（1行につき色付きブロック1つ、一覧から選択）、**コード**（色分け、カラーコードの前にその色の四角とクリックで開くカラーピッカー、折りたたみ、検索と置換、Ctrl + Space で入力候補）。これらは同じファイルで、一方の変更はほかにも反映されます。ファイルはタブで開き、**全ファイルをマップで表示**ではスクリプト同士のつながりを確認できます。
 - **横にシーン:** その行で読者が見るものを、あなたのゲーム自身のテキストボックス、フォント、選択肢ボタンで表示し、色合い（`matrixcolor`）、ぼかし、シェーダーも反映します。話す人やセリフを変え、キャラクターを追加・削除し、それぞれの登場方法、立ち位置、退場方法を設定できます。**別ウィンドウ**を押すと、ゲームの実際の大きさの専用ウィンドウで開き、書いている内容に合わせて追従します。
 - **キャラクター:** `Character()` で作られた全員の名前、色、画像、話している場所。
 - **画像:** すべての画像とアニメーション（`image`）を、動きのとおりに再生します。
@@ -69,6 +69,8 @@ Ren'Py チームが作ったものではなく、Ren'Py は含まれていませ
 - **新規プロジェクト**は、アプリ独自のテンプレート、自分のテンプレートフォルダー、GitHub（`name/project` を入力、または検索）、手元の `.zip` から作れます。テンプレート内のプログラム（`.exe`、`.bat` など）は除外されます。
 - **Ren'Py のドキュメント**をストーリーの横で検索できます。Ren'Py フォルダーから読むか、ボタンを押したときに renpy.org から一度だけ読み込みます。
 - **ファイルを大切に扱います:** 変更した行だけを書き込み、コメント、空行、改行コードはそのまま残ります。変更は約1秒後に保存され、**元に戻す**はすべてのファイルを通して一段ずつ戻ります。変更されたスクリプト、サウンド、ビデオごとに、以前のコピーが1日1つ保存されます。あなたも変更したファイルを別のプログラムが変更した場合は、アプリが確認します。
+- **複数のノベルを同時に:** **+** または Ctrl + T で、同じウィンドウに別のタブを開きます。タブごとにノベル、元に戻す、プレビューが別々です。
+- **好みの保存方法:** **保存**ボタンに加えて、**設定 → 保存の設定**で自動保存のタイミングを選べます。変更するたびに少しあとで、数分ごと、またはしない。未保存のテキストと開いているノベルの一覧は、この PC のアプリの `Settings` フォルダーに保管されます。クラッシュや停電のあとは、**復元**するか**新しく始める**かを選べます。
 - **ノベルのバージョン:** ベータ版、アルファ版、デモ版の印（`1.0.1d`）を付けられ、自動で数え上げることもできます（オフ）。
 - **✨ アシスタント（任意、オフ）:** スクリプトに関する質問に答え、変更を提案します。変更は必ず先に表示され、アプリ自身のスクリプト読み取り機能で確認されます。**反映する**を押すまで何も入りません。回答する相手は自分で選びます: **Claude**（自分のキー、`api.anthropic.com`）、**OpenRouter**（自分のキー、`openrouter.ai`。無料モデルは、送った内容を保持する可能性のある事業者が運用しており、カードにその旨が表示されます）、**その他のサービス**（入力した任意の OpenAI 互換アドレスとキー）、**このPCで**（`127.0.0.1:11434` の Ollama。コンピュータの外には何も出ません）。
 - **AI は、使いたくなるまで表に出ません。** 設定 → **AI 機能を表示** は最初はオフです。オンにするまで、AI には何も送信されません。

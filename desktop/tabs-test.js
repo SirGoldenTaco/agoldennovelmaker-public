@@ -1,0 +1,59 @@
+// The real app (main.js) with folders of its own in the temporary files (deleted at the end): several novels in tabs, Save and
+// the times it saves by itself, and what comes back after a power cut (the app is ended without a word) and after a normal end.
+// Nothing online, the window can't be seen:  npx electron tabs-test.js [folder for pictures]
+"use strict";
+const fs = require("fs"), os = require("os"), path = require("path"), electron = require("electron"), { app, BrowserWindow, webContents, session } = electron, { spawnSync } = require("child_process");
+const PART = process.env.NM_PART, SHOTS = process.argv.slice(2).find((a) => { try { return fs.statSync(a).isDirectory(); } catch { return false; } });
+if (!PART) {
+  const T = fs.mkdtempSync(path.join(os.tmpdir(), "nm-tabs-")); let bad = 0;
+  for (const g of ["One", "Two", "Three"]) { fs.mkdirSync(path.join(T, g, "game"), { recursive: true }); fs.writeFileSync(path.join(T, g, "game", "script.rpy"), `define a = Character("Ann")\n\nlabel start:\n    a "Hello from ${g}."\n    return\n`); }
+  for (const p of ["tabs", "back", "clean", "last"]) { const r = spawnSync(process.execPath, [__filename, ...(SHOTS ? [SHOTS] : [])], { env: Object.assign({}, process.env, { NM_PART: p, NM_T: T, USERPROFILE: T, HOME: T, APPDATA: path.join(T, "Roaming"), LOCALAPPDATA: path.join(T, "Local"), XDG_CONFIG_HOME: path.join(T, "config") }), stdio: "inherit", timeout: 150000 }); const m = path.join(T, "done-" + p); if (!fs.existsSync(m) || fs.readFileSync(m, "utf8") !== "fine") { bad = 1; console.error("Part " + p + " is NOT fine (" + r.status + " " + (r.signal || "") + ")"); break; } }
+  try { fs.rmSync(T, { recursive: true, force: true, maxRetries: 8, retryDelay: 250 }); } catch {} console.log("Tabs, saving and restoring: " + (bad ? "NOT fine" : "fine")); app.exit(bad);
+} else {
+  const T = process.env.NM_T, wait = (ms) => new Promise((r) => setTimeout(r, ms)); let n = 0, code = 0; const ok = (c, w) => { n++; if (!c) { code = 1; console.error("NOT RIGHT (" + PART + "): " + w); } };
+  electron.dialog.showErrorBox = (a, b) => { console.error(a, b); app.exit(1); };
+  app.on("browser-window-created", (_e, w) => { w.setOpacity(0); w.setSkipTaskbar(true); w.setPosition(-4000, -4000); });
+  app.whenReady().then(() => session.defaultSession.webRequest.onBeforeRequest((d, cb) => cb({ cancel: /^(https?|wss?):/.test(d.url) })));
+  app.on("web-contents-created", (_e, w) => w.on("console-message", (e) => { if (e.level === "error" && !/Failed to load resource|ERR_/.test(e.message)) console.error("page: " + e.message); }));
+  app.commandLine.appendSwitch("disable-backgrounding-occluded-windows"); app.commandLine.appendSwitch("disable-features", "CalculateNativeWinOcclusion");      // it lies outside the screens: still drawn, still takes keys
+  require("./main.js");
+  const pages = () => webContents.getAllWebContents().filter((w) => !w.isDestroyed() && /web\/index\.html/.test(w.getURL())).sort((a, b) => a.id - b.id), J = async (w, s) => { try { return await w.executeJavaScript(s, true); } catch (e) { throw new Error("In the page: " + s.slice(0, 160)); } };
+  const until = async (f, ms) => { for (const t = Date.now(); Date.now() - t < (ms || 15000);) { try { if (await f()) return true; } catch {} await wait(80); } return false; }, file = (g) => fs.readFileSync(path.join(T, g, "game", "script.rpy"), "utf8");
+  const open = (w, g) => J(w, `N.call("open", { root: ${JSON.stringify(path.join(T, g))} }).then((r) => { N.load(r); return N.refreshApp(); }).then(() => N.root)`), add = (w, t) => J(w, `N.apply([{ rel: "game/script.rpy", edits: [{ a: N.src["game/script.rpy"].text.length, b: N.src["game/script.rpy"].text.length, t: ${JSON.stringify(t)} }] }])`);
+  const text = (w) => J(w, `N.src["game/script.rpy"].text`), click = (w, sel, t) => J(w, `(() => { const b = [...document.querySelectorAll(${JSON.stringify(sel)})].find((e) => ${JSON.stringify(t)} === e.textContent); if (!b) return false; b.click(); return true; })()`), row = (w) => J(w, `[...document.querySelectorAll("#nmWins .nmTb")].map((e) => e.querySelector("button").textContent + (e.classList.contains("on") ? "*" : ""))`);
+  const win = () => BrowserWindow.getAllWindows()[0], views = () => win().contentView.children.filter((v) => v.webContents && v.webContents !== win().webContents), shown = () => { const v = views().find((x) => x.getVisible()); return v ? v.webContents : win().webContents; };
+  const snap = async (w) => { const d = w.debugger; if (!d.isAttached()) d.attach("1.3"); const r = await d.sendCommand("Page.captureScreenshot", { format: "png" }); d.detach(); return Buffer.from(r.data, "base64"); };
+  const shot = async (k) => { if (SHOTS) { await wait(500); fs.writeFileSync(path.join(SHOTS, k + ".png"), await snap(shown())); } }, key = (w, k, m) => { w.sendInputEvent({ type: "keyDown", keyCode: k, modifiers: m }); w.sendInputEvent({ type: "keyUp", keyCode: k, modifiers: m }); };
+  const end = (cut) => { fs.writeFileSync(path.join(T, "done-" + PART), code ? "bad" : "fine"); console.log(PART + ": " + n + " checks" + (code ? ", NOT fine" : " fine")); if (cut) process.kill(process.pid, "SIGKILL"); else app.quit(); };
+  const ready = async (w) => until(() => J(w, "!!(window.N && N.app && N.wins && N.wins.me)"));
+  app.whenReady().then(async () => { try {
+    ok(await until(() => pages().length > 0), "the window"); const a = pages()[0];
+    if (PART === "tabs") {
+      await until(() => J(a, "!!window.N")); await J(a, `localStorage.setItem("ag-setup-done", "1"); localStorage.setItem("ag-lang-asked", "1")`); a.reload(); await wait(800); ok(await ready(a), "the first tab");
+      ok(await J(a, "N.every()") === 0 && await J(a, `document.getElementById("nmBar").classList.contains("none")`), "saves after each change, no row of tabs before a novel is open");
+      await open(a, "One"); ok(await until(() => J(a, `!!document.querySelector("#nmWins .nmplus").getClientRects().length`)), "+ is there"); await J(a, `document.querySelector("#nmWins .nmplus").click()`); ok(await until(() => pages().length === 2), "a second tab"); const b = pages()[1]; ok(await ready(b), "it's ready"); ok(shown() === b, "and in front"); await shot("tab-new");
+      await open(b, "Two"); ok(await until(async () => (await row(b)).join() === "One,Two*" && (await row(a)).join() === "One*,Two"), "both rows: " + await row(a) + " / " + await row(b));
+      ok(await until(() => J(b, `!!document.getElementById("tab-set").querySelector("#nmSaving select")`), 100) || (await J(b, "agTab('set')"), await until(() => J(b, `!!document.querySelector("#nmSaving select")`))), "Settings in the second tab"); ok(await J(b, `/tray/i.test(document.getElementById("tab-set").textContent)`), "with the window's switches"); await shot("settings"); await J(b, "agTab('story')");
+      const r = await open(b, "One"); ok(/Two$/.test(r) && shown() === a, "a novel that's open already: its own tab comes to the front, " + r); 
+      await add(a, "\n# from one\n"); await add(b, "\n# from two\n"); ok(await until(() => /# from one/.test(file("One")) && /# from two/.test(file("Two"))), "each saves its own"); ok(!/two/.test(file("One")), "and only its own"); await J(b, "N.undo()"); ok(await until(() => !/# from two/.test(file("Two"))) && /# from one/.test(file("One")), "undo is each one's own");
+      await J(a, "document.body.focus()"); key(a, "Tab", ["control"]); ok(await until(() => shown() === b), "Ctrl + Tab"); key(b, "t", ["control"]); ok(await until(() => pages().length === 3), "Ctrl + T"); const c = pages()[2]; await ready(c); ok(await until(() => shown() === c), "a third, in front"); ok((await row(c)).join() === "One,Two,New tab*", "its row: " + await row(c)); await open(c, "Three");
+      key(c, "w", ["control"]); ok(await until(() => pages().length === 2), "Ctrl + W closes the tab"); ok(!win().isDestroyed() && win().isVisible(), "not the window");
+      await J(a, `N.call("tabShut", { id: 1 })`); ok(await until(async () => (await row(b)).join() === "" && shown() === b), "the first tab closes too: " + await row(b)); await J(b, `N.call("tabNew")`); ok(await until(async () => (await row(b)).length === 2 && shown() === a), "and is used again"); await open(a, "One");
+      /* saving only with Save, and what a power cut leaves */
+      await J(a, `localStorage.setItem("nm-autosave", "-1"); N.everyNow()`); await add(a, "# kept one\n"); await wait(1800); ok(!/kept one/.test(file("One")), "nothing is written by itself"); ok(/Not saved yet/.test(await J(a, `document.getElementById("nmSt").textContent`)) && !(await J(a, `document.getElementById("nmSave").disabled`)), "it says so, and Save can be pressed"); ok(await until(() => J(b, `!!document.querySelector("#nmWins .dot")`)), "with a dot on the tab"); await shot("unsaved");
+      await J(a, `document.getElementById("nmSave").click()`); ok(await until(() => /kept one/.test(file("One"))), "Save writes it"); ok(await until(() => J(a, `document.getElementById("nmSave").disabled`)), "and is done");
+      await J(a, `localStorage.setItem("nm-autosave", "0.02"); N.everyNow()`); await add(a, "# timed\n"); ok(!/timed/.test(file("One")), "not yet"); ok(await until(() => /timed/.test(file("One")), 5000), "the timer writes it"); await J(a, `localStorage.setItem("nm-autosave", "-1"); N.everyNow()`);
+      await add(a, "# lost one\n"); await add(b, "# lost two\n"); await J(b, `N.mode = "code"; N.draw()`); await wait(4000); ok(!/lost/.test(file("One") + file("Two")), "not in the scripts"); session.defaultSession.flushStorageData(); await wait(700); end(true);
+    } else if (PART === "back") {
+      ok(await until(() => J(a, `/Open what was open before/.test((document.querySelector(".nmdlg") || {}).textContent || "")`)), "it asks after a power cut"); ok(await J(a, `document.querySelectorAll(".nmdlg .nmr").length`) === 2, "with both novels"); await shot("restore"); await click(a, ".nmdlg button", "Restore");
+      ok(await until(() => pages().length === 2), "both tabs"); const b = pages()[1]; const all = async () => (await Promise.all([a, b].map((w) => text(w).catch(() => "")))).join("\n"); ok(await until(async () => { const t = await all(); return /lost one/.test(t) && /lost two/.test(t); }), "with the text that wasn't saved"); ok(!/lost/.test(file("One") + file("Two")), "still only written with Save");
+      ok((await Promise.all([a, b].map((w) => J(w, "N.root + N.mode")))).some((x) => /Twocode$/.test(x)), "each where it was"); const one = /One/.test(await J(a, "N.root")) ? a : b, two = one === a ? b : a; await J(one, "N.undo()"); ok(!/lost one/.test(await text(one)), "undo takes it away"); await J(one, "N.redo()"); await J(two, "N.save()"); ok(/lost two/.test(file("Two")), "saved");
+      end();
+    } else if (PART === "clean") {
+      ok(await until(() => J(a, `/Some changes weren't saved/.test((document.querySelector(".nmdlg") || {}).textContent || "")`)), "after a normal end: only what wasn't saved"); ok(await J(a, `document.querySelectorAll(".nmdlg .nmr").length`) === 1, "one novel"); await click(a, ".nmdlg button", "Start new"); await wait(500); ok(await J(a, "!N.root"), "the start page");
+      await open(a, "Two"); await J(a, `localStorage.setItem("nm-open", "last")`); await J(a, `N.call("open", { root: ${JSON.stringify(path.join(T, "One"))} }).then((r) => { window.D = r.draft; N.load(r); })`); ok(await J(a, `/lost one/.test(JSON.stringify(D))`), "Start new throws nothing away: opening that novel offers it"); await J(a, `N.call("draftDone", { root: N.root })`); await wait(800); session.defaultSession.flushStorageData(); end();
+    } else {
+      ok(await until(() => J(a, `/One$/.test(N.root)`)), "the last novel opens by itself when Settings say so"); ok(await J(a, `!document.querySelector(".nmdlg")`), "without asking"); end();
+    }
+  } catch (e) { code = 1; console.error(e); end(); } });
+}

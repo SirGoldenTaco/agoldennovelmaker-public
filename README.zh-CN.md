@@ -1,4 +1,4 @@
-<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
+<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
 > 本页面为机器翻译，可能存在错误。以英文页面为准：[README.md](README.md)
 
 # aGoldenNovelMaker
@@ -35,7 +35,7 @@
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="界面"></a><br><b>界面</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="角色（浅色主题）"></a><br><b>角色（浅色主题）</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="动效"></a><br><b>动效</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="小说的语言"></a><br><b>小说的语言</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="音频"></a><br><b>音频</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="视频"></a><br><b>视频</b></td></tr>
-<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="构建"></a><br><b>构建</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="构建"></a><br><b>构建</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-code-dark.png"><img src="docs/screenshots/novelmaker-code-dark.png" width="420" alt="代码，带取色器"></a><br><b>代码，带取色器</b></td></tr>
 </table>
 
 <sub>截图是应用本身搭配一部虚构小说 "Harbour Lights"。</sub>
@@ -48,7 +48,7 @@
 
 ## 功能
 
-- **故事的三种视图：** **树状**（每行台词一张图片卡片，每个选项一条分支；Shift + 鼠标滚轮缩放，按住中键可随意拖动，**适应宽度** 显示整个宽度）、**积木**（每行一个彩色积木，内容从列表中选择）和 **代码**（语法着色、折叠、查找和替换、按 Ctrl + Space 获取提示）。它们是同一个文件：在一处修改，其他视图随之显示。文件以标签页打开，**以地图显示所有文件** 会展示脚本之间如何相互通向。
+- **故事的三种视图：** **树状**（每行台词一张图片卡片，每个选项一条分支；Shift + 鼠标滚轮缩放，按住中键可随意拖动，**适应宽度** 显示整个宽度）、**积木**（每行一个彩色积木，内容从列表中选择）和 **代码**（语法着色、每个颜色代码前有对应颜色的方块，点击可打开取色器、折叠、查找和替换、按 Ctrl + Space 获取提示）。它们是同一个文件：在一处修改，其他视图随之显示。文件以标签页打开，**以地图显示所有文件** 会展示脚本之间如何相互通向。
 - **旁边的场景：** 读者在那一行看到的画面，使用您游戏自己的文本框、字体和选项按钮，并带有它的色调（`matrixcolor`）、模糊和着色器。可以更改说话者和台词、添加或移除角色，并为每个角色设置如何出现、站在哪里、如何退场。**独立窗口** 会按游戏的实际大小在单独的窗口中打开它，并在您编写时随之更新。
 - **角色：** 所有用 `Character()` 创建的角色：名字、颜色、他们的图片以及在哪里说话。
 - **图片：** 每张图片和每个动画（`image`），按实际动作播放。
@@ -69,6 +69,8 @@
 - **新建项目**：可基于应用自带的模板、您自己的模板文件夹、GitHub（输入 `name/project` 或搜索），或您手头的 `.zip` 文件。模板中的程序（`.exe`、`.bat` 等）会被排除。
 - **Ren'Py 文档** 就在故事旁边，可搜索：来自您的 Ren'Py 文件夹，或在您按下按钮时从 renpy.org 读取一次。
 - **谨慎对待您的文件：** 只写入您改动过的行；注释、空行和换行符保持不变。更改大约一秒后保存，**撤销** 可跨所有文件逐步回退，每个改过的脚本、声音和视频每天保留一份较早的副本。如果另一个程序改动了您也改过的文件，应用会询问您。
+- **同时打开多部小说：** **+** 或 Ctrl + T 会在同一窗口中打开另一个标签页，每个标签页都有自己的小说、撤销和预览。
+- **按您的方式保存：** 有一个**保存**按钮，并可在**设置 → 保存方式**中选择何时自动保存：每次更改后片刻、每隔几分钟，或从不。未保存的文字和打开的小说列表保存在这台电脑上应用的 `Settings` 文件夹中；崩溃或停电之后，应用会让您选择**恢复**或**重新开始**。
 - **小说版本号：** 标记 beta 版、alpha 版或演示版（`1.0.1d`），并可自动累加（默认关闭）。
 - **✨ 助手（可选，默认关闭）：** 回答关于脚本的问题并提出修改建议。每处修改都会先显示出来，并由应用自己的脚本读取器检查；在您按下 **写入** 之前，什么都不会写进去。由谁回答由您决定：**Claude**（您自己的密钥，`api.anthropic.com`）、**OpenRouter**（您自己的密钥，`openrouter.ai`；免费模型由可能保留您所发送内容的提供商运行，卡片上会注明）、**其他服务**（您输入的任何兼容 OpenAI 的地址和密钥）或 **这台电脑**（位于 `127.0.0.1:11434` 的 Ollama：任何内容都不会离开您的电脑）。
 - **不想用时，AI 不会出现。** 设置 → **显示 AI 功能** 初始为关闭：在您开启之前，绝不会向任何 AI 发送内容。

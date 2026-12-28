@@ -344,12 +344,13 @@ html[data-agtheme=light] ::-webkit-scrollbar-thumb{background:#c3c8cf}
     <p class="hint" style="margin:8px 0 0">The assistant sends your question, the open script and a list of what is in your novel to whoever answers. Nothing is sent until you ask.</p>
   </div>
   <div class="card" id="nmSetCard"><div class="sec" style="margin-top:0">Ren'Py</div><div id="nmSet"></div></div>
+  <div class="card"><div class="sec">Saving</div><div id="nmSaving"></div></div>
   <div class="card"><div class="sec">Keys</div><div id="nmKeys"></div></div>
   <div class="card"><div class="sec">Display</div><div class="ag-row"><div class="ag-t">Text size<small>Click the percentage to go back to 100%. On a PC, Ctrl + mouse wheel also changes it.</small></div><div id="textsize-slot"></div></div></div>
 </section>
 <script>/* the tab bar: the app itself, and its Settings (the same place in every aGolden app) */(function(){var b=document.getElementById("agTabs").children,s=document.getElementById("tab-set");function go(t){var on=t==="set";s.hidden=!on;document.body.classList.toggle("ag-set",on);for(var i=0;i<b.length;i++)b[i].classList.toggle("on",b[i].getAttribute("data-t")===t);if(window.nmTab)window.nmTab(t);if(on)window.scrollTo(0,0);}for(var i=0;i<b.length;i++)(function(x){x.onclick=function(){go(x.getAttribute("data-t"));};})(b[i]);window.agTab=go;})();</script>
 
-  <div id="nmBar" class="none"><span id="nmName" data-no-t></span><button type="button" id="nmUndo" title="Ctrl + Z">Undo</button><button type="button" id="nmRedo" title="Ctrl + Y">Redo</button><span class="g"></span><button type="button" onclick="N.projMenu(this)">Project ▾</button><button type="button" class="gold" id="nmRun" onclick="N.run()" title="F5">▶ Run</button></div>
+  <div id="nmBar" class="none"><span id="nmName" data-no-t></span><div id="nmWins" role="tablist" aria-label="Open novels"></div><button type="button" id="nmUndo" title="Ctrl + Z">Undo</button><button type="button" id="nmRedo" title="Ctrl + Y">Redo</button><button type="button" id="nmSave" onclick="N.flush&&N.flush();N.save().then(function(ok){if(ok)N.say('Saved')})">Save</button><span class="g"></span><button type="button" onclick="N.projMenu(this)">Project ▾</button><button type="button" class="gold" id="nmRun" onclick="N.run()" title="F5">▶ Run</button></div>
   <div id="nmV" data-ag-nocols></div>
   <div id="nmSt"></div>
 </main>
@@ -3001,7 +3002,7 @@ body.ag-bk-open :not(#ag-bk):not(#ag-bk *){scrollbar-width:none!important}body.a
   .ag-railed :is(.card,.ag-seccard) button:not(.agai-opt){white-space:normal;max-width:100%;height:auto;overflow-wrap:anywhere}
   #agSetRail{grid-column:1!important;grid-row:1/span 80;position:sticky;top:12px;margin-bottom:-200vh!important;      /* the list never makes a row taller (it made a gap under the first group) */display:flex;flex-direction:column;gap:3px;max-width:none!important;align-self:start;max-height:calc(100vh - 24px);overflow:auto}
   #agSetRail button{display:block;text-align:left;background:transparent;border:0;border-radius:9px;padding:8px 13px;font-weight:600;font-size:14.5px;color:var(--dim,#9aa1ad);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%;margin:0;flex:none;box-shadow:none}
-  #agSetRail button:hover{color:var(--text,#ececee)}#agSetRail button.on{background:var(--card,#16181c);color:var(--text,#ececee);box-shadow:inset 0 0 0 1px var(--line,#2c3038)}#agSetRail button.red{color:#ff7b72}
+  #agSetRail button:hover{color:var(--text,#ececee)}#agSetRail button.on{background:var(--card,#16181c);color:var(--text,#ececee);box-shadow:inset 0 0 0 1px var(--line,#2c3038)}#agSetRail button.red{color:#ff7b72}html[data-agtheme=light]:not(.ag-own) #agSetRail button.red{color:#b3261e}
   @media (max-width:1150px){#tab-set.ag-railed,body.set [data-ag-settings].ag-railed,.ag-railed{grid-template-columns:minmax(0,1fr)!important}.ag-railed>*,.ag-railed>div:has(>:is(.card,.ag-seccard))>*{grid-column:1!important}#agSetRail{grid-row:auto;margin-bottom:0!important;flex-direction:row;flex-wrap:wrap;top:0;z-index:5;background:var(--bg,#111317);padding:6px 0;max-height:none}#agSetRail button{width:auto}#agSetRail.ag-tall{position:static}}
 </style>
 <script id="ag-setlook-js">

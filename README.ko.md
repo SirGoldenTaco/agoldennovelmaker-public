@@ -1,4 +1,4 @@
-<!-- source-sha256: 653a4c4757c9b58f3422fc5e195a6baa5bd4d2cc21e95e728b391bea9ccd5b1b -->
+<!-- source-sha256: 22f3a2cd26447a7ed3aab83ae0860c5f138741646d1461cdbc3865951069b0d3 -->
 > 이 페이지는 기계 번역되었으며 오류가 있을 수 있습니다. 영어 페이지가 기준입니다: [README.md](README.md)
 
 # aGoldenNovelMaker
@@ -35,7 +35,7 @@ Ren'Py 팀이 만든 것이 아니며 Ren'Py가 들어 있지도 않습니다. �
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-screens-dark.png"><img src="docs/screenshots/novelmaker-screens-dark.png" width="420" alt="스크린"></a><br><b>스크린</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-characters-light.png"><img src="docs/screenshots/novelmaker-characters-light.png" width="420" alt="캐릭터 (밝은 테마)"></a><br><b>캐릭터 (밝은 테마)</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-transforms-dark.png"><img src="docs/screenshots/novelmaker-transforms-dark.png" width="420" alt="트랜스폼"></a><br><b>트랜스폼</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-languages-dark.png"><img src="docs/screenshots/novelmaker-languages-dark.png" width="420" alt="소설의 언어"></a><br><b>소설의 언어</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-audio-dark.png"><img src="docs/screenshots/novelmaker-audio-dark.png" width="420" alt="오디오"></a><br><b>오디오</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-video-dark.png"><img src="docs/screenshots/novelmaker-video-dark.png" width="420" alt="동영상"></a><br><b>동영상</b></td></tr>
-<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="빌드"></a><br><b>빌드</b></td></tr>
+<tr><td align="center" valign="top"><a href="docs/screenshots/novelmaker-build-dark.png"><img src="docs/screenshots/novelmaker-build-dark.png" width="420" alt="빌드"></a><br><b>빌드</b></td><td align="center" valign="top"><a href="docs/screenshots/novelmaker-code-dark.png"><img src="docs/screenshots/novelmaker-code-dark.png" width="420" alt="코드, 색 선택기 포함"></a><br><b>코드, 색 선택기 포함</b></td></tr>
 </table>
 
 <sub>스크린샷은 가상의 소설 "Harbour Lights"를 연 실제 앱 화면입니다.</sub>
@@ -48,7 +48,7 @@ Ren'Py 팀이 만든 것이 아니며 Ren'Py가 들어 있지도 않습니다. �
 
 ## 하는 일
 
-- **스토리를 세 가지 방식으로:** **트리**(대사마다 그림 카드, 선택지마다 분기; Shift + 마우스 휠로 확대/축소, 가운데 버튼으로 끌어 어디로든 이동, **맞추기**로 전체 너비 보기), **블록**(한 줄에 색 블록 하나, 목록에서 고르기), **코드**(색 구분, 접기, 찾아 바꾸기, Ctrl + Space 자동 완성). 모두 같은 파일이라 한 곳을 바꾸면 다른 곳에도 나타납니다. 파일은 탭으로 열리며, **모든 파일을 지도로 보기**는 스크립트가 서로 어떻게 이어지는지 보여 줍니다.
+- **스토리를 세 가지 방식으로:** **트리**(대사마다 그림 카드, 선택지마다 분기; Shift + 마우스 휠로 확대/축소, 가운데 버튼으로 끌어 어디로든 이동, **맞추기**로 전체 너비 보기), **블록**(한 줄에 색 블록 하나, 목록에서 고르기), **코드**(색 구분, 색 코드 앞에 그 색의 네모와 누르면 열리는 색 선택기, 접기, 찾아 바꾸기, Ctrl + Space 자동 완성). 모두 같은 파일이라 한 곳을 바꾸면 다른 곳에도 나타납니다. 파일은 탭으로 열리며, **모든 파일을 지도로 보기**는 스크립트가 서로 어떻게 이어지는지 보여 줍니다.
 - **옆에 있는 장면:** 독자가 해당 줄에서 보는 모습을 내 게임의 텍스트 상자, 글꼴, 선택지 버튼 그대로, 색조(`matrixcolor`), 흐림, 셰이더까지 함께 보여 줍니다. 말하는 사람과 대사를 바꾸고, 캐릭터를 추가하거나 빼고, 각자의 등장 방식, 서는 위치, 퇴장 방식을 설정합니다. **별도 창**을 누르면 게임의 실제 크기로 된 별도의 창에서 열리며, 글을 쓰는 대로 따라옵니다.
 - **캐릭터:** `Character()`로 만든 모든 인물의 이름, 색, 그림, 말하는 곳.
 - **이미지:** 모든 그림과 애니메이션(`image`)을 움직이는 그대로 재생합니다.
@@ -69,6 +69,8 @@ Ren'Py 팀이 만든 것이 아니며 Ren'Py가 들어 있지도 않습니다. �
 - **새 프로젝트**는 앱 자체 템플릿, 내 템플릿 폴더, GitHub(`name/project` 입력 또는 검색), 또는 가지고 있는 `.zip`에서 만듭니다. 템플릿 안의 프로그램(`.exe`, `.bat` 등)은 제외됩니다.
 - **Ren'Py 문서**를 스토리 옆에서 검색할 수 있습니다. Ren'Py 폴더에서 읽거나, 버튼을 누르면 renpy.org에서 한 번 읽어 옵니다.
 - **파일을 조심스럽게 다룹니다:** 바꾼 줄만 기록하며, 주석, 빈 줄, 줄 끝 문자는 그대로 남습니다. 변경은 약 1초 뒤에 저장되고, **실행 취소**는 모든 파일에 걸쳐 한 단계씩 되돌립니다. 바뀐 스크립트, 소리, 동영상마다 하루에 하나씩 이전 사본이 보관됩니다. 내가 바꾼 파일을 다른 프로그램도 바꿨다면 앱이 묻습니다.
+- **여러 소설을 동시에:** **+** 또는 Ctrl + T로 같은 창에 다른 탭을 엽니다. 탭마다 소설, 실행 취소, 미리보기가 따로 있습니다.
+- **원하는 방식으로 저장:** **저장** 버튼과, 자동 저장 시점을 고르는 **설정 → 저장 방식**: 바꿀 때마다 잠시 뒤, 몇 분마다, 또는 안 함. 저장 안 된 글과 열린 소설 목록은 이 PC의 앱 `Settings` 폴더에 보관됩니다. 비정상 종료나 정전 뒤에는 **복원**하거나 **새로 시작**할 수 있습니다.
 - **소설의 버전:** 베타, 알파, 데모 표시(`1.0.1d`)를 붙일 수 있으며 자동으로 올려 세기도 됩니다(꺼짐).
 - **✨ 도우미(선택, 꺼짐):** 스크립트에 관한 질문에 답하고 변경을 제안합니다. 모든 변경은 먼저 보여 주고 앱의 스크립트 판독기로 검사하며, **넣기**를 누르기 전에는 아무것도 들어가지 않습니다. 누가 답할지는 직접 고릅니다: **Claude**(내 키, `api.anthropic.com`), **OpenRouter**(내 키, `openrouter.ai`; 무료 모델은 보낸 내용을 보관할 수 있는 업체가 운영하며 카드에 그 사실이 표시됩니다), **기타 서비스**(직접 입력한 OpenAI 호환 주소와 키), **이 PC에서**(`127.0.0.1:11434`의 Ollama: 컴퓨터 밖으로 아무것도 나가지 않습니다).
 - **AI는 원하기 전에는 보이지 않습니다.** 설정 → **AI 기능 표시**는 처음에 꺼져 있으며, 켜기 전에는 AI에 아무것도 보내지 않습니다.
