@@ -1120,5 +1120,17 @@
  "Close the tab": "Close the tab",
  "Next tab": "Next tab",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} has changes from {2} that weren't saved. Bring them back?",
- "Saving": "Saving"
+ "Saving": "Saving",
+ "statement": "statement",
+ "value": "value",
+ "setting": "setting",
+ "style": "style",
+ "action": "action",
+ "step": "step",
+ "text tag": "text tag",
+ "layered picture": "layered picture",
+ "part of a screen": "part of a screen",
+ "text shader": "text shader",
+ "Looks that go together": "Looks that go together",
+ "Parts with an if are shown with the values the game begins with.": "Parts with an if are shown with the values the game begins with."
 }

@@ -1120,5 +1120,17 @@
  "Close the tab": "탭 닫기",
  "Next tab": "다음 탭",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1}에 저장되지 않은 {2}의 변경이 있습니다. 되살릴까요?",
- "Saving": "저장 방식"
+ "Saving": "저장 방식",
+ "statement": "명령문",
+ "value": "값",
+ "setting": "설정",
+ "style": "스타일",
+ "action": "액션",
+ "step": "단계",
+ "text tag": "텍스트 태그",
+ "layered picture": "레이어 이미지",
+ "part of a screen": "스크린의 부분",
+ "text shader": "텍스트 셰이더",
+ "Looks that go together": "함께 쓸 수 있는 모습",
+ "Parts with an if are shown with the values the game begins with.": "if가 있는 부분은 게임이 시작될 때의 값으로 표시됩니다."
 }

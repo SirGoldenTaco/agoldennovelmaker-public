@@ -1120,5 +1120,17 @@
  "Close the tab": "Fermer l'onglet",
  "Next tab": "Onglet suivant",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} a des changements du {2} qui n'ont pas été enregistrés. Les reprendre ?",
- "Saving": "Enregistrement"
+ "Saving": "Enregistrement",
+ "statement": "instruction",
+ "value": "valeur",
+ "setting": "réglage",
+ "style": "style",
+ "action": "action",
+ "step": "étape",
+ "text tag": "balise de texte",
+ "layered picture": "image en couches",
+ "part of a screen": "élément d’un écran",
+ "text shader": "shader de texte",
+ "Looks that go together": "Apparences qui vont ensemble",
+ "Parts with an if are shown with the values the game begins with.": "Les parties avec un if sont montrées avec les valeurs du début du jeu."
 }

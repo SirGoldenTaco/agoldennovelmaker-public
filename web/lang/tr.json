@@ -1120,5 +1120,17 @@
  "Close the tab": "Sekmeyi kapat",
  "Next tab": "Sonraki sekme",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} içinde {2} tarihli kaydedilmemiş değişiklikler var. Geri getirilsin mi?",
- "Saving": "Kaydetme"
+ "Saving": "Kaydetme",
+ "statement": "komut",
+ "value": "değer",
+ "setting": "ayar",
+ "style": "stil",
+ "action": "eylem",
+ "step": "adım",
+ "text tag": "metin etiketi",
+ "layered picture": "katmanlı resim",
+ "part of a screen": "ekran parçası",
+ "text shader": "metin gölgelendirici",
+ "Looks that go together": "Birlikte kullanılabilen görünümler",
+ "Parts with an if are shown with the values the game begins with.": "if içeren parçalar, oyunun başladığı değerlerle gösterilir."
 }

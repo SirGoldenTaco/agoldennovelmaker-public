@@ -1120,5 +1120,17 @@
  "Close the tab": "Fechar a aba",
  "Next tab": "Próxima aba",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} tem mudanças de {2} que não foram salvas. Trazer de volta?",
- "Saving": "Salvamento"
+ "Saving": "Salvamento",
+ "statement": "instrução",
+ "value": "valor",
+ "setting": "configuração",
+ "style": "estilo",
+ "action": "ação",
+ "step": "passo",
+ "text tag": "tag de texto",
+ "layered picture": "imagem em camadas",
+ "part of a screen": "parte de uma tela",
+ "text shader": "shader de texto",
+ "Looks that go together": "Aparências que combinam",
+ "Parts with an if are shown with the values the game begins with.": "As partes com um if são mostradas com os valores com que o jogo começa."
 }

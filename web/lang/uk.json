@@ -1120,5 +1120,17 @@
  "Close the tab": "Закрити вкладку",
  "Next tab": "Наступна вкладка",
  "{1} has changes from {2} that weren't saved. Bring them back?": "У {1} є незбережені зміни від {2}. Повернути їх?",
- "Saving": "Збереження"
+ "Saving": "Збереження",
+ "statement": "інструкція",
+ "value": "значення",
+ "setting": "налаштування",
+ "style": "стиль",
+ "action": "дія",
+ "step": "крок",
+ "text tag": "текстовий тег",
+ "layered picture": "багатошарова картинка",
+ "part of a screen": "частина екрана",
+ "text shader": "текстовий шейдер",
+ "Looks that go together": "Образи, які поєднуються",
+ "Parts with an if are shown with the values the game begins with.": "Частини з if показано зі значеннями, з яких починається гра."
 }

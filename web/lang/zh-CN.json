@@ -1120,5 +1120,17 @@
  "Close the tab": "关闭标签页",
  "Next tab": "下一个标签页",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} 有 {2} 未保存的更改。要恢复吗？",
- "Saving": "保存方式"
+ "Saving": "保存方式",
+ "statement": "语句",
+ "value": "值",
+ "setting": "设置",
+ "style": "样式",
+ "action": "动作",
+ "step": "步骤",
+ "text tag": "文本标签",
+ "layered picture": "分层图像",
+ "part of a screen": "界面的一部分",
+ "text shader": "文本着色器",
+ "Looks that go together": "可以一起使用的外观",
+ "Parts with an if are shown with the values the game begins with.": "带 if 的部分按游戏开始时的值显示。"
 }

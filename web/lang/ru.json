@@ -1120,5 +1120,17 @@
  "Close the tab": "Закрыть вкладку",
  "Next tab": "Следующая вкладка",
  "{1} has changes from {2} that weren't saved. Bring them back?": "В {1} есть несохранённые изменения от {2}. Вернуть их?",
- "Saving": "Сохранение"
+ "Saving": "Сохранение",
+ "statement": "инструкция",
+ "value": "значение",
+ "setting": "настройка",
+ "style": "стиль",
+ "action": "действие",
+ "step": "шаг",
+ "text tag": "текстовый тег",
+ "layered picture": "многослойная картинка",
+ "part of a screen": "часть экрана",
+ "text shader": "текстовый шейдер",
+ "Looks that go together": "Образы, которые сочетаются",
+ "Parts with an if are shown with the values the game begins with.": "Части с if показаны со значениями, с которых начинается игра."
 }

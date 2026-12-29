@@ -1120,5 +1120,17 @@
  "Close the tab": "關閉分頁",
  "Next tab": "下一個分頁",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} 有 {2} 未儲存的變更。要恢復嗎？",
- "Saving": "儲存方式"
+ "Saving": "儲存方式",
+ "statement": "陳述式",
+ "value": "值",
+ "setting": "設定",
+ "style": "樣式",
+ "action": "動作",
+ "step": "步驟",
+ "text tag": "文字標籤",
+ "layered picture": "分層圖片",
+ "part of a screen": "畫面的一部分",
+ "text shader": "文字著色器",
+ "Looks that go together": "可以一起使用的外觀",
+ "Parts with an if are shown with the values the game begins with.": "帶有 if 的部分會依遊戲開始時的值顯示。"
 }

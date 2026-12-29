@@ -1120,5 +1120,17 @@
  "Close the tab": "タブを閉じる",
  "Next tab": "次のタブ",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} には {2} の未保存の変更があります。戻しますか？",
- "Saving": "保存の設定"
+ "Saving": "保存の設定",
+ "statement": "命令文",
+ "value": "値",
+ "setting": "設定",
+ "style": "スタイル",
+ "action": "アクション",
+ "step": "ステップ",
+ "text tag": "テキストタグ",
+ "layered picture": "レイヤー画像",
+ "part of a screen": "スクリーンの部品",
+ "text shader": "テキストシェーダー",
+ "Looks that go together": "組み合わせられる見た目",
+ "Parts with an if are shown with the values the game begins with.": "if のある部分は、ゲーム開始時の値で表示されます。"
 }

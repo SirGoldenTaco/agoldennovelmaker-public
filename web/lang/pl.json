@@ -1120,5 +1120,17 @@
  "Close the tab": "Zamknij kartę",
  "Next tab": "Następna karta",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} ma zmiany z {2}, które nie zostały zapisane. Przywrócić je?",
- "Saving": "Zapisywanie"
+ "Saving": "Zapisywanie",
+ "statement": "instrukcja",
+ "value": "wartość",
+ "setting": "ustawienie",
+ "style": "styl",
+ "action": "akcja",
+ "step": "krok",
+ "text tag": "znacznik tekstu",
+ "layered picture": "obraz warstwowy",
+ "part of a screen": "część ekranu",
+ "text shader": "shader tekstu",
+ "Looks that go together": "Wyglądy, które można łączyć",
+ "Parts with an if are shown with the values the game begins with.": "Części z if są pokazane z wartościami, z którymi gra się zaczyna."
 }

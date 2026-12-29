@@ -1120,5 +1120,17 @@
  "Close the tab": "Chiudi la scheda",
  "Next tab": "Scheda successiva",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} ha modifiche del {2} che non sono state salvate. Recuperarle?",
- "Saving": "Salvataggio"
+ "Saving": "Salvataggio",
+ "statement": "istruzione",
+ "value": "valore",
+ "setting": "impostazione",
+ "style": "stile",
+ "action": "azione",
+ "step": "passo",
+ "text tag": "tag di testo",
+ "layered picture": "immagine a livelli",
+ "part of a screen": "parte di una schermata",
+ "text shader": "shader di testo",
+ "Looks that go together": "Aspetti che stanno insieme",
+ "Parts with an if are shown with the values the game begins with.": "Le parti con un if sono mostrate con i valori con cui inizia il gioco."
 }

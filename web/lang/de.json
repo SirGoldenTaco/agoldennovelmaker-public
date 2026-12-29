@@ -1120,5 +1120,17 @@
  "Close the tab": "Tab schließen",
  "Next tab": "Nächster Tab",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} hat Änderungen vom {2}, die nicht gespeichert wurden. Zurückholen?",
- "Saving": "Speichern"
+ "Saving": "Speichern",
+ "statement": "Anweisung",
+ "value": "Wert",
+ "setting": "Einstellung",
+ "style": "Stil",
+ "action": "Aktion",
+ "step": "Schritt",
+ "text tag": "Text-Tag",
+ "layered picture": "Schichtbild",
+ "part of a screen": "Teil eines Screens",
+ "text shader": "Text-Shader",
+ "Looks that go together": "Looks, die zusammenpassen",
+ "Parts with an if are shown with the values the game begins with.": "Teile mit einem if werden mit den Werten gezeigt, mit denen das Spiel beginnt."
 }

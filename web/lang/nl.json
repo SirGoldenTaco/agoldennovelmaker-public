@@ -1120,5 +1120,17 @@
  "Close the tab": "Tabblad sluiten",
  "Next tab": "Volgend tabblad",
  "{1} has changes from {2} that weren't saved. Bring them back?": "{1} heeft wijzigingen van {2} die niet zijn opgeslagen. Terughalen?",
- "Saving": "Opslaan"
+ "Saving": "Opslaan",
+ "statement": "opdracht",
+ "value": "waarde",
+ "setting": "instelling",
+ "style": "stijl",
+ "action": "actie",
+ "step": "stap",
+ "text tag": "tekst-tag",
+ "layered picture": "gelaagde afbeelding",
+ "part of a screen": "deel van een scherm",
+ "text shader": "tekstshader",
+ "Looks that go together": "Looks die samengaan",
+ "Parts with an if are shown with the values the game begins with.": "Delen met een if worden getoond met de waarden waarmee het spel begint."
 }
