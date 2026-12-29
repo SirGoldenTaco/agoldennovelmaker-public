@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 - **KI bleibt außer Sicht, bis du sie willst.** Einstellungen → **KI-Funktionen anzeigen** ist anfangs aus: Bis du es einschaltest, wird nie etwas an eine KI gesendet.
 - **Sicherung (optional, aus):** Kopien der Einstellungen dieser App an den Orten, die du wählst: ein Ordner (OneDrive-, Google-Drive- und Dropbox-Ordner gehen auch), ein USB-Stick oder WebDAV / Nextcloud (eine Adresse, die du eintippst). Deine Schlüssel kommen nur in eine Kopie, wenn du sie mit einem Passwort sperrst (AES-256-GCM). Deine Novels sind nicht darin: Bewahre davon eigene Kopien auf.
 - **Einstellungen → Protokolle:** Die App führt nur auf diesem Computer eine kurze Liste ihrer eigenen Fehler (`Settings\logs\errors.txt`, höchstens 512 KB); nichts wird gesendet.
-- **Dein Aussehen:** helles, dunkles und AMOLED-Design, Textgröße, Infobereich-Optionen und *Mit Windows starten*, alles aus.
+- **Dein Aussehen:** helles, dunkles und AMOLED-Design, Textgröße, Bewegung, Infobereich-Optionen und *Mit Windows starten*, alles aus.
 
 **Alles ist anfangs aus.** Jeder Schalter in den Einstellungen ist beim ersten Öffnen aus, und die App geht nicht online, bevor du etwas drückst. Das Design folgt der Hell-/Dunkel-Einstellung deines Geräts, bis du eines wählst.
 

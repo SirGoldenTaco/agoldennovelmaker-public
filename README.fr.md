@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 - **L'IA reste hors de vue tant que vous n'en voulez pas.** Paramètres → **Afficher les fonctions d'IA** est désactivé au départ : tant que vous ne l'activez pas, rien n'est jamais envoyé à une IA.
 - **Sauvegarde (facultative, désactivée) :** des copies des réglages de cette application aux endroits de votre choix : un dossier (les dossiers OneDrive, Google Drive et Dropbox conviennent aussi), une clé USB, ou WebDAV / Nextcloud (une adresse que vous saisissez). Vos clés ne vont dans une copie que si vous la verrouillez avec un mot de passe (AES-256-GCM). Vos romans n'y sont pas : gardez-en vos propres copies.
 - **Paramètres → Journaux :** l'application garde une courte liste de ses propres erreurs sur cet ordinateur seulement (`Settings\logs\errors.txt`, 512 Ko au maximum) ; rien n'est envoyé.
-- **Votre apparence :** thèmes Clair, Sombre et AMOLED, taille du texte, options de la zone de notification et *Démarrer avec Windows*, tous désactivés.
+- **Votre apparence :** thèmes Clair, Sombre et AMOLED, taille du texte, animations, options de la zone de notification et *Démarrer avec Windows*, tous désactivés.
 
 **Tout est désactivé au départ.** Chaque interrupteur des Paramètres est désactivé à la première ouverture, et l'application ne va pas en ligne avant que vous appuyiez sur quelque chose. Le thème suit le réglage clair / sombre de votre appareil tant que vous n'en choisissez pas un.
 

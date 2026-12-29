@@ -1,8 +1,7 @@
 ## What changed
 
-- **New: `style` values in the screen editor.** Click a part to see every style behind it, the nearest first: its own, then the ones it is made from. Change a value, its colour or the parent right there, add a setting, or empty one to take it out; the picture follows at once. A value that a nearer style overrides is dimmed.
-- **One-line styles count too.** `style window is default` shows with its parent, even when the style has no block, and all the lines of one style in different places are shown together.
-- **All styles of the game.** With nothing picked you see every style, those of this screen first, with a search box. A style that a part looks for but your scripts don't have can be made with one click.
-- **Beside the code as well.** On a `style` line in the code, the panel on the right shows that style and what it is made from, ready to change.
-- **New: screenshots.** F12, or the new **Screenshot** button beside **Pop out**, saves the picture you see in Story or Screens as a PNG at the game's real size, with its shaders, movements at that moment and pointed-at looks, and without the editor's outlines. F12 works in the pop-out window too. Pick the folder in *Settings → Screenshots* and another key in *Settings → Keys*.
-- **Closer to Ren'Py:** the name and the words of a `say` screen are drawn with `say_label` and `say_dialogue` even when the screen doesn't name them, and `clear` in a style now really clears what came before.
+- **New window.** The app draws its own window now: the name, the menu and the window buttons hang from the frame, in place of Windows' plain title bar. Moving it, resizing it and dragging it to an edge of the screen work as before. The one difference: resting the mouse on the maximize button no longer shows Windows 11's layout choices; **Win + Z** still does.
+- **New: Motion** (**Settings → Display → Motion**): Full, Calm or Off. Buttons light up as the mouse comes near, pages slide the way you go, and pop-ups open from the button you pressed. It starts **Off**, and stays off while your system's own animations are off.
+- **Fixed: update messages in English.** What the app says when it can't check for or save an update is now in your language too.
+
+Nothing in your projects changes, and there are no new internet connections.

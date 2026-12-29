@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > 이 페이지는 기계 번역되었으며 오류가 있을 수 있습니다. 영어 페이지가 기준입니다: [README.md](README.md)
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Ren'Py 팀이 만든 것이 아니며 Ren'Py가 들어 있지도 않습니다. �
 - **AI는 원하기 전에는 보이지 않습니다.** 설정 → **AI 기능 표시**는 처음에 꺼져 있으며, 켜기 전에는 AI에 아무것도 보내지 않습니다.
 - **백업(선택, 꺼짐):** 이 앱의 설정 사본을 고른 곳에 저장합니다: 폴더(OneDrive, Google Drive, Dropbox 폴더도 가능), USB 메모리, 또는 WebDAV / Nextcloud(직접 입력한 주소). 키는 암호로 잠근 경우에만 사본에 들어갑니다(AES-256-GCM). 소설은 포함되지 않으니 직접 사본을 보관하세요.
 - **설정 → 로그:** 앱은 자체 오류의 짧은 목록을 이 컴퓨터에만 보관합니다(`Settings\logs\errors.txt`, 최대 512 KB). 아무것도 보내지 않습니다.
-- **모양:** 밝은, 어두운, AMOLED 테마, 글자 크기, 트레이 옵션, *Windows 시작 시*. 모두 꺼져 있습니다.
+- **모양:** 밝은, 어두운, AMOLED 테마, 글자 크기, 움직임, 트레이 옵션, *Windows 시작 시*. 모두 꺼져 있습니다.
 
 **모든 것은 꺼진 상태로 시작합니다.** 처음 열면 설정의 모든 스위치가 꺼져 있고, 무언가를 누르기 전에는 앱이 인터넷에 연결하지 않습니다. 테마는 직접 고를 때까지 기기의 밝은 / 어두운 설정을 따릅니다.
 

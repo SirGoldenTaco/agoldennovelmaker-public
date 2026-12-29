@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 - **AI blijft uit beeld tot je het wilt.** Instellingen → **AI-functies tonen** staat eerst uit: tot je het aanzet, wordt er nooit iets naar een AI gestuurd.
 - **Back-up (optioneel, uit):** kopieën van de instellingen van deze app op de plekken die je kiest: een map (mappen van OneDrive, Google Drive en Dropbox werken ook), een USB-stick, of WebDAV / Nextcloud (een adres dat je typt). Je sleutels gaan alleen mee in een kopie als je die met een wachtwoord vergrendelt (AES-256-GCM). Je novels zitten er niet in: bewaar daar zelf kopieën van.
 - **Instellingen → Logboeken:** de app houdt alleen op deze computer een korte lijst van zijn eigen fouten bij (`Settings\logs\errors.txt`, hoogstens 512 KB); er wordt niets verzonden.
-- **Jouw uiterlijk:** lichte, donkere en AMOLED-thema's, tekstgrootte, opties voor het systeemvak en *Start met Windows*, allemaal uit.
+- **Jouw uiterlijk:** lichte, donkere en AMOLED-thema's, tekstgrootte, beweging, opties voor het systeemvak en *Start met Windows*, allemaal uit.
 
 **Alles staat eerst uit.** Elke schakelaar in Instellingen staat uit de eerste keer dat je de app opent, en de app gaat niet online tot je ergens op drukt. Het thema volgt de licht/donker-instelling van je apparaat tot je er een kiest.
 

@@ -132,7 +132,7 @@ const guardPage = (T) => { const wc = T.wc; T.pop = require("./popout").attach(m
   wc.on("will-navigate", (e, url) => { if (String(url).split("#")[0] === String(wc.getURL()).split("#")[0]) return;      // the page reloading itself (a new language): allowed
     e.preventDefault(); if (url.startsWith("https://")) shell.openExternal(url); }); };
 function createWindow() {
-  const win = new BrowserWindow({ width: 1500, height: 940, minWidth: 360, minHeight: 480, backgroundColor: "#14161a", title: "aGoldenNovelMaker", autoHideMenuBar: true, icon: path.join(__dirname, "icon.png"), webPreferences: { preload: path.join(__dirname, "preload.js"), contextIsolation: true, nodeIntegration: false, sandbox: true } });
+  const win = new BrowserWindow({ ...require("./frame").opts(), width: 1500, height: 940, minWidth: 360, minHeight: 480, backgroundColor: "#14161a", title: "aGoldenNovelMaker", autoHideMenuBar: true, icon: path.join(__dirname, "icon.png"), webPreferences: { preload: path.join(__dirname, "preload.js"), contextIsolation: true, nodeIntegration: false, sandbox: true } });
   mainWin = win; readSession(); guardPage(makeTab(1, win.webContents, null));
   for (const ev of ["resize", "maximize", "unmaximize", "enter-full-screen", "leave-full-screen", "restore", "show"]) win.on(ev, fitTab);
   win.on("focus", () => { const T = tabs.find((t) => t.id === front); if (T && T.view) T.wc.focus(); });

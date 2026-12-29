@@ -31,6 +31,7 @@
       "backup.js",
       "preload.js",
       "tray.js",
+      "frame.js",
       "danger.js",
       "locallog.js",
       "i18n-main.js",

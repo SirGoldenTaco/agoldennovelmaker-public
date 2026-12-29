@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Yapay zekâ, siz isteyene kadar ortada görünmez.** Ayarlar → **Yapay zekâ özelliklerini göster** kapalı başlar: siz açana kadar bir yapay zekâya hiçbir şey gönderilmez.
 - **Yedekleme (isteğe bağlı, kapalı):** bu uygulamanın ayarlarının seçtiğiniz yerlerdeki kopyaları: bir klasör (OneDrive, Google Drive ve Dropbox klasörleri de olur), bir USB bellek ya da WebDAV / Nextcloud (yazdığınız bir adres). Anahtarlarınız bir kopyaya yalnızca onu bir parolayla kilitlediğinizde girer (AES-256-GCM). Romanlarınız bunun içinde değildir: onların kopyalarını kendiniz saklayın.
 - **Ayarlar → Günlükler:** uygulama kendi hatalarının kısa bir listesini yalnızca bu bilgisayarda tutar (`Settings\logs\errors.txt`, en fazla 512 KB); hiçbir şey gönderilmez.
-- **Görünümünüz:** Açık, Koyu ve AMOLED temaları, metin boyutu, sistem tepsisi seçenekleri ve *Windows ile birlikte başlat*, hepsi kapalı.
+- **Görünümünüz:** Açık, Koyu ve AMOLED temaları, metin boyutu, hareket, sistem tepsisi seçenekleri ve *Windows ile birlikte başlat*, hepsi kapalı.
 
 **Her şey kapalı başlar.** İlk açışınızda Ayarlar'daki her anahtar kapalıdır ve siz bir şeye basana kadar uygulama internete bağlanmaz. Tema, siz birini seçene kadar cihazınızın açık / koyu ayarını izler.
 

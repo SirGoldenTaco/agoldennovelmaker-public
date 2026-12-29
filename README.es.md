@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Después abre un proyecto que ya tengas (la carpeta que tiene dentro una carpeta
 - **La IA se queda fuera de la vista hasta que la quieras.** Ajustes → **Mostrar funciones de IA** empieza desactivado: hasta que lo actives, nunca se envía nada a una IA.
 - **Copia de seguridad (opcional, desactivada):** copias de los ajustes de esta aplicación en los lugares que elijas: una carpeta (también sirven las de OneDrive, Google Drive y Dropbox), una memoria USB o WebDAV / Nextcloud (una dirección que escribes). Tus claves solo van en una copia si la bloqueas con una contraseña (AES-256-GCM). Tus novelas no van en ella: guarda tus propias copias.
 - **Ajustes → Registros:** la aplicación guarda una lista corta de sus propios errores solo en este equipo (`Settings\logs\errors.txt`, 512 KB como máximo); no se envía nada.
-- **Tu aspecto:** temas Claro, Oscuro y AMOLED, tamaño del texto, opciones de la bandeja e *Iniciar con Windows*, todo desactivado.
+- **Tu aspecto:** temas Claro, Oscuro y AMOLED, tamaño del texto, movimiento, opciones de la bandeja e *Iniciar con Windows*, todo desactivado.
 
 **Todo empieza desactivado.** Cada interruptor de Ajustes está desactivado la primera vez que la abres, y la aplicación no se conecta a internet hasta que pulses algo. El tema sigue el ajuste claro / oscuro de tu dispositivo hasta que elijas uno.
 

@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > 本頁面為機器翻譯，可能有錯誤。以英文頁面為準：[README.md](README.md)
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@
 - **不想用時，AI 不會出現。** 設定 → **顯示 AI 功能** 一開始是關閉的：在您開啟之前，絕不會傳送任何內容給 AI。
 - **備份（選用，預設關閉）：** 將本應用程式的設定複本存到您挑選的位置：資料夾（OneDrive、Google Drive 和 Dropbox 資料夾也可以）、USB 隨身碟，或 WebDAV / Nextcloud（您輸入的位址）。只有當您用密碼鎖定複本（AES-256-GCM）時，金鑰才會放進複本。您的小說不在其中：請自行保存它們的複本。
 - **設定 → 日誌：** 應用程式只在這台電腦上保存一份簡短的自身錯誤清單（`Settings\logs\errors.txt`，最多 512 KB）；不會傳送任何內容。
-- **您的外觀：** 淺色、深色和 AMOLED 主題、文字大小、系統匣選項以及 *隨 Windows 啟動*，全部預設關閉。
+- **您的外觀：** 淺色、深色和 AMOLED 主題、文字大小、動態效果、系統匣選項以及 *隨 Windows 啟動*，全部預設關閉。
 
 **一切預設關閉。** 第一次開啟時，「設定」中的每個開關都是關閉的，在您按下某個按鈕之前，應用程式不會連上網路。在您選定主題之前，主題會跟隨裝置的淺色 / 深色設定。
 

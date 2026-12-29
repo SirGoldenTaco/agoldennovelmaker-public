@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Poi apri un progetto che hai già (la cartella che contiene una cartella `game`)
 - **L'AI resta fuori dalla vista finché non la vuoi.** Impostazioni → **Mostra le funzioni AI** all'inizio è disattivato: finché non lo attivi, non viene mai inviato nulla a un'AI.
 - **Backup (facoltativo, disattivato):** copie delle impostazioni di questa app nei posti che scegli: una cartella (vanno bene anche quelle di OneDrive, Google Drive e Dropbox), una chiavetta USB, o WebDAV / Nextcloud (un indirizzo che scrivi tu). Le tue chiavi finiscono in una copia solo se la blocchi con una password (AES-256-GCM). I tuoi romanzi non ci sono: conservane copie tue.
 - **Impostazioni → Log:** l'app conserva un breve elenco dei propri errori solo su questo computer (`Settings\logs\errors.txt`, al massimo 512 KB); non viene inviato nulla.
-- **Il tuo aspetto:** temi Chiaro, Scuro e AMOLED, dimensione del testo, opzioni dell'area di notifica e *Avvia con Windows*, tutti disattivati.
+- **Il tuo aspetto:** temi Chiaro, Scuro e AMOLED, dimensione del testo, movimento, opzioni dell'area di notifica e *Avvia con Windows*, tutti disattivati.
 
 **All'inizio è tutto disattivato.** Ogni interruttore nelle Impostazioni è disattivato la prima volta che la apri, e l'app non va online finché non premi qualcosa. Il tema segue l'impostazione chiaro / scuro del tuo dispositivo finché non ne scegli uno.
 

@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentr
 - **A IA fica fora de vista até você querer.** Configurações → **Mostrar recursos de IA** começa desativado: até você ativar, nada é enviado a uma IA.
 - **Backup (opcional, desativado):** cópias das configurações deste app nos lugares que você escolher: uma pasta (pastas do OneDrive, Google Drive e Dropbox também funcionam), um pen drive ou WebDAV / Nextcloud (um endereço que você digita). As suas chaves só entram em uma cópia quando você a protege com uma senha (AES-256-GCM). As suas novels não estão nela: guarde as suas próprias cópias delas.
 - **Configurações → Registros:** o app mantém uma lista curta dos próprios erros somente neste computador (`Settings\logs\errors.txt`, no máximo 512 KB); nada é enviado.
-- **A sua aparência:** temas Claro, Escuro e AMOLED, tamanho do texto, opções de bandeja e *Iniciar com o Windows*, tudo desativado.
+- **A sua aparência:** temas Claro, Escuro e AMOLED, tamanho do texto, movimento, opções de bandeja e *Iniciar com o Windows*, tudo desativado.
 
 **Tudo começa desativado.** Todas as chaves em Configurações estão desligadas na primeira vez que você abre, e o app não acessa a internet até você pressionar algo. O tema segue a configuração claro / escuro do seu dispositivo até você escolher um.
 

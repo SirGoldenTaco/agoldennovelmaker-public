@@ -1,5 +1,7 @@
-<!-- source-sha256: 5a5525b4e07719354514b884d1f1a48646b14bd01c4333ccb1ec7fad9fb929da -->
+<!-- source-sha256: 560a69b8ae9d592c3c2e13155ceceda1977841bd1dc0562ad446492296590b10 -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
 
 # aGoldenNovelMaker
 
@@ -76,7 +78,7 @@ Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), 
 - **AI nie pokazuje się, dopóki tego nie chcesz.** Ustawienia → **Pokazuj funkcje AI** jest na początku wyłączone: dopóki tego nie włączysz, nic nigdy nie jest wysyłane do AI.
 - **Kopia zapasowa (opcjonalna, wyłączona):** kopie ustawień tej aplikacji w miejscach, które wybierzesz: folder (foldery OneDrive, Google Drive i Dropbox też działają), pamięć USB albo WebDAV / Nextcloud (adres, który wpiszesz). Twoje klucze trafiają do kopii tylko wtedy, gdy zabezpieczysz ją hasłem (AES-256-GCM). Twoich nowel w niej nie ma: rób ich własne kopie.
 - **Ustawienia → Dzienniki:** aplikacja prowadzi krótką listę własnych błędów tylko na tym komputerze (`Settings\logs\errors.txt`, najwyżej 512 KB); nic nie jest wysyłane.
-- **Twój wygląd:** motywy jasny, ciemny i AMOLED, rozmiar tekstu, opcje zasobnika i *Uruchom z Windowsem*, wszystko wyłączone.
+- **Twój wygląd:** motywy jasny, ciemny i AMOLED, rozmiar tekstu, ruch, opcje zasobnika i *Uruchom z Windowsem*, wszystko wyłączone.
 
 **Wszystko jest na początku wyłączone.** Każdy przełącznik w Ustawieniach jest wyłączony przy pierwszym otwarciu, a aplikacja nie łączy się z internetem, dopóki czegoś nie naciśniesz. Motyw podąża za jasnym / ciemnym ustawieniem urządzenia, dopóki nie wybierzesz własnego.
 

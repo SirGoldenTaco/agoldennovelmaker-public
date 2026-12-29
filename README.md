@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
+
 # aGoldenNovelMaker
 
 Makes visual novels with [Ren'Py](https://www.renpy.org), on Windows: the story as a tree, as blocks or as code, with the scene beside it. Your novel stays an ordinary Ren'Py project: plain `.rpy` files that Ren'Py and any editor open too.
@@ -73,7 +75,7 @@ Then open a project you already have (the folder that has a folder `game` in it)
 - **AI stays out of sight until you want it.** Settings → **Show AI features** starts off: until you turn it on, nothing is ever sent to an AI.
 - **Backup (optional, off):** copies of this app's settings in the places you pick: a folder (OneDrive, Google Drive and Dropbox folders work too), a USB key, or WebDAV / Nextcloud (an address you type). Your keys go in a copy only when you lock it with a password (AES-256-GCM). Your novels aren't in it: keep your own copies of those.
 - **Settings → Logs:** the app keeps a short list of its own errors on this computer only (`Settings\logs\errors.txt`, at most 512 KB); nothing is sent.
-- **Your look:** Light, Dark and AMOLED themes, text size, tray options and *Start with Windows*, all off.
+- **Your look:** Light, Dark and AMOLED themes, text size, motion, tray options and *Start with Windows*, all off.
 
 **Everything starts off.** Every switch in Settings is off the first time you open it, and the app doesn't go online until you press something. The theme follows your device's light / dark setting until you pick one.
 
