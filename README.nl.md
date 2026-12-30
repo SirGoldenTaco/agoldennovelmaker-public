@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 ## Wat hij doet
 
 - **Het verhaal, op drie manieren:** **Boom** (een afbeeldingskaart voor elke regel, takken voor elke keuze; Shift + muiswiel zoomt, slepen met de middelste knop verschuift hem overal heen, **Passend** toont de hele breedte), **Blokken** (één gekleurd blok per regel, met lijsten om uit te kiezen) en **Code** (kleuren, een vierkantje in zijn kleur voor elke kleurcode met een kleurkiezer erachter, inklappen, zoeken en vervangen, suggesties met Ctrl + Space). Het is hetzelfde bestand: een wijziging in de ene weergave zie je in de andere. Bestanden openen in tabbladen, en **Alle bestanden als kaart** toont hoe de scripts naar elkaar leiden. De codeweergave stelt elke naam uit de documentatie van Ren'Py voor die past waar je bent, met wat er tussen de haakjes hoort.
-- **De scène ernaast:** wat de lezer bij die regel ziet, in het tekstvak, de lettertypen en de keuzeknoppen van je eigen game, met de tinten (`matrixcolor`), vervaging en shaders ervan. Verander wie er spreekt en wat die zegt, voeg personages toe of verwijder ze, en stel voor elk in hoe ze binnenkomen, waar ze staan en hoe ze weggaan. **Los venster** opent de scène in een eigen venster op de echte grootte van de game, en die volgt mee terwijl je schrijft.
+- **De scène ernaast:** wat de lezer bij die regel ziet, in het tekstvak, de lettertypen en de keuzeknoppen van je eigen game, met de tinten (`matrixcolor`), vervaging en shaders ervan. Verander wie er spreekt en wat die zegt, voeg personages toe of verwijder ze, en stel voor elk in hoe ze binnenkomen, waar ze staan en hoe ze weggaan. **Los venster** opent de scène in een eigen venster op de echte grootte van de game, en die volgt mee terwijl je schrijft. Zijafbeeldingen, tekstballonnen, het klik-om-door-te-gaan-teken, tekstshaders en het vak van `renpy.input` zie je ook.
 - **Personages:** iedereen die met `Character()` is gemaakt: naam, kleur, hun afbeeldingen en waar ze spreken.
 - **Afbeeldingen:** elke afbeelding en animatie (`image`), afgespeeld zoals ze bewegen. Gelaagde afbeeldingen (`layeredimage`) tonen hun looks, klaar om te proberen.
 - **Waarden:** elke `define`, `default` en `persistent`, en waar die wordt gebruikt.

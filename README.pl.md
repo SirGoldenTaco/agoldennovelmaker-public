@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), 
 ## Co potrafi
 
 - **Historia na trzy sposoby:** **Drzewo** (karta z obrazem dla każdego wiersza, gałęzie dla każdego wyboru; Shift + rolka myszy powiększa, przeciąganie środkowym przyciskiem przesuwa je dowolnie, **Dopasuj** pokazuje całą szerokość), **Bloki** (jeden kolorowy blok na wiersz, z listami do wyboru) i **Kod** (kolory, przed każdym kodem koloru kwadrat w tym kolorze, a po kliknięciu wybór koloru, zwijanie, szukanie i zamiana, podpowiedzi przez Ctrl + Space). To ten sam plik: zmiana w jednym widoku pojawia się w pozostałych. Pliki otwierają się w kartach, a **Wszystkie pliki jako mapa** pokazuje, jak skrypty prowadzą do siebie nawzajem. Widok kodu podpowiada każdą nazwę z dokumentacji Ren'Py pasującą do miejsca, w którym jesteś, razem z tym, co wpisuje się w nawiasach.
-- **Scena obok:** to, co czytelnik widzi przy tym wierszu, z polem tekstowym, czcionkami i przyciskami wyboru twojej gry, z jej zabarwieniem (`matrixcolor`), rozmyciem i shaderami. Zmień, kto mówi i co mówi, dodawaj lub usuwaj postacie i ustaw dla każdej, jak wchodzi, gdzie stoi i jak wychodzi. **Osobne okno** otwiera scenę we własnym oknie w prawdziwym rozmiarze gry, a ono nadąża za tym, co piszesz.
+- **Scena obok:** to, co czytelnik widzi przy tym wierszu, z polem tekstowym, czcionkami i przyciskami wyboru twojej gry, z jej zabarwieniem (`matrixcolor`), rozmyciem i shaderami. Zmień, kto mówi i co mówi, dodawaj lub usuwaj postacie i ustaw dla każdej, jak wchodzi, gdzie stoi i jak wychodzi. **Osobne okno** otwiera scenę we własnym oknie w prawdziwym rozmiarze gry, a ono nadąża za tym, co piszesz. Widać też obrazy boczne, dymki, znak „kliknij, aby kontynuować”, shadery tekstu i pole `renpy.input`.
 - **Postacie:** wszyscy utworzeni przez `Character()`: imię, kolor, ich obrazy i miejsca, w których mówią.
 - **Obrazy:** każdy obraz i animacja (`image`), odtwarzane tak, jak się ruszają. Obrazy warstwowe (`layeredimage`) pokazują swoje wyglądy, gotowe do wypróbowania.
 - **Wartości:** każde `define`, `default` i `persistent` oraz miejsce, gdzie jest używane.

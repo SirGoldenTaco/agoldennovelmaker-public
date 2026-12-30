@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 ## Ce qu'elle fait
 
 - **L'histoire, de trois façons :** **Arbre** (une carte illustrée pour chaque ligne, des branches pour chaque choix; Maj + molette zoome, glisser avec le bouton du milieu le déplace où vous voulez, **Ajuster** montre toute la largeur), **Blocs** (un bloc coloré par ligne, avec des listes où choisir) et **Code** (couleurs, un carré de sa couleur devant chaque code couleur avec un sélecteur derrière, repliage, recherche et remplacement, suggestions avec Ctrl + Espace). C'est le même fichier : un changement dans une vue apparaît dans les autres. Les fichiers s'ouvrent dans des onglets, et **Tous les fichiers en carte** montre comment les scripts mènent les uns aux autres. La vue du code suggère tous les noms de la documentation de Ren'Py qui conviennent à l'endroit où vous êtes, avec ce qui va entre leurs parenthèses.
-- **La scène à côté :** ce que le lecteur voit à cette ligne, dans la boîte de texte, les polices et les boutons de choix de votre propre jeu, avec ses teintes (`matrixcolor`), son flou et ses shaders. Changez qui parle et ce qu'il dit, ajoutez ou retirez des personnages, et réglez pour chacun comment il arrive, où il se tient et comment il s'en va. **Détacher** l'ouvre dans sa propre fenêtre à la taille réelle du jeu, et elle suit pendant que vous écrivez.
+- **La scène à côté :** ce que le lecteur voit à cette ligne, dans la boîte de texte, les polices et les boutons de choix de votre propre jeu, avec ses teintes (`matrixcolor`), son flou et ses shaders. Changez qui parle et ce qu'il dit, ajoutez ou retirez des personnages, et réglez pour chacun comment il arrive, où il se tient et comment il s'en va. **Détacher** l'ouvre dans sa propre fenêtre à la taille réelle du jeu, et elle suit pendant que vous écrivez. Les images de côté, les bulles, le signe « cliquer pour continuer », les shaders de texte et le champ de `renpy.input` s'affichent aussi.
 - **Personnages :** tous ceux créés avec `Character()` : nom, couleur, leurs images et les endroits où ils parlent.
 - **Images :** chaque image et chaque animation (`image`), jouée comme elle bouge. Les images en couches (`layeredimage`) montrent leurs apparences, à essayer.
 - **Valeurs :** chaque `define`, `default` et `persistent`, et où il est utilisé.

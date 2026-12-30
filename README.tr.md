@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 ## Neler yapar
 
 - **Hikâye, üç biçimde:** **Ağaç** (her replik için resimli bir kart, her seçim için dallar; Shift + fare tekerleği yakınlaştırır, orta düğmeyle sürüklemek onu istediğiniz yere taşır, **Sığdır** tüm genişliği gösterir), **Bloklar** (her satır için renkli bir blok, seçilecek listelerle) ve **Kod** (renklendirme, her renk kodunun önünde kendi renginde bir kare ve tıklayınca renk seçici, katlama, bul ve değiştir, Ctrl + Space ile öneriler). Bunlar aynı dosyadır: birinde yapılan değişiklik diğerlerinde de görünür. Dosyalar sekmelerde açılır ve **Tüm dosyalar harita olarak** betiklerin birbirine nasıl bağlandığını gösterir. Kod görünümü, Ren'Py belgelerindeki adlardan bulunduğunuz yere uyan her birini, parantez içine ne yazılacağıyla birlikte önerir.
-- **Yanında sahne:** okuyucunun o satırda gördüğü şey, oyununuzun kendi metin kutusu, yazı tipleri ve seçim düğmeleriyle, renk tonlamaları (`matrixcolor`), bulanıklaştırması ve shader'larıyla. Kimin konuştuğunu ve ne dediğini değiştirin, karakter ekleyin ya da kaldırın, her biri için sahneye nasıl geldiğini, nerede durduğunu ve nasıl gittiğini ayarlayın. **Ayrı pencere** sahneyi oyunun gerçek boyutunda kendi penceresinde açar ve siz yazarken onu izler.
+- **Yanında sahne:** okuyucunun o satırda gördüğü şey, oyununuzun kendi metin kutusu, yazı tipleri ve seçim düğmeleriyle, renk tonlamaları (`matrixcolor`), bulanıklaştırması ve shader'larıyla. Kimin konuştuğunu ve ne dediğini değiştirin, karakter ekleyin ya da kaldırın, her biri için sahneye nasıl geldiğini, nerede durduğunu ve nasıl gittiğini ayarlayın. **Ayrı pencere** sahneyi oyunun gerçek boyutunda kendi penceresinde açar ve siz yazarken onu izler. Yan resimler, konuşma balonları, devam etmek için tıkla işareti, metin gölgelendiricileri ve `renpy.input` kutusu da görünür.
 - **Karakterler:** `Character()` ile oluşturulan herkes: adı, rengi, resimleri ve nerede konuştuğu.
 - **Resimler:** her resim ve animasyon (`image`), hareket ettiği gibi oynatılır. Katmanlı resimler (`layeredimage`) görünümlerini denemeye hazır olarak gösterir.
 - **Değerler:** her `define`, `default` ve `persistent` ve nerede kullanıldığı.

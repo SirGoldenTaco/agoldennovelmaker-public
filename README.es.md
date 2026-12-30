@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Después abre un proyecto que ya tengas (la carpeta que tiene dentro una carpeta
 ## Qué hace
 
 - **La historia, de tres maneras:** **Árbol** (una tarjeta con imagen para cada línea, ramas para cada opción; Mayús + rueda del ratón amplía, arrastrar con el botón central lo mueve a cualquier sitio, **Ajustar** muestra todo el ancho), **Bloques** (un bloque de color por línea, con listas donde elegir) y **Código** (colores, un cuadrado con su color delante de cada código de color y un selector al hacer clic, plegado, buscar y reemplazar, sugerencias con Ctrl + Espacio). Son el mismo archivo: un cambio en una se ve en las otras. Los archivos se abren en pestañas, y **Todos los archivos como mapa** muestra cómo se llevan unos scripts a otros. La vista de código sugiere todos los nombres de la documentación de Ren'Py que encajan donde estás, con lo que va entre sus paréntesis.
-- **La escena al lado:** lo que ve el lector en esa línea, en el cuadro de texto, las fuentes y los botones de opción de tu propio juego, con sus tintes (`matrixcolor`), desenfoque y shaders. Cambia quién habla y qué dice, añade o quita personajes, y ajusta para cada uno cómo entra, dónde se coloca y cómo sale. **Abrir aparte** la abre en su propia ventana al tamaño real del juego, y va siguiendo mientras escribes.
+- **La escena al lado:** lo que ve el lector en esa línea, en el cuadro de texto, las fuentes y los botones de opción de tu propio juego, con sus tintes (`matrixcolor`), desenfoque y shaders. Cambia quién habla y qué dice, añade o quita personajes, y ajusta para cada uno cómo entra, dónde se coloca y cómo sale. **Abrir aparte** la abre en su propia ventana al tamaño real del juego, y va siguiendo mientras escribes. También se ven las imágenes laterales, los bocadillos, la señal de clic para continuar, los shaders de texto y el cuadro de `renpy.input`.
 - **Personajes:** todos los creados con `Character()`: nombre, color, sus imágenes y dónde hablan.
 - **Imágenes:** cada imagen y animación (`image`), reproducida tal como se mueve. Las imágenes por capas (`layeredimage`) muestran sus aspectos, listos para probar.
 - **Valores:** cada `define`, `default` y `persistent`, y dónde se usa.

@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 ## Was die App kann
 
 - **Die Geschichte, auf drei Arten:** **Baum** (eine Bildkarte für jede Zeile, Zweige für jede Auswahl; Umschalt + Mausrad vergrößert, Ziehen mit der mittleren Maustaste verschiebt ihn überallhin, **Einpassen** zeigt die ganze Breite), **Blöcke** (ein farbiger Block pro Zeile, mit Listen zum Auswählen) und **Code** (Farben, vor jedem Farbcode ein Quadrat in seiner Farbe mit einer Farbauswahl dahinter, Einklappen, Suchen und Ersetzen, Vorschläge mit Ctrl + Space). Es ist dieselbe Datei: Eine Änderung in einer Ansicht erscheint in den anderen. Dateien öffnen sich in Tabs, und **Alle Dateien als Karte** zeigt, wie die Skripte zueinander führen. Die Code-Ansicht schlägt jeden Namen aus der Ren'Py-Dokumentation vor, der an die Stelle passt, samt dem, was in die Klammern gehört.
-- **Die Szene daneben:** was der Leser bei dieser Zeile sieht, in der Textbox, den Schriften und den Auswahlknöpfen deines eigenen Spiels, mit seinen Färbungen (`matrixcolor`), Unschärfe und Shadern. Ändere, wer spricht und was er sagt, füge Figuren hinzu oder entferne sie, und lege für jede fest, wie sie hereinkommt, wo sie steht und wie sie geht. **Herauslösen** öffnet sie in einem eigenen Fenster in der echten Größe des Spiels, und sie geht mit, während du schreibst.
+- **Die Szene daneben:** was der Leser bei dieser Zeile sieht, in der Textbox, den Schriften und den Auswahlknöpfen deines eigenen Spiels, mit seinen Färbungen (`matrixcolor`), Unschärfe und Shadern. Ändere, wer spricht und was er sagt, füge Figuren hinzu oder entferne sie, und lege für jede fest, wie sie hereinkommt, wo sie steht und wie sie geht. **Herauslösen** öffnet sie in einem eigenen Fenster in der echten Größe des Spiels, und sie geht mit, während du schreibst. Seitenbilder, Sprechblasen, das Klick-zum-Weiter-Zeichen, Text-Shader und das Feld von `renpy.input` erscheinen auch.
 - **Figuren:** alle, die mit `Character()` erstellt wurden: Name, Farbe, ihre Bilder und wo sie sprechen.
 - **Bilder:** jedes Bild und jede Animation (`image`), abgespielt, wie es sich bewegt. Schichtbilder (`layeredimage`) zeigen ihre Looks zum Ausprobieren.
 - **Werte:** jedes `define`, `default` und `persistent` und wo es verwendet wird.

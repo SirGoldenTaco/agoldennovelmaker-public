@@ -1,4 +1,4 @@
-<!-- source-sha256: 079013f8934dd1b324fcdd2bdaa11aeb21ec2fddc14178d2915659923302d3aa -->
+<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -51,7 +51,7 @@ Poi apri un progetto che hai già (la cartella che contiene una cartella `game`)
 ## Cosa fa
 
 - **La storia, in tre modi:** **Albero** (una scheda illustrata per ogni riga, rami per ogni scelta; Maiusc + rotellina ingrandisce, trascinando con il tasto centrale lo sposti ovunque, **Adatta** mostra tutta la larghezza), **Blocchi** (un blocco colorato per riga, con elenchi da cui scegliere) e **Codice** (colori, un quadratino del suo colore davanti a ogni codice colore con un selettore al clic, compressione, cerca e sostituisci, suggerimenti con Ctrl + Spazio). Sono lo stesso file: una modifica in uno compare negli altri. I file si aprono in schede, e **Tutti i file come mappa** mostra come gli script portano l'uno all'altro. La vista del codice suggerisce ogni nome della documentazione di Ren'Py adatto al punto in cui sei, con ciò che va tra le parentesi.
-- **La scena accanto:** ciò che il lettore vede a quella riga, nel riquadro di testo, con i font e i pulsanti di scelta del tuo gioco, con le sue tinte (`matrixcolor`), la sfocatura e gli shader. Cambia chi parla e cosa dice, aggiungi o togli personaggi, e imposta per ciascuno come entra, dove sta e come esce. **Stacca** la apre in una finestra a sé alla dimensione reale del gioco, e segue mentre scrivi.
+- **La scena accanto:** ciò che il lettore vede a quella riga, nel riquadro di testo, con i font e i pulsanti di scelta del tuo gioco, con le sue tinte (`matrixcolor`), la sfocatura e gli shader. Cambia chi parla e cosa dice, aggiungi o togli personaggi, e imposta per ciascuno come entra, dove sta e come esce. **Stacca** la apre in una finestra a sé alla dimensione reale del gioco, e segue mentre scrivi. Si vedono anche le immagini laterali, i fumetti, il segno «clicca per continuare», gli shader di testo e la casella di `renpy.input`.
 - **Personaggi:** tutti quelli creati con `Character()`: nome, colore, le loro immagini e dove parlano.
 - **Immagini:** ogni immagine e animazione (`image`), riprodotta come si muove. Le immagini a livelli (`layeredimage`) mostrano i loro aspetti, pronti da provare.
 - **Valori:** ogni `define`, `default` e `persistent`, e dove è usato.
