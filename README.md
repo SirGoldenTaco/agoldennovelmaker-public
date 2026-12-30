@@ -170,7 +170,7 @@ If you turned on *Start with Windows*, turn it off first.
 - There is no Linux, Mac or phone version yet.
 - The code editor inside is [CodeMirror 5](https://codemirror.net/5/) (MIT licence, see `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) by Kirill Live showed how good a story tree is; none of its code is in here.
 - A hobby project, provided as is, without warranty.
-- Found a bug? [Open an issue](../../issues/new/choose) (keep personal details out of it). A security problem? See [SECURITY.md](.github/SECURITY.md).
+- Found a bug? [Open an issue](../../issues/new/choose) (keep personal details out of it). A security problem? See [SECURITY.md](.github/SECURITY.md). In the app: **Settings → Suggest or report a bug** (it opens this page; the app itself sends nothing).
 
 ## What changed
 

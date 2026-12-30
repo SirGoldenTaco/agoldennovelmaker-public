@@ -1,4 +1,4 @@
-<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
+<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -175,7 +175,7 @@ Als je *Start met Windows* hebt aangezet, zet dat dan eerst uit.
 - Er is nog geen versie voor Linux, Mac of telefoon.
 - De ingebouwde code-editor is [CodeMirror 5](https://codemirror.net/5/) (MIT-licentie, zie `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) van Kirill Live liet zien hoe goed een verhaalboom is; niets van zijn code zit hierin.
 - Een hobbyproject, aangeboden zoals het is, zonder garantie.
-- Een fout gevonden? [Open een issue](../../issues/new/choose) (laat persoonlijke gegevens erbuiten). Een beveiligingsprobleem? Zie [SECURITY.md](.github/SECURITY.md).
+- Een fout gevonden? [Open een issue](../../issues/new/choose) (laat persoonlijke gegevens erbuiten). Een beveiligingsprobleem? Zie [SECURITY.md](.github/SECURITY.md). In de app: **Instellingen → Idee voorstellen of bug melden** (opent deze pagina; de app zelf verstuurt niets).
 
 ## Wat er veranderd is
 

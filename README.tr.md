@@ -1,4 +1,4 @@
-<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
+<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -175,7 +175,7 @@ bir kez daha sorar ve neyin gideceğini, neyin kalacağını tam olarak gösteri
 - Henüz Linux, Mac ya da telefon sürümü yok.
 - İçindeki kod düzenleyici [CodeMirror 5](https://codemirror.net/5/)'tir (MIT lisansı, bkz. `web/vendor/codemirror-LICENSE.txt`). Kirill Live'ın [Tuesday JS](https://kirill-live.itch.io/tuesday-js) çalışması bir hikâye ağacının ne kadar iyi olabileceğini gösterdi; burada onun hiçbir kodu yok.
 - Bir hobi projesidir, olduğu gibi, garantisiz sunulur.
-- Bir hata mı buldunuz? [Bir issue açın](../../issues/new/choose) (kişisel bilgileri dışarıda tutun). Güvenlik sorunu mu? Bkz. [SECURITY.md](.github/SECURITY.md).
+- Bir hata mı buldunuz? [Bir issue açın](../../issues/new/choose) (kişisel bilgileri dışarıda tutun). Güvenlik sorunu mu? Bkz. [SECURITY.md](.github/SECURITY.md). Uygulamada: **Ayarlar → Fikir öner veya hata bildir** (bu sayfayı açar; uygulamanın kendisi hiçbir şey göndermez).
 
 ## Neler değişti
 

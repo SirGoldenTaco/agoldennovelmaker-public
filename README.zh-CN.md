@@ -1,4 +1,4 @@
-<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
+<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
 > 本页面为机器翻译，可能存在错误。以英文页面为准：[README.md](README.md)
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -175,7 +175,7 @@
 - 目前还没有 Linux、Mac 或手机版本。
 - 内置的代码编辑器是 [CodeMirror 5](https://codemirror.net/5/)（MIT 许可证，见 `web/vendor/codemirror-LICENSE.txt`）。Kirill Live 的 [Tuesday JS](https://kirill-live.itch.io/tuesday-js) 展示了故事树可以有多好用；这里没有使用它的任何代码。
 - 这是一个业余项目，按原样提供，不附带任何担保。
-- 发现了 bug？[提交 issue](../../issues/new/choose)（请勿在其中写入个人信息）。安全问题？参见 [SECURITY.md](.github/SECURITY.md)。
+- 发现了 bug？[提交 issue](../../issues/new/choose)（请勿在其中写入个人信息）。安全问题？参见 [SECURITY.md](.github/SECURITY.md)。在应用中：**设置 → 提出建议或报告错误**（会打开此页面；应用本身不发送任何内容）。
 
 ## 更新内容
 

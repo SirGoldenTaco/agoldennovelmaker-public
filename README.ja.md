@@ -1,4 +1,4 @@
-<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
+<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
 > このページは機械翻訳されており、誤りが含まれている可能性があります。英語のページが基準です: [README.md](README.md)
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -175,7 +175,7 @@ Ren'Py チームが作ったものではなく、Ren'Py は含まれていませ
 - Linux、Mac、スマートフォン版はまだありません。
 - 内蔵のコードエディターは [CodeMirror 5](https://codemirror.net/5/) です（MIT ライセンス、`web/vendor/codemirror-LICENSE.txt` を参照）。Kirill Live さんの [Tuesday JS](https://kirill-live.itch.io/tuesday-js) はストーリーツリーの良さを示してくれました。そのコードは一切含まれていません。
 - 趣味のプロジェクトです。現状のまま、無保証で提供します。
-- 不具合を見つけましたか? [issue を作成してください](../../issues/new/choose)（個人情報は書かないでください）。セキュリティの問題は [SECURITY.md](.github/SECURITY.md) をご覧ください。
+- 不具合を見つけましたか? [issue を作成してください](../../issues/new/choose)（個人情報は書かないでください）。セキュリティの問題は [SECURITY.md](.github/SECURITY.md) をご覧ください。アプリ内では **設定 → アイデアの提案・不具合の報告** から（このページが開きます。アプリ自体は何も送信しません）。
 
 ## 変更内容
 

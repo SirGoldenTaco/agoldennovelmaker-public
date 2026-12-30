@@ -1,4 +1,4 @@
-<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
+<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
 > Цю сторінку перекладено автоматично, вона може містити помилки. Основною є сторінка англійською: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -175,7 +175,7 @@
 - Версій для Linux, Mac чи телефона ще немає.
 - Редактор коду всередині — [CodeMirror 5](https://codemirror.net/5/) (ліцензія MIT, див. `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) від Kirill Live показав, наскільки добрим може бути дерево історії; його коду тут немає.
 - Аматорський проєкт, надається як є, без гарантій.
-- Знайшли помилку? [Відкрийте issue](../../issues/new/choose) (не вказуйте в ньому особисті дані). Проблема з безпекою? Див. [SECURITY.md](.github/SECURITY.md).
+- Знайшли помилку? [Відкрийте issue](../../issues/new/choose) (не вказуйте в ньому особисті дані). Проблема з безпекою? Див. [SECURITY.md](.github/SECURITY.md). У застосунку: **Налаштування → Запропонувати ідею або повідомити про помилку** (відкриває цю сторінку; сам застосунок нічого не надсилає).
 
 ## Що змінилося
 

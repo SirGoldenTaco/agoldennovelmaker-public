@@ -1,4 +1,4 @@
-<!-- source-sha256: 5d80e7e10c930214e85cbb4a50869047f5cb7398fcdaf3e827c26169097f1497 -->
+<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -175,7 +175,7 @@ Se hai attivato *Avvia con Windows*, disattivalo prima.
 - Non c'è ancora una versione per Linux, Mac o telefono.
 - L'editor di codice al suo interno è [CodeMirror 5](https://codemirror.net/5/) (licenza MIT, vedi `web/vendor/codemirror-LICENSE.txt`). [Tuesday JS](https://kirill-live.itch.io/tuesday-js) di Kirill Live ha mostrato quanto sia utile un albero della storia; qui non c'è nulla del suo codice.
 - Un progetto amatoriale, fornito così com'è, senza garanzia.
-- Hai trovato un bug? [Apri una segnalazione](../../issues/new/choose) (senza inserire dati personali). Un problema di sicurezza? Vedi [SECURITY.md](.github/SECURITY.md).
+- Hai trovato un bug? [Apri una segnalazione](../../issues/new/choose) (senza inserire dati personali). Un problema di sicurezza? Vedi [SECURITY.md](.github/SECURITY.md). Nell'app: **Impostazioni → Suggerisci un'idea o segnala un bug** (apre questa pagina; l'app non invia nulla).
 
 ## Cosa è cambiato
 
