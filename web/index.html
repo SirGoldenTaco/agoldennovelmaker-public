@@ -2605,6 +2605,8 @@ details.card>summary::marker{content:""}
     ".agh-get img{width:18px;height:18px}.agh-get:hover{background:rgba(227,179,65,.26)!important}" +
     "#ag-hb .agh-x{flex:0 0 auto;margin:0!important;padding:4px 6px!important;border:0!important;background:transparent!important;color:var(--dim,#9a9aa0)!important;font-size:15px!important;cursor:pointer;width:auto!important;min-height:0!important}" +
     "html.ag-hb-on body{padding-bottom:44px!important;padding-bottom:calc(44px + env(safe-area-inset-bottom))!important;box-sizing:border-box}" +
+    // a message at the bottom sits above the bar, not half behind it (12-30); the phone look places its own
+    "html.ag-hb-on:not(.agA) :is(#toast,#aiToast,.toast,.agts-toast){margin-bottom:calc(44px + env(safe-area-inset-bottom))!important}" +
     // never over the start setup (a full-screen page with its own buttons at the bottom): the bar waits until it is closed
     "html:has(#ag-setup-o) #ag-hb{display:none!important}" +
     // while the bar is there, its card in Settings only has the switch: the same line and button twice was one too many (owner 12-25)
@@ -3268,7 +3270,9 @@ html.ag-fr [data-agov]{-webkit-app-region:no-drag}html.ag-fr.ag-ov [data-agroom]
     if (now !== sig) { sig = now; dispatchEvent(new Event("resize")); }      // a page that fits its row by itself counts again
   }
   /* the page's scroll bar, in the right rim */
-  function scroll() { if (!sb) return; var e = document.scrollingElement, max = e.scrollHeight - e.clientHeight, bot = H.classList.contains("ag-frmax") ? 4 : 18; sb.style.bottom = bot + "px"; sb.hidden = max < 2; if (max < 2) return; var h = sb.clientHeight, g = Math.max(36, h * e.clientHeight / e.scrollHeight), i = sb.firstChild; i.style.height = g + "px"; i.style.top = (h - g) * Math.min(1, e.scrollTop / max) + "px"; }
+  // a page locked in place (its own parts scroll) shows none, though it may be a few dots too long (12-30)
+  function locked() { var o = getComputedStyle(H).overflowY, b = document.body; if (o === "visible" && b) o = getComputedStyle(b).overflowY; return o === "hidden" || o === "clip"; }
+  function scroll() { if (!sb) return; var e = document.scrollingElement, max = e.scrollHeight - e.clientHeight, bot = H.classList.contains("ag-frmax") ? 4 : 18; sb.style.bottom = bot + "px"; if (locked()) max = 0; sb.hidden = max < 2; if (max < 2) return; var h = sb.clientHeight, g = Math.max(36, h * e.clientHeight / e.scrollHeight), i = sb.firstChild; i.style.height = g + "px"; i.style.top = (h - g) * Math.min(1, e.scrollTop / max) + "px"; }
   function grip() {
     var off = 0; sb.style.webkitAppRegion = "no-drag";
     sb.onpointerdown = function (ev) { var i = sb.firstChild.getBoundingClientRect(); off = ev.clientY >= i.top && ev.clientY <= i.bottom ? ev.clientY - i.top : i.height / 2; sb.setPointerCapture(ev.pointerId); sb.classList.add("drag"); go(ev); ev.preventDefault(); };

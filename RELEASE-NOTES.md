@@ -1,6 +1,6 @@
 ## What changed
 
-- **New: Settings → Suggest or report a bug.** Two buttons open this app's page on GitHub in your browser, with the app's version and your system filled in. You write and send it yourself; the app sends nothing.
-- **Fixed: a page or pop-up as large as the window** no longer has its own buttons under the window's – ▢ ✕.
+- **Fixed: messages at the bottom** sit above the "Get aGoldenHub" bar when you turn that bar on (it covered half of them).
+- **Fixed: the start setup** no longer shows a second scroll bar at the edge of the window.
 
 Nothing changes in your projects.
