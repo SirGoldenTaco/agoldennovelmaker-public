@@ -2,6 +2,13 @@
 
 Newest first. Each release on GitHub also lists the files changed since the one before.
 
+## 1.12.4
+
+- **Your GUI pictures are kept safe.** The pictures in `game/gui` are copied into this app's own folder when you open a project and before each ▶ Run, every time one of them changed. Click such a picture on the left, then **Earlier copies**: bring back that one, or all of `game/gui` as it was then. What is there now is kept too, so you can always go forward again.
+- Pictures that Ren'Py had already replaced before this version can't be brought back by the app: it has no copy of them.
+
+Nothing else changes in your projects.
+
 ## 1.12.3
 
 - **Fixed: your own GUI pictures were replaced by Ren'Py's default ones at every ▶ Run** (`namebox.png`, `notify.png`, `textbox.png` and the rest of `game/gui`; [#1](https://github.com/SirGoldenTaco/agoldennovelmaker-public/issues/1)). Projects made with this app held a file of Ren'Py's own template, `guisupport.rpy`, that draws them again each time. New projects no longer get it. When you open or run a project that has it, the app asks once and takes that part out; your pictures and everything else stay as they are (if a default picture the menus need is missing, Ren'Py draws that one first). Pictures that were already replaced have to be put back in `game/gui` from your own copies: Ren'Py kept none.

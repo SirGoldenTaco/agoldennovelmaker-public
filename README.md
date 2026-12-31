@@ -67,7 +67,7 @@ Then open a project you already have (the folder that has a folder `game` in it)
 - **▶ Run** starts the novel with your Ren'Py, **Run from here** starts it at the line you are on, and Ren'Py's own check (lint) can be asked from the list of problems.
 - **New projects** from the app's own template, from your own template folder, from GitHub (type `name/project`, or search), or from a `.zip` you have. Programs inside a template (`.exe`, `.bat` and the like) are left out.
 - **Ren'Py's documentation** beside your story, searchable: from your Ren'Py folder, or read once from renpy.org when you press the button.
-- **Careful with your files:** only the lines you change are written; comments, empty lines and line endings stay. Changes are saved about a second later, **Undo** goes back step by step over all files, and one earlier copy of each changed script, sound and video is kept for each day. If another program changed a file you also changed, the app asks.
+- **Careful with your files:** only the lines you change are written; comments, empty lines and line endings stay. Changes are saved about a second later, **Undo** goes back step by step over all files, and one earlier copy of each changed script, sound and video is kept for each day. If another program changed a file you also changed, the app asks. The pictures of `game/gui` are kept each time one changed; **Earlier copies** brings one, or all of them, back.
 - **Several novels at once:** **+** or Ctrl + T opens another tab in the same window, each with its own novel, undo and preview.
 - **Saving your way:** a **Save** button, and **Settings → Saving** for when it saves by itself: a moment after each change, every so many minutes, or never. Unsaved text and the list of open novels are kept in the app's own `Settings` folder on this PC; after a crash or a power cut it offers to **Restore** them or **Start new**.
 - **Version of your novel:** marks a beta, an alpha or a demo (`1.0.1d`), and can count up by itself (off).
@@ -93,7 +93,7 @@ The .exe runs from any folder you put it in, and you can move it any time.
 - **Your novels** stay where they are. New ones go in `Documents\Ren'Py projects`, or a folder you pick.
 - **The app's own things** are in one folder of your Windows account, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: its settings, the projects you opened lately, your AI keys if you add any, its error list, Ren'Py's documentation if you had it read from renpy.org, and what wasn't saved yet when it closed.
-  - `Files`: the earlier copies of your scripts, sounds and videos (one a day), your own template folder, and Ren'Py's last check.
+  - `Files`: the earlier copies of your scripts, sounds and videos (one a day) and of the pictures in `game/gui` (each time one changed), your own template folder, and Ren'Py's last check.
   - `bin`: a small helper program if the app needs it (checked against its SHA-256 before every start).
 - **Keys (your AI keys) are kept encrypted** with Windows' own protection for your account (DPAPI).
 
@@ -157,7 +157,7 @@ asks once more and shows exactly what goes and what stays; nothing happens unles
 
 - **Reset the app** empties its `Settings` folder and opens it again.
 - **Uninstall** removes its `Settings` and `bin`, its shortcuts and starting with Windows, then tells you where the .exe is.
-  The earlier copies of your scripts, sounds and videos and your template folder stay, unless you tick **Also delete my saved files** (unticked at first).
+  The earlier copies of your scripts, pictures, sounds and videos and your template folder stay, unless you tick **Also delete my saved files** (unticked at first).
 
 **By hand:** close it (also from the tray), delete `aGoldenNovelMaker.exe` wherever you put it, then `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 If you turned on *Start with Windows*, turn it off first.

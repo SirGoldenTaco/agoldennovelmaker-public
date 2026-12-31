@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Bu sayfa makine çevirisidir ve hatalar içerebilir. Esas alınan sayfa İngilizce olandır: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **▶ Çalıştır** romanı Ren'Py'nizle başlatır, **Buradan çalıştır** bulunduğunuz satırdan başlatır ve Ren'Py'nin kendi denetimi (lint) sorunlar listesinden istenebilir.
 - **Yeni projeler** uygulamanın kendi şablonundan, kendi şablon klasörünüzden, GitHub'dan (`name/project` yazın ya da arayın) veya elinizdeki bir `.zip` dosyasından. Şablonun içindeki programlar (`.exe`, `.bat` ve benzeri) dışarıda bırakılır.
 - **Ren'Py belgeleri** hikâyenizin yanında, aranabilir: Ren'Py klasörünüzden ya da düğmeye bastığınızda renpy.org'dan bir kez okunur.
-- **Dosyalarınıza özenli:** yalnızca değiştirdiğiniz satırlar yazılır; yorumlar, boş satırlar ve satır sonları kalır. Değişiklikler yaklaşık bir saniye sonra kaydedilir, **Geri Al** tüm dosyalarda adım adım geri gider ve değiştirilen her betiğin, sesin ve videonun her gün için bir önceki kopyası saklanır. Sizin de değiştirdiğiniz bir dosyayı başka bir program değiştirdiyse uygulama sorar.
+- **Dosyalarınıza özenli:** yalnızca değiştirdiğiniz satırlar yazılır; yorumlar, boş satırlar ve satır sonları kalır. Değişiklikler yaklaşık bir saniye sonra kaydedilir, **Geri Al** tüm dosyalarda adım adım geri gider ve değiştirilen her betiğin, sesin ve videonun her gün için bir önceki kopyası saklanır. Sizin de değiştirdiğiniz bir dosyayı başka bir program değiştirdiyse uygulama sorar. `game/gui` resimleri her değişiklikte saklanır; **Önceki kopyalar** birini ya da hepsini geri getirir.
 - **Aynı anda birden çok roman:** **+** veya Ctrl + T aynı pencerede yeni bir sekme açar; her birinin kendi romanı, geri alması ve önizlemesi vardır.
 - **İstediğiniz gibi kaydetme:** bir **Kaydet** düğmesi ve ne zaman kendiliğinden kaydedeceğini seçtiğiniz **Ayarlar → Kaydetme**: her değişiklikten hemen sonra, birkaç dakikada bir veya hiçbir zaman. Kaydedilmemiş metin ve açık romanların listesi, bu bilgisayarda uygulamanın `Settings` klasöründe tutulur; çökme veya elektrik kesintisinden sonra **Geri yükle** ya da **Yeniden başla** seçeneklerini sunar.
 - **Romanınızın sürümü:** beta, alfa ya da demo işareti (`1.0.1d`) koyar ve kendiliğinden sayabilir (kapalı).
@@ -96,7 +96,7 @@ Ardından zaten sahip olduğunuz bir projeyi açın (içinde `game` klasörü ol
 - **Romanlarınız** bulundukları yerde kalır. Yenileri `Documents\Ren'Py projects` içine ya da seçtiğiniz bir klasöre gider.
 - **Uygulamanın kendi öğeleri** Windows hesabınızın tek bir klasöründedir, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: ayarları, son açtığınız projeler, eklediyseniz yapay zekâ anahtarlarınız, hata listesi, renpy.org'dan okuttuysanız Ren'Py belgeleri ve kapanırken henüz kaydedilmemiş olanlar.
-  - `Files`: betiklerinizin, seslerinizin ve videolarınızın önceki kopyaları (günde bir), kendi şablon klasörünüz ve Ren'Py'nin son denetimi.
+  - `Files`: betiklerinizin, seslerinizin ve videolarınızın önceki kopyaları (günde bir) ve `game/gui` resimlerinin önceki kopyaları (her değişiklikte), kendi şablon klasörünüz ve Ren'Py'nin son denetimi.
   - `bin`: uygulama gerek duyarsa küçük bir yardımcı program (her başlatmadan önce SHA-256 değeriyle doğrulanır).
 - **Anahtarlar (yapay zekâ anahtarlarınız) şifreli saklanır**, Windows'un hesabınız için sunduğu kendi korumasıyla (DPAPI).
 
@@ -162,7 +162,7 @@ bir kez daha sorar ve neyin gideceğini, neyin kalacağını tam olarak gösteri
 
 - **Uygulamayı sıfırla**, `Settings` klasörünü boşaltır ve uygulamayı yeniden açar.
 - **Kaldır**, `Settings` ve `bin` klasörlerini, kısayollarını ve Windows ile başlamayı kaldırır, sonra .exe'nin nerede olduğunu söyler.
-  **Kaydettiğim dosyaları da sil** kutusunu işaretlemezseniz (başta işaretsizdir) betiklerinizin, seslerinizin ve videolarınızın önceki kopyaları ve şablon klasörünüz kalır.
+  **Kaydettiğim dosyaları da sil** kutusunu işaretlemezseniz (başta işaretsizdir) betiklerinizin, resimlerinizin, seslerinizin ve videolarınızın önceki kopyaları ve şablon klasörünüz kalır.
 
 **Elle:** kapatın (sistem tepsisinden de), `aGoldenNovelMaker.exe` dosyasını koyduğunuz yerden silin, ardından `C:\Users\<you>\aGolden\aGoldenNovelMaker` klasörünü silin.
 *Windows ile birlikte başlat*'ı açtıysanız önce kapatın.

@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Ouvrez ensuite un projet que vous avez déjà (le dossier qui contient un dossie
 - **▶ Lancer** démarre le roman avec votre Ren'Py, **Lancer à partir d'ici** le démarre à la ligne où vous êtes, et la propre vérification de Ren'Py (lint) peut être demandée depuis la liste des problèmes.
 - **Nouveaux projets** à partir du modèle de l'application, de votre propre dossier modèle, de GitHub (tapez `name/project`, ou cherchez) ou d'un `.zip` que vous avez. Les programmes contenus dans un modèle (`.exe`, `.bat` et autres) sont laissés de côté.
 - **La documentation de Ren'Py** à côté de votre histoire, avec recherche : depuis votre dossier Ren'Py, ou lue une fois sur renpy.org quand vous appuyez sur le bouton.
-- **Prudente avec vos fichiers :** seules les lignes que vous changez sont écrites ; les commentaires, les lignes vides et les fins de ligne restent. Les changements sont enregistrés environ une seconde plus tard, **Annuler** revient en arrière étape par étape sur tous les fichiers, et une copie précédente de chaque script, son et vidéo modifié est gardée pour chaque jour. Si un autre programme a modifié un fichier que vous avez aussi modifié, l'application vous le demande.
+- **Prudente avec vos fichiers :** seules les lignes que vous changez sont écrites ; les commentaires, les lignes vides et les fins de ligne restent. Les changements sont enregistrés environ une seconde plus tard, **Annuler** revient en arrière étape par étape sur tous les fichiers, et une copie précédente de chaque script, son et vidéo modifié est gardée pour chaque jour. Si un autre programme a modifié un fichier que vous avez aussi modifié, l'application vous le demande. Les images de `game/gui` sont gardées chaque fois que l'une change ; **Copies précédentes** en remet une, ou toutes.
 - **Plusieurs romans à la fois :** **+** ou Ctrl + T ouvre un autre onglet dans la même fenêtre, chacun avec son roman, ses annulations et son aperçu.
 - **Enregistrer à votre façon :** un bouton **Enregistrer**, et **Paramètres → Enregistrement** pour choisir quand elle enregistre toute seule : un instant après chaque changement, toutes les quelques minutes, ou jamais. Le texte non enregistré et la liste des romans ouverts sont gardés dans le dossier `Settings` de l'application, sur ce PC ; après un plantage ou une panne de courant, elle propose de les **Restaurer** ou de **Repartir à neuf**.
 - **Version de votre roman :** indique une bêta, une alpha ou une démo (`1.0.1d`), et peut augmenter toute seule (désactivé).
@@ -96,7 +96,7 @@ Le .exe fonctionne depuis n'importe quel dossier où vous le mettez, et vous pou
 - **Vos romans** restent où ils sont. Les nouveaux vont dans `Documents\Ren'Py projects`, ou dans un dossier de votre choix.
 - **Les affaires de l'application** sont dans un seul dossier de votre compte Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker` :
   - `Settings` : ses réglages, les projets ouverts récemment, vos clés d'IA si vous en ajoutez, sa liste d'erreurs, la documentation de Ren'Py si vous l'avez fait lire sur renpy.org, et ce qui n'était pas encore enregistré à la fermeture.
-  - `Files` : les copies précédentes de vos scripts, sons et vidéos (une par jour), votre propre dossier modèle et la dernière vérification de Ren'Py.
+  - `Files` : les copies précédentes de vos scripts, sons et vidéos (une par jour) et des images de `game/gui` (chaque fois que l'une change), votre propre dossier modèle et la dernière vérification de Ren'Py.
   - `bin` : un petit programme auxiliaire si l'application en a besoin (vérifié avec son SHA-256 avant chaque démarrage).
 - **Les clés (vos clés d'IA) sont gardées chiffrées** avec la protection de Windows propre à votre compte (DPAPI).
 
@@ -162,7 +162,7 @@ demande encore une fois et montre exactement ce qui part et ce qui reste ; rien 
 
 - **Réinitialiser l'app** vide son dossier `Settings` et la rouvre.
 - **Désinstaller** retire ses dossiers `Settings` et `bin`, ses raccourcis et le démarrage avec Windows, puis vous indique où se trouve le .exe.
-  Les copies précédentes de vos scripts, sons et vidéos et votre dossier modèle restent, sauf si vous cochez **Supprimer aussi mes fichiers enregistrés** (décoché au départ).
+  Les copies précédentes de vos scripts, images, sons et vidéos et votre dossier modèle restent, sauf si vous cochez **Supprimer aussi mes fichiers enregistrés** (décoché au départ).
 
 **À la main :** fermez-la (aussi depuis la zone de notification), supprimez `aGoldenNovelMaker.exe` là où vous l'avez mis, puis `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Si vous avez activé *Démarrer avec Windows*, désactivez-le d'abord.

@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Después abre un proyecto que ya tengas (la carpeta que tiene dentro una carpeta
 - **▶ Ejecutar** inicia la novela con tu Ren'Py, **Ejecutar desde aquí** la inicia en la línea en la que estás, y la comprobación propia de Ren'Py (lint) se puede pedir desde la lista de problemas.
 - **Proyectos nuevos** a partir de la plantilla de la aplicación, de tu propia carpeta de plantilla, de GitHub (escribe `name/project`, o busca) o de un `.zip` que tengas. Los programas que haya dentro de una plantilla (`.exe`, `.bat` y similares) se dejan fuera.
 - **La documentación de Ren'Py** junto a tu historia, con búsqueda: desde tu carpeta de Ren'Py, o leída una vez de renpy.org cuando pulsas el botón.
-- **Cuidadosa con tus archivos:** solo se escriben las líneas que cambias; los comentarios, las líneas vacías y los finales de línea se quedan. Los cambios se guardan aproximadamente un segundo después, **Deshacer** retrocede paso a paso en todos los archivos, y se conserva una copia anterior de cada script, sonido y vídeo cambiado por cada día. Si otro programa cambió un archivo que tú también cambiaste, la aplicación pregunta.
+- **Cuidadosa con tus archivos:** solo se escriben las líneas que cambias; los comentarios, las líneas vacías y los finales de línea se quedan. Los cambios se guardan aproximadamente un segundo después, **Deshacer** retrocede paso a paso en todos los archivos, y se conserva una copia anterior de cada script, sonido y vídeo cambiado por cada día. Si otro programa cambió un archivo que tú también cambiaste, la aplicación pregunta. Las imágenes de `game/gui` se guardan cada vez que una cambia; **Copias anteriores** recupera una o todas.
 - **Varias novelas a la vez:** **+** o Ctrl + T abre otra pestaña en la misma ventana, cada una con su novela, su deshacer y su vista previa.
 - **Guardar a tu manera:** un botón **Guardar**, y **Ajustes → Guardado** para elegir cuándo guarda sola: un momento después de cada cambio, cada ciertos minutos o nunca. El texto sin guardar y la lista de novelas abiertas se conservan en la carpeta `Settings` de la aplicación, en este PC; tras un fallo o un corte de luz ofrece **Restaurar** o **Empezar de nuevo**.
 - **Versión de tu novela:** marca una beta, una alfa o una demo (`1.0.1d`), y puede subir sola (desactivado).
@@ -96,7 +96,7 @@ El .exe funciona desde cualquier carpeta en la que lo pongas, y puedes moverlo c
 - **Tus novelas** se quedan donde están. Las nuevas van a `Documents\Ren'Py projects`, o a una carpeta que elijas.
 - **Las cosas de la aplicación** están en una sola carpeta de tu cuenta de Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: sus ajustes, los proyectos que abriste últimamente, tus claves de IA si añades alguna, su lista de errores, la documentación de Ren'Py si la hiciste leer de renpy.org, y lo que no estaba guardado al cerrarse.
-  - `Files`: las copias anteriores de tus scripts, sonidos y vídeos (una por día), tu propia carpeta de plantilla y la última comprobación de Ren'Py.
+  - `Files`: las copias anteriores de tus scripts, sonidos y vídeos (una por día) y de las imágenes de `game/gui` (cada vez que una cambia), tu propia carpeta de plantilla y la última comprobación de Ren'Py.
   - `bin`: un pequeño programa auxiliar si la aplicación lo necesita (se comprueba con su SHA-256 antes de cada inicio).
 - **Las claves (tus claves de IA) se guardan cifradas** con la protección propia de Windows para tu cuenta (DPAPI).
 
@@ -162,7 +162,7 @@ pregunta una vez más y muestra exactamente qué se va y qué se queda; no pasa 
 
 - **Restablecer la app** vacía su carpeta `Settings` y la vuelve a abrir.
 - **Desinstalar** quita sus carpetas `Settings` y `bin`, sus accesos directos y el inicio con Windows, y después te dice dónde está el .exe.
-  Las copias anteriores de tus scripts, sonidos y vídeos y tu carpeta de plantilla se quedan, salvo que marques **Borrar también mis archivos guardados** (sin marcar al principio).
+  Las copias anteriores de tus scripts, imágenes, sonidos y vídeos y tu carpeta de plantilla se quedan, salvo que marques **Borrar también mis archivos guardados** (sin marcar al principio).
 
 **A mano:** ciérrala (también desde la bandeja), borra `aGoldenNovelMaker.exe` de donde lo pusieras y después `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Si activaste *Iniciar con Windows*, desactívalo primero.

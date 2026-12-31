@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Potem otwórz projekt, który już masz (folder, w którym jest folder `game`), 
 - **▶ Uruchom** uruchamia nowelę w twoim Ren'Py, **Uruchom od tego miejsca** uruchamia ją od wiersza, w którym jesteś, a własne sprawdzanie Ren'Py (lint) można wywołać z listy problemów.
 - **Nowe projekty** z szablonu aplikacji, z twojego folderu szablonów, z GitHub (wpisz `name/project` albo wyszukaj) lub z pliku `.zip`, który masz. Programy w szablonie (`.exe`, `.bat` i podobne) są pomijane.
 - **Dokumentacja Ren'Py** obok twojej historii, z wyszukiwaniem: z twojego folderu Ren'Py albo jednorazowo wczytana z renpy.org po naciśnięciu przycisku.
-- **Ostrożnie z twoimi plikami:** zapisywane są tylko wiersze, które zmieniasz; komentarze, puste wiersze i końce wierszy zostają. Zmiany są zapisywane mniej więcej po sekundzie, **Cofnij** wraca krok po kroku przez wszystkie pliki, a z każdego zmienionego skryptu, dźwięku i wideo przechowywana jest jedna wcześniejsza kopia na każdy dzień. Jeśli inny program zmienił plik, który ty też zmieniłeś, aplikacja pyta.
+- **Ostrożnie z twoimi plikami:** zapisywane są tylko wiersze, które zmieniasz; komentarze, puste wiersze i końce wierszy zostają. Zmiany są zapisywane mniej więcej po sekundzie, **Cofnij** wraca krok po kroku przez wszystkie pliki, a z każdego zmienionego skryptu, dźwięku i wideo przechowywana jest jedna wcześniejsza kopia na każdy dzień. Jeśli inny program zmienił plik, który ty też zmieniłeś, aplikacja pyta. Obrazy z `game/gui` są przechowywane przy każdej zmianie; **Wcześniejsze kopie** przywraca jeden albo wszystkie.
 - **Kilka nowel naraz:** **+** lub Ctrl + T otwiera kolejną kartę w tym samym oknie, każda z własną nowelą, cofaniem i podglądem.
 - **Zapisywanie po twojemu:** przycisk **Zapisz** oraz **Ustawienia → Zapisywanie**, gdzie wybierasz, kiedy aplikacja zapisuje sama: chwilę po każdej zmianie, co kilka minut albo nigdy. Niezapisany tekst i lista otwartych nowel są trzymane w folderze `Settings` aplikacji na tym komputerze; po awarii lub zaniku prądu proponuje **Przywróć** albo **Zacznij od nowa**.
 - **Wersja twojej noweli:** oznacza betę, alfę lub demo (`1.0.1d`) i może sama liczyć w górę (wyłączone).
@@ -96,7 +96,7 @@ Plik .exe działa z każdego folderu, w którym go umieścisz, i możesz go w ka
 - **Twoje nowele** zostają tam, gdzie są. Nowe trafiają do `Documents\Ren'Py projects` lub do folderu, który wybierzesz.
 - **Własne rzeczy aplikacji** są w jednym folderze twojego konta Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: jej ustawienia, ostatnio otwierane projekty, twoje klucze AI, jeśli je dodasz, lista błędów, dokumentacja Ren'Py, jeśli kazałeś ją wczytać z renpy.org, oraz to, co nie było jeszcze zapisane przy zamknięciu.
-  - `Files`: wcześniejsze kopie twoich skryptów, dźwięków i wideo (jedna dziennie), twój folder szablonów i ostatnie sprawdzenie Ren'Py.
+  - `Files`: wcześniejsze kopie twoich skryptów, dźwięków i wideo (jedna dziennie) i obrazów z `game/gui` (przy każdej zmianie), twój folder szablonów i ostatnie sprawdzenie Ren'Py.
   - `bin`: mały program pomocniczy, jeśli aplikacja go potrzebuje (sprawdzany względem jego SHA-256 przed każdym uruchomieniem).
 - **Klucze (twoje klucze AI) są przechowywane w postaci zaszyfrowanej** przez własną ochronę Windows dla twojego konta (DPAPI).
 
@@ -162,7 +162,7 @@ zapyta jeszcze raz i pokaże dokładnie, co znika, a co zostaje; nic się nie dz
 
 - **Zresetuj aplikację** opróżnia jej folder `Settings` i otwiera ją ponownie.
 - **Odinstaluj** usuwa jej `Settings` i `bin`, skróty i uruchamianie z Windows, a potem mówi ci, gdzie jest plik .exe.
-  Wcześniejsze kopie twoich skryptów, dźwięków i wideo oraz twój folder szablonów zostają, chyba że zaznaczysz **Usuń też moje zapisane pliki** (na początku niezaznaczone).
+  Wcześniejsze kopie twoich skryptów, obrazów, dźwięków i wideo oraz twój folder szablonów zostają, chyba że zaznaczysz **Usuń też moje zapisane pliki** (na początku niezaznaczone).
 
 **Ręcznie:** zamknij aplikację (także w zasobniku), usuń `aGoldenNovelMaker.exe` stamtąd, gdzie go umieściłeś, a potem `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Jeśli włączyłeś *Uruchom z Windowsem*, najpierw to wyłącz.

@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Depois abra um projeto que você já tem (a pasta que tem uma pasta `game` dentr
 - **▶ Executar** inicia a novel com o seu Ren'Py, **Executar daqui** a inicia na linha em que você está, e a verificação do próprio Ren'Py (lint) pode ser pedida na lista de problemas.
 - **Novos projetos** a partir do modelo do próprio app, da sua própria pasta de modelo, do GitHub (digite `name/project` ou pesquise) ou de um `.zip` que você tenha. Programas dentro de um modelo (`.exe`, `.bat` e semelhantes) ficam de fora.
 - **A documentação do Ren'Py** ao lado da sua história, com pesquisa: da sua pasta do Ren'Py, ou lida uma vez de renpy.org quando você pressiona o botão.
-- **Cuidadoso com os seus arquivos:** só as linhas que você muda são gravadas; comentários, linhas vazias e finais de linha continuam. As mudanças são salvas cerca de um segundo depois, **Desfazer** volta passo a passo em todos os arquivos, e uma cópia anterior de cada script, som e vídeo alterado é guardada por dia. Se outro programa alterou um arquivo que você também alterou, o app pergunta.
+- **Cuidadoso com os seus arquivos:** só as linhas que você muda são gravadas; comentários, linhas vazias e finais de linha continuam. As mudanças são salvas cerca de um segundo depois, **Desfazer** volta passo a passo em todos os arquivos, e uma cópia anterior de cada script, som e vídeo alterado é guardada por dia. Se outro programa alterou um arquivo que você também alterou, o app pergunta. As imagens de `game/gui` são guardadas cada vez que uma muda; **Cópias anteriores** traz de volta uma ou todas.
 - **Várias novels ao mesmo tempo:** **+** ou Ctrl + T abre outra aba na mesma janela, cada uma com sua novel, seu desfazer e sua prévia.
 - **Salvar do seu jeito:** um botão **Salvar**, e **Configurações → Salvamento** para escolher quando ele salva sozinho: um instante depois de cada mudança, a cada tantos minutos ou nunca. O texto não salvo e a lista de novels abertas ficam na pasta `Settings` do app, neste PC; depois de uma falha ou queda de energia, ele oferece **Restaurar** ou **Começar do zero**.
 - **Versão da sua novel:** marca uma beta, uma alpha ou uma demo (`1.0.1d`), e pode contar sozinha (desativado).
@@ -96,7 +96,7 @@ O .exe roda em qualquer pasta em que você o colocar, e você pode movê-lo quan
 - **As suas novels** ficam onde estão. As novas vão para `Documents\Ren'Py projects`, ou para uma pasta que você escolher.
 - **As coisas do próprio app** ficam em uma pasta da sua conta do Windows, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: as configurações dele, os projetos que você abriu recentemente, as suas chaves de IA se você adicionar alguma, a lista de erros, a documentação do Ren'Py se você mandou lê-la de renpy.org, e o que ainda não estava salvo quando ele foi fechado.
-  - `Files`: as cópias anteriores dos seus scripts, sons e vídeos (uma por dia), a sua própria pasta de modelo e a última verificação do Ren'Py.
+  - `Files`: as cópias anteriores dos seus scripts, sons e vídeos (uma por dia) e das imagens de `game/gui` (cada vez que uma muda), a sua própria pasta de modelo e a última verificação do Ren'Py.
   - `bin`: um pequeno programa auxiliar, se o app precisar (conferido pelo SHA-256 antes de cada início).
 - **As chaves (as suas chaves de IA) são guardadas criptografadas** com a proteção do próprio Windows para a sua conta (DPAPI).
 
@@ -162,7 +162,7 @@ pergunta mais uma vez e mostra exatamente o que sai e o que fica; nada acontece 
 
 - **Redefinir o app** esvazia a pasta `Settings` dele e o abre novamente.
 - **Desinstalar** remove `Settings` e `bin`, os atalhos e a inicialização com o Windows, e depois diz onde está o .exe.
-  As cópias anteriores dos seus scripts, sons e vídeos e a sua pasta de modelo ficam, a menos que você marque **Apagar também meus arquivos salvos** (desmarcado no começo).
+  As cópias anteriores dos seus scripts, imagens, sons e vídeos e a sua pasta de modelo ficam, a menos que você marque **Apagar também meus arquivos salvos** (desmarcado no começo).
 
 **À mão:** feche-o (também pela bandeja), apague o `aGoldenNovelMaker.exe` onde quer que você o tenha colocado e depois `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Se você ativou *Iniciar com o Windows*, desative primeiro.

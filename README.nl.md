@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Open daarna een project dat je al hebt (de map waarin een map `game` zit), maak 
 - **▶ Starten** start de novel met jouw Ren'Py, **Vanaf hier starten** start hem bij de regel waar je bent, en de eigen controle van Ren'Py (lint) kun je vanuit de lijst met problemen vragen.
 - **Nieuwe projecten** uit het eigen sjabloon van de app, uit je eigen sjabloonmap, van GitHub (typ `name/project`, of zoek) of uit een `.zip` die je hebt. Programma's in een sjabloon (`.exe`, `.bat` en dergelijke) worden weggelaten.
 - **De documentatie van Ren'Py** naast je verhaal, doorzoekbaar: uit je Ren'Py-map, of één keer van renpy.org gelezen wanneer je op de knop drukt.
-- **Voorzichtig met je bestanden:** alleen de regels die je wijzigt worden geschreven; opmerkingen, lege regels en regeleinden blijven. Wijzigingen worden ongeveer een seconde later opgeslagen, **Ongedaan maken** gaat stap voor stap terug over alle bestanden, en van elk gewijzigd script, geluid en video wordt per dag één eerdere kopie bewaard. Als een ander programma een bestand heeft gewijzigd dat jij ook hebt gewijzigd, vraagt de app het.
+- **Voorzichtig met je bestanden:** alleen de regels die je wijzigt worden geschreven; opmerkingen, lege regels en regeleinden blijven. Wijzigingen worden ongeveer een seconde later opgeslagen, **Ongedaan maken** gaat stap voor stap terug over alle bestanden, en van elk gewijzigd script, geluid en video wordt per dag één eerdere kopie bewaard. Als een ander programma een bestand heeft gewijzigd dat jij ook hebt gewijzigd, vraagt de app het. De afbeeldingen in `game/gui` worden bewaard telkens als er een verandert; **Eerdere kopieën** zet er een of allemaal terug.
 - **Meerdere novels tegelijk:** **+** of Ctrl + T opent nog een tabblad in hetzelfde venster, elk met een eigen novel, ongedaan maken en voorbeeld.
 - **Opslaan zoals jij wilt:** een knop **Opslaan**, en **Instellingen → Opslaan** voor wanneer er vanzelf wordt opgeslagen: even na elke wijziging, om de zoveel minuten of nooit. Niet-opgeslagen tekst en de lijst van open novels blijven in de map `Settings` van de app op deze pc; na een crash of stroomstoring biedt hij **Herstellen** of **Opnieuw beginnen** aan.
 - **Versie van je novel:** markeert een bèta, een alfa of een demo (`1.0.1d`), en kan zelf optellen (uit).
@@ -96,7 +96,7 @@ De .exe draait vanuit elke map waarin je hem zet, en je kunt hem op elk moment v
 - **Je novels** blijven waar ze zijn. Nieuwe komen in `Documents\Ren'Py projects`, of in een map die je kiest.
 - **De eigen spullen van de app** staan in één map van je Windows-account, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: zijn instellingen, de projecten die je onlangs hebt geopend, je AI-sleutels als je die toevoegt, zijn foutenlijst, de documentatie van Ren'Py als je die van renpy.org hebt laten lezen, en wat nog niet was opgeslagen toen hij sloot.
-  - `Files`: de eerdere kopieën van je scripts, geluiden en video's (één per dag), je eigen sjabloonmap en de laatste controle van Ren'Py.
+  - `Files`: de eerdere kopieën van je scripts, geluiden en video's (één per dag) en van de afbeeldingen in `game/gui` (telkens als er een verandert), je eigen sjabloonmap en de laatste controle van Ren'Py.
   - `bin`: een klein hulpprogramma als de app het nodig heeft (vóór elke start gecontroleerd tegen zijn SHA-256).
 - **Sleutels (je AI-sleutels) worden versleuteld bewaard** met de eigen beveiliging van Windows voor je account (DPAPI).
 
@@ -162,7 +162,7 @@ het nog een keer en toont precies wat er weggaat en wat blijft; er gebeurt niets
 
 - **App terugzetten** maakt zijn map `Settings` leeg en opent hem weer.
 - **Verwijderen** verwijdert zijn `Settings` en `bin`, zijn snelkoppelingen en het starten met Windows, en zegt je dan waar de .exe staat.
-  De eerdere kopieën van je scripts, geluiden en video's en je sjabloonmap blijven, tenzij je **Ook mijn opgeslagen bestanden verwijderen** aanvinkt (eerst niet aangevinkt).
+  De eerdere kopieën van je scripts, afbeeldingen, geluiden en video's en je sjabloonmap blijven, tenzij je **Ook mijn opgeslagen bestanden verwijderen** aanvinkt (eerst niet aangevinkt).
 
 **Met de hand:** sluit de app (ook vanuit het systeemvak), verwijder `aGoldenNovelMaker.exe` waar je hem ook hebt gezet, en daarna `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Als je *Start met Windows* hebt aangezet, zet dat dan eerst uit.

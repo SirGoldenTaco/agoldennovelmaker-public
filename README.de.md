@@ -1,4 +1,4 @@
-<!-- source-sha256: 641c9e8ebc50a28e296682561315f2104bedf6c854262fda59adb88ea0f241f1 -->
+<!-- source-sha256: e7269af16b1d358e9d67627bb3c5514506bd830a294fa09f539857cb888153a3 -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenNovelMaker" width="100%"></p>
@@ -70,7 +70,7 @@ Beim ersten Öffnen (und einmal nach einem Update) geht eine kurze **Einrichtung
 - **▶ Starten** startet die Novel mit deinem Ren'Py, **Ab hier starten** startet sie bei der Zeile, in der du bist, und die eigene Prüfung von Ren'Py (lint) lässt sich aus der Liste der Probleme aufrufen.
 - **Neue Projekte** aus der Vorlage der App, aus deinem eigenen Vorlagenordner, von GitHub (tippe `name/project` oder suche) oder aus einer `.zip`, die du hast. Programme in einer Vorlage (`.exe`, `.bat` und Ähnliches) werden weggelassen.
 - **Die Dokumentation von Ren'Py** neben deiner Geschichte, durchsuchbar: aus deinem Ren'Py-Ordner oder einmal von renpy.org gelesen, wenn du die Schaltfläche drückst.
-- **Sorgsam mit deinen Dateien:** Nur die Zeilen, die du änderst, werden geschrieben; Kommentare, leere Zeilen und Zeilenenden bleiben. Änderungen werden etwa eine Sekunde später gespeichert, **Rückgängig** geht Schritt für Schritt über alle Dateien zurück, und von jedem geänderten Skript, Klang und Video wird pro Tag eine frühere Kopie aufbewahrt. Hat ein anderes Programm eine Datei geändert, die auch du geändert hast, fragt die App nach.
+- **Sorgsam mit deinen Dateien:** Nur die Zeilen, die du änderst, werden geschrieben; Kommentare, leere Zeilen und Zeilenenden bleiben. Änderungen werden etwa eine Sekunde später gespeichert, **Rückgängig** geht Schritt für Schritt über alle Dateien zurück, und von jedem geänderten Skript, Klang und Video wird pro Tag eine frühere Kopie aufbewahrt. Hat ein anderes Programm eine Datei geändert, die auch du geändert hast, fragt die App nach. Die Bilder in `game/gui` werden bei jeder Änderung aufbewahrt; **Frühere Kopien** holt eines oder alle zurück.
 - **Mehrere Novels zugleich:** **+** oder Strg + T öffnet einen weiteren Tab im selben Fenster, jeder mit eigener Novel, eigenem Rückgängig und eigener Vorschau.
 - **Speichern, wie du willst:** ein Knopf **Speichern**, und **Einstellungen → Speichern** dafür, wann von selbst gespeichert wird: kurz nach jeder Änderung, alle paar Minuten oder nie. Ungespeicherter Text und die Liste der offenen Novels bleiben im Ordner `Settings` der App auf diesem PC; nach einem Absturz oder Stromausfall bietet sie **Wiederherstellen** oder **Neu beginnen** an.
 - **Version deiner Novel:** kennzeichnet eine Beta, eine Alpha oder eine Demo (`1.0.1d`) und kann selbst hochzählen (aus).
@@ -96,7 +96,7 @@ Die .exe läuft aus jedem Ordner, in den du sie legst, und du kannst sie jederze
 - **Deine Novels** bleiben, wo sie sind. Neue kommen nach `Documents\Ren'Py projects` oder in einen Ordner, den du wählst.
 - **Die eigenen Sachen der App** liegen in einem Ordner deines Windows-Kontos, `C:\Users\<you>\aGolden\aGoldenNovelMaker`:
   - `Settings`: ihre Einstellungen, die zuletzt geöffneten Projekte, deine KI-Schlüssel, falls du welche hinzufügst, ihre Fehlerliste, die Dokumentation von Ren'Py, falls du sie von renpy.org lesen ließt, und was beim Schließen noch nicht gespeichert war.
-  - `Files`: die früheren Kopien deiner Skripte, Klänge und Videos (eine pro Tag), dein eigener Vorlagenordner und die letzte Prüfung von Ren'Py.
+  - `Files`: die früheren Kopien deiner Skripte, Klänge und Videos (eine pro Tag) und der Bilder in `game/gui` (bei jeder Änderung), dein eigener Vorlagenordner und die letzte Prüfung von Ren'Py.
   - `bin`: ein kleines Hilfsprogramm, falls die App es braucht (vor jedem Start gegen seine SHA-256 geprüft).
 - **Schlüssel (deine KI-Schlüssel) werden verschlüsselt aufbewahrt**, mit dem Schutz von Windows für dein Konto (DPAPI).
 
@@ -162,7 +162,7 @@ noch einmal und zeigt genau, was verschwindet und was bleibt; nichts passiert, w
 
 - **App zurücksetzen** leert ihren Ordner `Settings` und öffnet sie wieder.
 - **Deinstallieren** entfernt ihre Ordner `Settings` und `bin`, ihre Verknüpfungen und den Start mit Windows und sagt dir dann, wo die .exe liegt.
-  Die früheren Kopien deiner Skripte, Klänge und Videos und dein Vorlagenordner bleiben, außer du hakst **Auch meine gespeicherten Dateien löschen** an (anfangs nicht angehakt).
+  Die früheren Kopien deiner Skripte, Bilder, Klänge und Videos und dein Vorlagenordner bleiben, außer du hakst **Auch meine gespeicherten Dateien löschen** an (anfangs nicht angehakt).
 
 **Von Hand:** Schließe die App (auch im Infobereich), lösche `aGoldenNovelMaker.exe`, wo immer du sie hingelegt hast, und dann `C:\Users\<you>\aGolden\aGoldenNovelMaker`.
 Falls du *Mit Windows starten* eingeschaltet hast, schalte es zuerst aus.
