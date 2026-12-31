@@ -500,5 +500,7 @@
  "Couldn't reach GitHub. Check your connection and try again.": "无法连接 GitHub。请检查网络连接后重试。",
  "Updates only work from the downloaded .exe.": "只有从下载的 .exe 启动时才能更新。",
  "The new version isn't ready yet. Try again in a minute.": "新版本尚未准备好。请一分钟后重试。",
- "Couldn't save the update (disk full or file locked).": "无法保存更新（磁盘已满或文件被锁定）。"
+ "Couldn't save the update (disk full or file locked).": "无法保存更新（磁盘已满或文件被锁定）。",
+ "Hosts Cry of Fear co-op and starts single-player": "托管 Cry of Fear 合作模式并启动单人模式",
+ "Tests a used laptop or PC from a USB stick": "用 U 盘检测二手笔记本或台式机"
 }

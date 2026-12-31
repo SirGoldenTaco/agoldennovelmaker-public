@@ -500,5 +500,7 @@
  "Couldn't reach GitHub. Check your connection and try again.": "GitHub에 연결할 수 없습니다. 연결을 확인하고 다시 시도하세요.",
  "Updates only work from the downloaded .exe.": "업데이트는 다운로드한 .exe에서만 작동합니다.",
  "The new version isn't ready yet. Try again in a minute.": "새 버전이 아직 준비되지 않았습니다. 1분 후에 다시 시도하세요.",
- "Couldn't save the update (disk full or file locked).": "업데이트를 저장할 수 없습니다(디스크가 가득 찼거나 파일이 잠겨 있음)."
+ "Couldn't save the update (disk full or file locked).": "업데이트를 저장할 수 없습니다(디스크가 가득 찼거나 파일이 잠겨 있음).",
+ "Hosts Cry of Fear co-op and starts single-player": "Cry of Fear 협동 플레이를 호스트하고 싱글 플레이를 시작",
+ "Tests a used laptop or PC from a USB stick": "중고 노트북이나 PC를 USB 메모리로 테스트"
 }

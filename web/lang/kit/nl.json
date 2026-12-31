@@ -500,5 +500,7 @@
  "Couldn't reach GitHub. Check your connection and try again.": "GitHub is niet bereikbaar. Controleer je verbinding en probeer het opnieuw.",
  "Updates only work from the downloaded .exe.": "Updates werken alleen vanuit de gedownloade .exe.",
  "The new version isn't ready yet. Try again in a minute.": "De nieuwe versie is nog niet klaar. Probeer het over een minuut opnieuw.",
- "Couldn't save the update (disk full or file locked).": "De update kon niet worden opgeslagen (schijf vol of bestand vergrendeld)."
+ "Couldn't save the update (disk full or file locked).": "De update kon niet worden opgeslagen (schijf vol of bestand vergrendeld).",
+ "Hosts Cry of Fear co-op and starts single-player": "Host co-op van Cry of Fear en start singleplayer",
+ "Tests a used laptop or PC from a USB stick": "Test een gebruikte laptop of pc vanaf een USB-stick"
 }

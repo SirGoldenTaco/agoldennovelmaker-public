@@ -1132,5 +1132,11 @@
  "part of a screen": "deel van een scherm",
  "text shader": "tekstshader",
  "Looks that go together": "Looks die samengaan",
- "Parts with an if are shown with the values the game begins with.": "Delen met een if worden getoond met de waarden waarmee het spel begint."
+ "Parts with an if are shown with the values the game begins with.": "Delen met een if worden getoond met de waarden waarmee het spel begint.",
+ "Leave it": "Laten staan",
+ "Done. Ren'Py leaves your GUI pictures alone now.": "Klaar. Ren'Py laat je GUI-afbeeldingen nu met rust.",
+ "Ren'Py didn't finish the menus and pictures of this project. In Ren'Py's launcher, pick the project, then Change/Update GUI.": "Ren'Py heeft de menu's en afbeeldingen van dit project niet afgemaakt. Kies in de launcher van Ren'Py het project en dan GUI wijzigen/bijwerken (Change/Update GUI).",
+ "Ren'Py didn't draw the menu pictures that are missing. Nothing was changed.": "Ren'Py heeft de ontbrekende menu-afbeeldingen niet getekend. Er is niets gewijzigd.",
+ "At every start, Ren'Py draws its default GUI pictures over the ones in game/gui. {1} makes it do that: an earlier version of this app put it in by mistake.": "Bij elke start tekent Ren'Py zijn standaard GUI-afbeeldingen over die in game/gui. Dat komt door {1}: een eerdere versie van deze app heeft het er per ongeluk in gezet.",
+ "Take that part out? Your pictures stay as they are.": "Dat deel eruit halen? Je afbeeldingen blijven zoals ze zijn."
 }

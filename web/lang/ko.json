@@ -1132,5 +1132,11 @@
  "part of a screen": "스크린의 부분",
  "text shader": "텍스트 셰이더",
  "Looks that go together": "함께 쓸 수 있는 모습",
- "Parts with an if are shown with the values the game begins with.": "if가 있는 부분은 게임이 시작될 때의 값으로 표시됩니다."
+ "Parts with an if are shown with the values the game begins with.": "if가 있는 부분은 게임이 시작될 때의 값으로 표시됩니다.",
+ "Leave it": "그대로 두기",
+ "Done. Ren'Py leaves your GUI pictures alone now.": "완료했습니다. 이제 Ren'Py가 GUI 그림을 건드리지 않습니다.",
+ "Ren'Py didn't finish the menus and pictures of this project. In Ren'Py's launcher, pick the project, then Change/Update GUI.": "Ren'Py가 이 프로젝트의 메뉴와 그림을 끝내지 못했습니다. Ren'Py 런처에서 프로젝트를 고른 다음 GUI 변경/업데이트(Change/Update GUI)를 누르세요.",
+ "Ren'Py didn't draw the menu pictures that are missing. Nothing was changed.": "Ren'Py가 빠진 메뉴 그림을 그리지 못했습니다. 아무것도 바뀌지 않았습니다.",
+ "At every start, Ren'Py draws its default GUI pictures over the ones in game/gui. {1} makes it do that: an earlier version of this app put it in by mistake.": "시작할 때마다 Ren'Py가 game/gui의 그림 위에 기본 GUI 그림을 다시 그립니다. {1} 때문입니다. 이 앱의 이전 버전이 실수로 넣었습니다.",
+ "Take that part out? Your pictures stay as they are.": "그 부분을 뺄까요? 내 그림은 그대로 남습니다."
 }

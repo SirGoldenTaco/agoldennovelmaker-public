@@ -1132,5 +1132,11 @@
  "part of a screen": "畫面的一部分",
  "text shader": "文字著色器",
  "Looks that go together": "可以一起使用的外觀",
- "Parts with an if are shown with the values the game begins with.": "帶有 if 的部分會依遊戲開始時的值顯示。"
+ "Parts with an if are shown with the values the game begins with.": "帶有 if 的部分會依遊戲開始時的值顯示。",
+ "Leave it": "保留",
+ "Done. Ren'Py leaves your GUI pictures alone now.": "完成。Ren'Py 不會再動您的 GUI 圖片。",
+ "Ren'Py didn't finish the menus and pictures of this project. In Ren'Py's launcher, pick the project, then Change/Update GUI.": "Ren'Py 沒有完成此專案的選單和圖片。請在 Ren'Py 啟動器中選擇該專案，然後按「變更/更新 GUI」（Change/Update GUI）。",
+ "Ren'Py didn't draw the menu pictures that are missing. Nothing was changed.": "Ren'Py 沒有畫出缺少的選單圖片。未做任何變更。",
+ "At every start, Ren'Py draws its default GUI pictures over the ones in game/gui. {1} makes it do that: an earlier version of this app put it in by mistake.": "每次啟動時，Ren'Py 都會用預設的 GUI 圖片覆蓋 game/gui 中的圖片。原因是 {1}：本應用程式的舊版本誤把它放了進來。",
+ "Take that part out? Your pictures stay as they are.": "要拿掉這部分嗎？您的圖片保持不變。"
 }

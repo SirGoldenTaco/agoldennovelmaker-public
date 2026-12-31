@@ -500,5 +500,7 @@
  "Couldn't reach GitHub. Check your connection and try again.": "Не удалось связаться с GitHub. Проверьте подключение и попробуйте ещё раз.",
  "Updates only work from the downloaded .exe.": "Обновления работают только из скачанного .exe.",
  "The new version isn't ready yet. Try again in a minute.": "Новая версия ещё не готова. Попробуйте ещё раз через минуту.",
- "Couldn't save the update (disk full or file locked).": "Не удалось сохранить обновление (диск заполнен или файл заблокирован)."
+ "Couldn't save the update (disk full or file locked).": "Не удалось сохранить обновление (диск заполнен или файл заблокирован).",
+ "Hosts Cry of Fear co-op and starts single-player": "Запускает кооператив Cry of Fear на вашем ПК и одиночную игру",
+ "Tests a used laptop or PC from a USB stick": "Проверяет подержанный ноутбук или ПК с USB-флешки"
 }

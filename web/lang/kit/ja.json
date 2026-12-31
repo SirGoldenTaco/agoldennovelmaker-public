@@ -500,5 +500,7 @@
  "Couldn't reach GitHub. Check your connection and try again.": "GitHub に接続できませんでした。接続を確認して、もう一度お試しください。",
  "Updates only work from the downloaded .exe.": "更新は、ダウンロードした .exe でのみ動作します。",
  "The new version isn't ready yet. Try again in a minute.": "新しいバージョンはまだ準備できていません。1分後にもう一度お試しください。",
- "Couldn't save the update (disk full or file locked).": "更新を保存できませんでした（ディスクがいっぱい、またはファイルがロックされています）。"
+ "Couldn't save the update (disk full or file locked).": "更新を保存できませんでした（ディスクがいっぱい、またはファイルがロックされています）。",
+ "Hosts Cry of Fear co-op and starts single-player": "Cry of Fear の協力プレイをホストし、シングルプレイも起動",
+ "Tests a used laptop or PC from a USB stick": "中古のノートPCやPCをUSBメモリからテスト"
 }

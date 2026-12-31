@@ -1132,5 +1132,11 @@
  "part of a screen": "частина екрана",
  "text shader": "текстовий шейдер",
  "Looks that go together": "Образи, які поєднуються",
- "Parts with an if are shown with the values the game begins with.": "Частини з if показано зі значеннями, з яких починається гра."
+ "Parts with an if are shown with the values the game begins with.": "Частини з if показано зі значеннями, з яких починається гра.",
+ "Leave it": "Залишити",
+ "Done. Ren'Py leaves your GUI pictures alone now.": "Готово. Ren'Py більше не чіпає ваші зображення GUI.",
+ "Ren'Py didn't finish the menus and pictures of this project. In Ren'Py's launcher, pick the project, then Change/Update GUI.": "Ren'Py не завершив меню та зображення цього проєкту. У лаунчері Ren'Py виберіть проєкт, потім «Змінити/оновити GUI» (Change/Update GUI).",
+ "Ren'Py didn't draw the menu pictures that are missing. Nothing was changed.": "Ren'Py не намалював відсутні зображення меню. Нічого не змінено.",
+ "At every start, Ren'Py draws its default GUI pictures over the ones in game/gui. {1} makes it do that: an earlier version of this app put it in by mistake.": "Під час кожного запуску Ren'Py малює свої стандартні зображення GUI поверх тих, що в game/gui. Це робить {1}: попередня версія цього застосунку додала його помилково.",
+ "Take that part out? Your pictures stay as they are.": "Прибрати цю частину? Ваші зображення залишаться як є."
 }

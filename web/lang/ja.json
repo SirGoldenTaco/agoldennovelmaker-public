@@ -1132,5 +1132,11 @@
  "part of a screen": "スクリーンの部品",
  "text shader": "テキストシェーダー",
  "Looks that go together": "組み合わせられる見た目",
- "Parts with an if are shown with the values the game begins with.": "if のある部分は、ゲーム開始時の値で表示されます。"
+ "Parts with an if are shown with the values the game begins with.": "if のある部分は、ゲーム開始時の値で表示されます。",
+ "Leave it": "そのままにする",
+ "Done. Ren'Py leaves your GUI pictures alone now.": "完了しました。Ren'Py はもう GUI 画像を書き換えません。",
+ "Ren'Py didn't finish the menus and pictures of this project. In Ren'Py's launcher, pick the project, then Change/Update GUI.": "Ren'Py がこのプロジェクトのメニューと画像を作り終えられませんでした。Ren'Py のランチャーでプロジェクトを選び、GUI の変更/更新 (Change/Update GUI) を押してください。",
+ "Ren'Py didn't draw the menu pictures that are missing. Nothing was changed.": "Ren'Py が足りないメニュー画像を描けませんでした。何も変更していません。",
+ "At every start, Ren'Py draws its default GUI pictures over the ones in game/gui. {1} makes it do that: an earlier version of this app put it in by mistake.": "起動するたびに、Ren'Py が game/gui の画像の上に標準の GUI 画像を描き直します。原因は {1} です。このアプリの以前のバージョンが誤って入れました。",
+ "Take that part out? Your pictures stay as they are.": "その部分を取り除きますか？あなたの画像はそのまま残ります。"
 }

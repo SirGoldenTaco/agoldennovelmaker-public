@@ -500,5 +500,7 @@
  "Couldn't reach GitHub. Check your connection and try again.": "GitHub war nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
  "Updates only work from the downloaded .exe.": "Updates funktionieren nur mit der heruntergeladenen .exe.",
  "The new version isn't ready yet. Try again in a minute.": "Die neue Version ist noch nicht fertig. Versuchen Sie es in einer Minute erneut.",
- "Couldn't save the update (disk full or file locked).": "Das Update konnte nicht gespeichert werden (Datenträger voll oder Datei gesperrt)."
+ "Couldn't save the update (disk full or file locked).": "Das Update konnte nicht gespeichert werden (Datenträger voll oder Datei gesperrt).",
+ "Hosts Cry of Fear co-op and starts single-player": "Hostet Cry-of-Fear-Koop und startet den Einzelspieler",
+ "Tests a used laptop or PC from a USB stick": "Testet einen gebrauchten Laptop oder PC von einem USB-Stick"
 }

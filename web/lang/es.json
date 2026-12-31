@@ -1132,5 +1132,11 @@
  "part of a screen": "parte de una pantalla",
  "text shader": "shader de texto",
  "Looks that go together": "Aspectos que van juntos",
- "Parts with an if are shown with the values the game begins with.": "Las partes con un if se muestran con los valores con los que empieza el juego."
+ "Parts with an if are shown with the values the game begins with.": "Las partes con un if se muestran con los valores con los que empieza el juego.",
+ "Leave it": "Dejarla",
+ "Done. Ren'Py leaves your GUI pictures alone now.": "Listo. Ren'Py ya no toca tus imágenes de GUI.",
+ "Ren'Py didn't finish the menus and pictures of this project. In Ren'Py's launcher, pick the project, then Change/Update GUI.": "Ren'Py no terminó los menús y las imágenes de este proyecto. En el lanzador de Ren'Py, elige el proyecto y luego Cambiar/actualizar GUI (Change/Update GUI).",
+ "Ren'Py didn't draw the menu pictures that are missing. Nothing was changed.": "Ren'Py no dibujó las imágenes de menú que faltan. No se cambió nada.",
+ "At every start, Ren'Py draws its default GUI pictures over the ones in game/gui. {1} makes it do that: an earlier version of this app put it in by mistake.": "En cada inicio, Ren'Py dibuja sus imágenes de GUI predeterminadas sobre las de game/gui. {1} hace que ocurra: una versión anterior de esta aplicación lo puso por error.",
+ "Take that part out? Your pictures stay as they are.": "¿Quitar esa parte? Tus imágenes se quedan como están."
 }
