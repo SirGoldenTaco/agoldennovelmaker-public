@@ -34,6 +34,7 @@
       "frame.js",
       "danger.js",
       "locallog.js",
+      "lock.js",
       "i18n-main.js",
       "icon.png",
       "web/**/*"

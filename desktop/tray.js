@@ -353,6 +353,7 @@ exports.attach = function (w, o) {
     });
     app.on("before-quit", () => { asked = true; quitting = true; if (own) { try { own.destroy(); } catch {} own = null; } });
   }
+  try { require("./lock").wire(exports, w); } catch {}      // the app lock (when lock.js sits next to this file)
   sync();
   // started by "Start with Windows": open hidden (in the tray if there is one to bring it back from, else minimized)
   if (!noStart && process.argv.includes("--hidden")) {

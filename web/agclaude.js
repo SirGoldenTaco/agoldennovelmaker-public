@@ -371,7 +371,7 @@ const AGC = (() => {
     document.documentElement.classList.toggle("ag-ai-off", aiOff()); document.documentElement.classList.toggle("ag-net-off", !P.net);
     vset("agnet.off", P.net ? "" : "1");      // at start too: the app's Windows side (Backup to WebDAV, logs) knows it from the first start
   } catch (e) {}
-  return { mount(b, o) { box = b; NOAI = !!(o && o.ai === false); draw(); }, ready, on: () => !aiOff(), net: () => !!P.net, netUses(list) { USES = (list || []).slice(); draw(); }, netStill(line) { STILL = line || ""; draw(); }, aiUses(list) { AIUSES = (list || []).slice(); draw(); }, can: (w) => (w === "web" ? usable().some((p) => p === "claude" ) : false), list: () => usable().slice(), ask,
+  return {  mount(b, o) { box = b; NOAI = !!(o && o.ai === false); draw(); }, ready, on: () => !aiOff(), net: () => !!P.net, netUses(list) { USES = (list || []).slice(); draw(); }, netStill(line) { STILL = line || ""; draw(); }, aiUses(list) { AIUSES = (list || []).slice(); draw(); }, can: (w) => (w === "web" ? usable().some((p) => p === "claude" ) : false), list: () => usable().slice(), ask,
     pick: async (app) => { if (!P.on.length) throw new Error("AI is off (Settings → AI/Internet)."); const l = usable(); if (!l.length) return P.on.find(reach) || P.on[0]; if (l.length === 1) return l[0];
       const p = await choose(app, l); if (!p) { const e = new Error("Cancelled: no AI was picked."); e.name = "AbortError"; e.cancelled = true; throw e; } return p; },
     askAs: (p, app, request) => askWith(p, app, request), text, tool, md, name, provider: () => P.p };

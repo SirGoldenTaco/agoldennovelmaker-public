@@ -43,7 +43,7 @@ V.check = function (doc, o) {
     if (w && n.type !== "other" && n.type !== "say" && o.sdk && o.sdk.stm && /^[a-z]+$/.test(w) && !o.sdk.stm.has(w) && !/^(elif|else|play|queue|stop|voice|pause|nvl|window|layeredimage|item)$/.test(w) && !own.has(w)) add(L.line, "This Ren'Py" + (ver ? " (" + ver + ")" : "") + " has no " + w, "version");
     else if (w && V.STM[w] && !V.has(ver, V.STM[w])) late(L.line, w, V.STM[w]);
     if (w === "init" && n.type === "initoffset" && !V.has(ver, V.STM["init offset"])) late(L.line, "init offset", V.STM["init offset"]);
-    const k = n.type === "ui" ? n.kind : /^(showif|transclude|break|continue)$/.test(n.type) ? n.type : null; if (k && V.SL[k]) { if (o.sdk && o.sdk.sl ? !o.sdk.sl.has(k) : !V.has(ver, V.SL[k])) late(L.line, k + " in a screen", V.SL[k]); }
+    const k = n.type === "ui" ? n.kind : /^(showif|transclude|break|continue)$/.test(n.type) ? n.type : null; if (k && V.SL[k]) { if (o.sdk && o.sdk.sl ? !o.sdk.sl.has(k) : !V.has(ver, V.SL[k])) late(L.line, k + " in a screen", V.SL[k]); } if (k === "mousearea" && (n.block || []).some((x) => /^(ui|use|own|if|for|showif)$/.test(x.type))) add(L.line, "A mousearea can't hold other parts. Put them after it.");
     if (n.type === "atl" && V.ATL[n.k] && !V.has(ver, V.ATL[n.k])) late(L.line, n.k, V.ATL[n.k]);
     for (const [, s, t, words] of X) if (t(n) && !V.has(ver, s)) late(L.line, words, s);
     if (n.type === "atl" || n.type === "ui") for (const p of n.props || []) { const s = (n.type === "atl" && D.t[p.name]) || D.t[p.name] || D.p[p.name]; if (s && !V.has(ver, s)) late((p.L || L).line, p.name, s); }
